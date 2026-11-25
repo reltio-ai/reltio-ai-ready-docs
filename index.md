@@ -1,5 +1,5 @@
 # Reltio Documentation Index
-_Generated: 2026-11-20 02:37 UTC — 4159 topics (4104 unique)_
+_Generated: 2026-11-25 02:36 UTC — 4159 topics (4104 unique)_
 
 This file is a structured navigation index of the Reltio documentation portal.
 It contains the full parent-child hierarchy, topic URLs, keywords, summaries,
@@ -1893,7 +1893,7 @@ _Topics in this section: About Reltio, Release Notes at a glance, Platform chang
 
 ### Autonomous agents
 
-_Topics in this section: Autonomous agents overview, Unstructured augmentation overview, Reltio AgentFlow™ Mobile overview_
+_Topics in this section: Autonomous agents overview, Unstructured augmentation overview, Reltio Mobile app overview_
 
 #### Autonomous agents overview
 
@@ -2492,29 +2492,29 @@ _Topics in this section: Autonomous agents overview, Unstructured augmentation o
 - **Keywords:** add Knowledge AI knowledge bases to an agent, custom agents Knowledge bases capability, ground a custom agent in documents, select autonomous agents Unstructured knowledge bases, test a knowledge-grounded agent
 - **See also:** [Assign custom agents roles to users](https://docs.reltio.com/en/products/autonomous-agents/autonomous-agents-overview/custom-agents-at-a-glance/assign-custom-agents-roles-to-users?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Unstructured augmentation billing and credit usage](https://docs.reltio.com/en/products/autonomous-agents/unstructured-augmentation-overview/unstructured-augmentation-billing-and-credit-usage?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Create, test, and submit an agent for review](https://docs.reltio.com/en/products/autonomous-agents/autonomous-agents-overview/custom-agents-at-a-glance/create-test-and-submit-an-agent-for-review?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 
-#### Reltio AgentFlow™ Mobile overview
+#### Reltio Mobile app overview
 
-- **URL:** https://docs.reltio.com/en/products/autonomous-agents/reltio-agentflow-mobile-overview?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+- **URL:** https://docs.reltio.com/en/products/autonomous-agents/reltio-mobile-app-overview?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 - **Path:** Reltio Documentation Portal v2 sitemap > Products > Autonomous agents
-- **Summary:** Learn about Reltio AgentFlow Mobile app, the AgentFlow companion app for iOS and Android.
-- **Keywords:** agentflow mobile, agentflow mobile app, ios android agentflow app, chat with ai agents on mobile, agentflow mobile at a glance
-- **See also:** [start a conversation](https://docs.reltio.com/en/products/autonomous-agents/reltio-agentflow-mobile-overview/use-the-reltio-agentflow-mobile-workspace?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+- **Summary:** Learn about Reltio Mobile app app, the autonomous agents companion app for iOS and Android.
+- **Keywords:** reltio mobile, reltio mobile app, ios android autonomous agents app, chat with ai agents on mobile, autonomous agents mobile at a glance
+- **See also:** [start a conversation](https://docs.reltio.com/en/products/autonomous-agents/reltio-mobile-app-overview/use-the-reltio-mobile-app-workspace?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 
-#### Download, Install, and Sign in to Reltio AgentFlow™ Mobile app
+#### Download, Install, and Sign in to Reltio Mobile app
 
-- **URL:** https://docs.reltio.com/en/products/autonomous-agents/reltio-agentflow-mobile-overview/download-install-and-sign-in-to-reltio-agentflow-mobile-app?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
-- **Path:** Reltio Documentation Portal v2 sitemap > Products > Autonomous agents > Reltio AgentFlow™ Mobile overview
-- **Summary:** Learn how to sign in to Reltio AgentFlow Mobile.
-- **Keywords:** sign in to agentflow mobile, agentflow mobile login, ios android agentflow sign in, sso agentflow mobile, download agentflow mobile app store google play
+- **URL:** https://docs.reltio.com/en/products/autonomous-agents/reltio-mobile-app-overview/download-install-and-sign-in-to-reltio-mobile-app?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+- **Path:** Reltio Documentation Portal v2 sitemap > Products > Autonomous agents > Reltio Mobile app overview
+- **Summary:** Learn how to sign in to Reltio Mobile app.
+- **Keywords:** sign in to reltio mobile, reltio mobile login, ios android autonomous agents sign in, sso reltio mobile, download reltio mobile app store google play
 - **See also:** [permissions](https://docs.reltio.com/en/products/autonomous-agents/autonomous-agents-overview/autonomous-agents-capabilities-and-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 
-#### Use the Reltio AgentFlow™ Mobile workspace
+#### Use the Reltio Mobile app workspace
 
-- **URL:** https://docs.reltio.com/en/products/autonomous-agents/reltio-agentflow-mobile-overview/use-the-reltio-agentflow-mobile-workspace?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
-- **Path:** Reltio Documentation Portal v2 sitemap > Products > Autonomous agents > Reltio AgentFlow™ Mobile overview
-- **Summary:** Learn how to use the Reltio AgentFlow Mobile workspace.
-- **Keywords:** use reltio agentflow mobile workspace, chat with an agent on mobile, discover agents agentflow mobile, agentflow mobile appearance preferences, export conversation agentflow mobile, dark mode agentflow mobile
-- **See also:** [Download, Install, and Sign in to Reltio AgentFlow™ Mobile app](https://docs.reltio.com/en/products/autonomous-agents/reltio-agentflow-mobile-overview/download-install-and-sign-in-to-reltio-agentflow-mobile-app?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+- **URL:** https://docs.reltio.com/en/products/autonomous-agents/reltio-mobile-app-overview/use-the-reltio-mobile-app-workspace?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+- **Path:** Reltio Documentation Portal v2 sitemap > Products > Autonomous agents > Reltio Mobile app overview
+- **Summary:** Learn how to use the Reltio Mobile app workspace.
+- **Keywords:** use reltio mobile workspace, chat with an agent on mobile, discover agents autonomous agents mobile, autonomous agents mobile appearance preferences, export conversation autonomous agents mobile, dark mode autonomous agents mobile
+- **See also:** [Download, Install, and Sign in to Reltio Mobile app](https://docs.reltio.com/en/products/autonomous-agents/reltio-mobile-app-overview/download-install-and-sign-in-to-reltio-mobile-app?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 
 ### Reltio Intelligent 360
 
@@ -23861,9 +23861,9 @@ _Topics in this section: Data integrations at a glance, Application Integration 
 
 - **URL:** https://docs.reltio.com/en/applications/data-integrations/data-pipelines-at-a-glance/data-pipelines-datasets-at-a-glance/resolve-incorrect-winner-entity-references-in-relationship-data?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 - **Path:** Reltio Documentation Portal v2 sitemap > Applications > Data Integrations > Data Pipelines at a glance > Data pipelines datasets at a glance
-- **Summary:** Learn why relationship data may contain outdated entity references and how to resolve them using the links table.
-- **Keywords:** Reltio DPH, links table, relationship dataset, winner entity resolution, entity merges, merge history, Data Pipeline Hub, loser URI, entity reference correction, post-merge relationships
-- **See also:** [About roles](https://docs.reltio.com/en/roles/about-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+- **Summary:** Learn how to resolve outdated entity URIs in the relationship dataset after an entity merge.
+- **Keywords:** links table, relationship dataset, winner entity resolution, entity merges, merge history, loser URI, entity reference correction, post-merge relationships, resync relationship data, data share
+- **See also:** [Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Microsoft Fabric](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Snowflake](https://docs.reltio.com/en/applications/data-integrations/data-pipelines-at-a-glance/reltio-data-pipeline-for-snowflake-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Databricks](https://docs.reltio.com/en/applications/data-integrations/data-pipelines-at-a-glance/reltio-data-pipeline-for-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [BigQuery](https://docs.reltio.com/en/applications/data-integrations/data-pipelines-at-a-glance/reltio-data-pipeline-for-gbq-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Sync to Data Pipeline API](https://docs.reltio.com/en/developer-resources/data-integration-apis/data-integration-apis-at-a-glance/reltio-data-pipeline-for-snowflake-apis/sync-to-data-pipeline-api?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Join relationship and links datasets to resolve winner entities](https://docs.reltio.com/en/applications/data-integrations/data-pipelines-at-a-glance/data-pipelines-datasets-at-a-glance/resolve-incorrect-winner-entity-references-in-relationship-data/join-relationship-and-links-datasets-to-resolve-winner-entities?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 
 #### Join relationship and links datasets to resolve winner entities
 
