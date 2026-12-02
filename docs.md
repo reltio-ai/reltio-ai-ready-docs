@@ -1,8 +1,8 @@
 # Reltio Documentation
 
-_Generated: 2026-11-27 02:36 UTC_
+_Generated: 2026-12-02 02:36 UTC_
 
-_Topics: 4291_
+_Topics: 4296_
 
 ---
 
@@ -17156,6 +17156,29 @@ The following table shows which Reltio products include the key features introdu
 
 ---
 
+# Holiday release freeze | 27-Nov-2026
+
+Learn about the release freeze period for the 2025 holiday period.
+
+To help ensure uninterrupted operations during the Q4 peak season, we have made some operational changes to our release cadence and infrastructure activity. This is especially important for our customers, where stability is critical.
+
+**Operational changes in effect:**
+
+- No major changes will be made to the application or infrastructure layers during this window.
+- We'll pause bi-weekly releases for all customers during the following weeks:
+  - November 27 – December 4, 2026
+  - December 25, 2026 – January 1, 2027
+- No release notes will be published in the Documentation portal during the release freeze week.
+- Emergency bug fixes will be deployed only for urgent issues with no workaround or in the event of service disruption.
+- Background infrastructure updates may be performed if needed, with no impact to customer-facing systems.
+- Our teams will continue proactive monitoring to ensure system performance and availability.
+
+Contact your Reltio Customer Success Manager (CSM) to address any questions you have regarding our support during the upcoming holiday season.
+
+
+
+---
+
 # 2026.2.1.0 RN | 06-Nov-2026
 
 Learn about the new features and enhancements introduced in this 2026.2.1.0 release.
@@ -26284,7 +26307,7 @@ Building, testing, and configuring agents in [custom agents](https://docs.reltio
 
 ## Usage limits
 
-When your organization's purchased CUs are used up, agent interactions are not blocked., so you can keep using agents without interruption. Usage beyond your purchased CUs is billed as overage at the end of the month.
+When your organization's purchased CUs are used up, agent interactions are not blocked, so you can keep using agents without interruption. Usage beyond your purchased CUs is billed as overage at the end of the month.
 
 ## Monitor Capacity Unit usage
 
@@ -285705,6 +285728,96 @@ This table identifies the Reltio access permissions for Reltio services, resourc
 
 ---
 
+# ROLE_DTSS_IDBUILDER_ENRICH_MANAGER Access permissions
+
+> **Section:** Objectives > Administer system > System administration at a glance > Access management at a glance > Access management reference > Authorization > System roles > Resource-specific roles
+
+
+**Source:** https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/resource-specific-roles/role_dtss_idbuilder_enrich_manager-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+
+Learn about ROLE_DTSS_IDBUILDER_ENRICH_MANAGER role to manage access permissions for DTSS ID Builder Enrich.
+
+Assign roles to user and group accounts to grant them permissions (access rights and privileges). For more information, see topic [System roles](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+ROLE_DTSS_IDBUILDER_ENRICH_MANAGER is a resource-specific system role that grants users permissions to configure and run the DTSS ID Builder Enrich capability, including its subscriptions, data, tasks, and monitoring.
+
+This table identifies the Reltio access permissions for Reltio services, resources, and sub resources defined for the ROLE_DTSS_IDBUILDER_ENRICH_MANAGER system role.
+
+| Permissions for | Access rights (service/ resource/ sub resource) | Access privileges |
+| --- | --- | --- |
+| Viewing DTSS subscription configuration | dtss.config.subscription |  |
+| Managing DTSS CT subscriptions | dtss.config.subscription.ct |  |
+| Managing DTSS DT subscriptions | dtss.config.subscription.dt |  |
+| Managing DTSS ID Builder Enrich configuration | dtss.config.idbuilder.enrich |  |
+| Accessing and running DTSS data operations | dtss.data |  |
+| Managing DTSS tasks | dtss.tasks |  |
+| Monitoring DTSS | dtss.monitoring |  |
+
+
+
+---
+
+# ROLE_DTSS_IDBUILDER_ENRICHPLUS_MANAGER Access permissions
+
+> **Section:** Objectives > Administer system > System administration at a glance > Access management at a glance > Access management reference > Authorization > System roles > Resource-specific roles
+
+
+**Source:** https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/resource-specific-roles/role_dtss_idbuilder_enrichplus_manager-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+
+Learn about ROLE_DTSS_IDBUILDER_ENRICHPLUS_MANAGER role to manage access permissions for DTSS ID Builder Enrich+.
+
+Assign roles to user and group accounts to grant them permissions (access rights and privileges). For more information, see topic [System roles](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+ROLE_DTSS_IDBUILDER_ENRICHPLUS_MANAGER is a resource-specific system role that grants users permissions to configure and run the DTSS ID Builder Enrich+ capability, including its subscriptions, data, tasks, and monitoring.
+
+This table identifies the Reltio access permissions for Reltio services, resources, and sub resources defined for the ROLE_DTSS_IDBUILDER_ENRICHPLUS_MANAGER system role.
+
+| Permissions for | Access rights (service/ resource/ sub resource) | Access privileges |
+| --- | --- | --- |
+| Accessing DTSS (Data Tenant Subscription Service) tenant subscription configuration | dtss.config.subscription |  |
+| Adding and viewing DTSS subscriptions for a customer tenant | dtss.config.subscription.ct |  |
+| Adding and viewing DTSS subscriptions from a data tenant | dtss.config.subscription.dt |  |
+| Updating DTSS subscriptions for Identity Builder Enrichment Plus | dtss.config.idbuilder.enrichplus |  |
+| Managing data tenant (DT) data through DTSS | dtss.data |  |
+| Managing DTSS tasks | dtss.tasks |  |
+| Accessing actions performed through DTSS | dtss.monitoring |  |
+
+
+
+---
+
+# ROLE_DTSS_IDBUILDER_MATCH_MANAGER Access permissions
+
+> **Section:** Objectives > Administer system > System administration at a glance > Access management at a glance > Access management reference > Authorization > System roles > Resource-specific roles
+
+
+**Source:** https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/resource-specific-roles/role_dtss_idbuilder_match_manager-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+
+Learn about ROLE_DTSS_IDBUILDER_MATCH_MANAGER role to manage access permissions for DTSS ID Builder Match.
+
+Assign roles to user and group accounts to grant them permissions (access rights and privileges). For more information, see topic [System roles](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+ROLE_DTSS_IDBUILDER_MATCH_MANAGER is a resource-specific system role that grants users permissions to configure and run the DTSS ID Builder Match capability, including its subscriptions, data, tasks, and monitoring.
+
+This table identifies the Reltio access permissions for Reltio services, resources, and sub resources defined for the ROLE_DTSS_IDBUILDER_MATCH_MANAGER system role.
+
+| Permissions for | Access rights (service/ resource/ sub resource) | Access privileges |
+| --- | --- | --- |
+| Accessing DTSS (Data Tenant Subscription Service) tenant subscription configuration | dtss.config.subscription |  |
+| Adding and viewing DTSS subscriptions for a customer tenant | dtss.config.subscription.ct |  |
+| Adding and viewing DTSS subscriptions from a data tenant | dtss.config.subscription.dt |  |
+| Updating DTSS subscriptions for Identity Builder Match | dtss.config.idbuilder.match |  |
+| Managing data tenant (DT) data through DTSS | dtss.data |  |
+| Managing DTSS tasks | dtss.tasks |  |
+| Accessing actions performed through DTSS | dtss.monitoring |  |
+
+
+
+---
+
 # ROLE_DVF_ADMIN Access permissions
 
 > **Section:** Objectives > Administer system > System administration at a glance > Access management at a glance > Access management reference > Authorization > System roles > Resource-specific roles
@@ -301988,6 +302101,81 @@ To configure the Segments facet for the Profile Stats Dashboard:
 7. From the **Roles** dropdown, select the roles that can view and access this facet.
 8. In the **Max shown** field, enter the maximum number of segments that can be displayed in this facet.
 9. Select **Publish** to publish the changes.
+
+
+
+---
+
+# Enable a map view on an entity type profile
+
+> **Section:** Applications > Search > Search at a glance > Search operation
+
+
+**Source:** https://docs.reltio.com/en/applications/search/search-at-a-glance/search-operation/enable-a-map-view-on-an-entity-type-profile?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** enable a map view on an entity type profile, export UI configuration file UI Modeler, Map component views newLayout, geoLocationAttributes latitude longitude, Import Export UI Config Files
+
+
+Learn how to enable a map view on an entity type profile.
+
+Adding a map view to an entity type profile lets you see the entity's location in Hub on an interactive map. The map uses the latitude and longitude attributes configured for the entity type, so you can view the location graphically rather than only as coordinate values. To enable the map view, you add location as a reference attribute and the `geoLocationAttributes` property to the entity type in the L3 configuration, and then export, update, and import the UI configuration file in UI Modeler.
+
+The following roles can enable a map view on an entity type profile:
+
+- [Reltio Configurator](https://docs.reltio.com/en/roles/reltio-configurator/reltio-configurator-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+- [System Administrator](https://docs.reltio.com/en/roles/system-administrator/system-administrator-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+
+For role definitions, see [About roles](https://docs.reltio.com/en/roles/about-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+**Prerequisites**
+
+Before you begin, confirm that you meet the following requirements:
+
+- You must have access to **Console** and **UI Modeler**.
+
+
+To update the L3 configuration of the entity type for the map view
+
+1. In the L3 configuration of the entity type, add location as a [reference attribute](https://docs.reltio.com/en/objectives/model-data/data-modeling-at-a-glance/data-modeling-operation/define-entity-types-and-attributes/create-entity-type-attributes/create-a-reference-attribute?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+2. In the same entity type, add the `geoLocationAttributes` property to specify the latitude and longitude attributes:
+   ```
+"geoLocationAttributes": [ { "latitude": "configuration/entityTypes/Individual/attributes/Address/attributes/GeoLocation/attributes/Latitude", "longitude": "configuration/entityTypes/Individual/attributes/Address/attributes/GeoLocation/attributes/Longitude" } ],
+   ```
+
+To enable a map view on an entity type profile
+
+3. In **Console**, select **UI Modeler**.
+4. In the left navigation, select **Import/Export UI Config Files**.
+5. Select the checkbox next to `config.json`, then select **Export**. For more information, see [Exporting UI Configuration Files](https://docs.reltio.com/en/objectives/configure-the-reltio-ui/ui-configuration-at-a-glance/export-and-import-of-ui-configuration-files/exporting-ui-configuration-files?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+   The file downloads to your local file system.
+6. Open the downloaded JSON file in a text editor or JSON-aware IDE.
+7. Locate the entity type that you updated in the L3 configuration in the profile configuration, and add the map view under the views section: Locate the entity type that you updated in the L3 configuration in the profile configuration, and add the map view under the views section:
+   ```
+{ "id": "{view_id}", "component": "Map" }
+   ```
+   Replace {view_id} with a unique ID for the map view.
+8. In the same entity type configuration, under the `newLayout` section, add the following entry.
+   ```
+{ "x": 0, "y": 0, "width": 3, "height": 5, "minHeight": 5, "id": "{view_id}", "isStatic": false }
+   ```
+   Use the same ID in the `newLayout` configuration.
+9. In **Console**, select **UI Modeler**.
+10. In the left navigation, select **Import/Export UI Config Files**.
+11. Select the checkbox next to `config.json`, then select **Import & Replace**. For more information, see [Importing UI Configuration Files](https://docs.reltio.com/en/objectives/configure-the-reltio-ui/ui-configuration-at-a-glance/export-and-import-of-ui-configuration-files/importing-ui-configuration-files?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+12. Browse to the updated file, review the comparison, and select **Continue**.
+13. Select **Publish** to deploy the updated UI configuration to this tenant, or **Publish As** to deploy it to a different tenant.
+
+**Result**
+
+The updated configuration adds a map view to the entity type profile.The map view displays the entity's location data on an interactive map.
+
+**Verification steps**
+
+To confirm the map view is enabled, perform the following steps:
+
+1. Open **Hub**.
+2. Open a profile of the entity type you configured.
+3. Confirm that the profile displays a map view showing the entity's location.
 
 
 

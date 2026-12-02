@@ -1,5 +1,5 @@
 # Reltio Documentation Index
-_Generated: 2026-11-27 02:36 UTC — 4165 topics (4110 unique)_
+_Generated: 2026-12-02 02:36 UTC — 4169 topics (4114 unique)_
 
 This file is a structured navigation index of the Reltio documentation portal.
 It contains the full parent-child hierarchy, topic URLs, keywords, summaries,
@@ -19044,6 +19044,14 @@ _Topics in this section: Hub at a glance, Profile Stats dashboard at a glance, D
 - **Keywords:** Reltio search page layout, Reltio main search interface, how to use advanced search, faceted search filters in Reltio, share search results Reltio, copy search result link, view profiles on map, Reltio polygon search, defaultFacetedAttributes configuration, Reltio profile search and export
 - **See also:** [Entity type grouping](https://docs.reltio.com/en/reltio/what-reltio-does-at-a-glance/data-unification-and-mdm-at-a-glance/data-unification-and-mdm-in-detail/reltio-information-model/data-model/reltio-object-types/reltio-entity-types/entity-type-grouping?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Using Quick Filters](https://docs.reltio.com/en/applications/search/search-at-a-glance/search-operation/using-quick-filters?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Reltio entity types](https://docs.reltio.com/en/reltio/what-reltio-does-at-a-glance/data-unification-and-mdm-at-a-glance/data-unification-and-mdm-in-detail/reltio-information-model/data-model/reltio-object-types/reltio-entity-types?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Configuration API](https://docs.reltio.com/en/developer-resources/system-administration-apis/system-administration-apis-at-a-glance/configuration-api?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Data Loader at a glance](https://docs.reltio.com/en/applications/console/tenant-management-applications/data-loader-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Data Export at a glance](https://docs.reltio.com/en/applications/console/tenant-management-applications/data-export-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Configure the layout section - other screens](https://docs.reltio.com/en/objectives/configure-the-reltio-ui/ui-configuration-at-a-glance/configure-reltio-ui-with-the-configuration-file/configure-the-layout-section---other-screens?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Export entities and relationships](https://docs.reltio.com/en/applications/console/tenant-management-applications/data-export-at-a-glance/export-entities-and-relationships?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 
+#### Enable a map view on an entity type profile
+
+- **URL:** https://docs.reltio.com/en/applications/search/search-at-a-glance/search-operation/enable-a-map-view-on-an-entity-type-profile?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+- **Path:** Reltio Documentation Portal v2 sitemap > Applications > Search > Search at a glance > Search operation
+- **Summary:** Learn how to enable a map view on an entity type profile.
+- **Keywords:** enable a map view on an entity type profile, export UI configuration file UI Modeler, Map component views newLayout, geoLocationAttributes latitude longitude, Import Export UI Config Files
+- **See also:** [Reltio Configurator](https://docs.reltio.com/en/roles/reltio-configurator/reltio-configurator-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [System Administrator](https://docs.reltio.com/en/roles/system-administrator/system-administrator-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [About roles](https://docs.reltio.com/en/roles/about-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [reference attribute](https://docs.reltio.com/en/objectives/model-data/data-modeling-at-a-glance/data-modeling-operation/define-entity-types-and-attributes/create-entity-type-attributes/create-a-reference-attribute?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Exporting UI Configuration Files](https://docs.reltio.com/en/objectives/configure-the-reltio-ui/ui-configuration-at-a-glance/export-and-import-of-ui-configuration-files/exporting-ui-configuration-files?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Importing UI Configuration Files](https://docs.reltio.com/en/objectives/configure-the-reltio-ui/ui-configuration-at-a-glance/export-and-import-of-ui-configuration-files/importing-ui-configuration-files?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+
 #### Working with Search Results in Hub
 
 - **URL:** https://docs.reltio.com/en/applications/search/search-at-a-glance/search-operation/working-with-search-results-in-hub?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -25450,6 +25458,27 @@ _Topics in this section: Data integrations at a glance, Application Integration 
 - **URL:** https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/resource-specific-roles/role_user_rih_invoker-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 - **Path:** Reltio Documentation Portal v2 sitemap > Objectives > Administer system > System administration at a glance > Access management at a glance > Access management reference > Authorization > System roles > Resource-specific roles
 - **Summary:** Learn about ROLE_USER_RIH_INVOKER role to manage access permissions for Reltio Integration Hub.
+- **See also:** [System roles](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+
+#### ROLE_DTSS_IDBUILDER_MATCH_MANAGER Access permissions
+
+- **URL:** https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/resource-specific-roles/role_dtss_idbuilder_match_manager-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+- **Path:** Reltio Documentation Portal v2 sitemap > Objectives > Administer system > System administration at a glance > Access management at a glance > Access management reference > Authorization > System roles > Resource-specific roles
+- **Summary:** Learn about ROLE_DTSS_IDBUILDER_MATCH_MANAGER role to manage access permissions for DTSS ID Builder Match.
+- **See also:** [System roles](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+
+#### ROLE_DTSS_IDBUILDER_ENRICHPLUS_MANAGER Access permissions
+
+- **URL:** https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/resource-specific-roles/role_dtss_idbuilder_enrichplus_manager-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+- **Path:** Reltio Documentation Portal v2 sitemap > Objectives > Administer system > System administration at a glance > Access management at a glance > Access management reference > Authorization > System roles > Resource-specific roles
+- **Summary:** Learn about ROLE_DTSS_IDBUILDER_ENRICHPLUS_MANAGER role to manage access permissions for DTSS ID Builder Enrich+.
+- **See also:** [System roles](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+
+#### ROLE_DTSS_IDBUILDER_ENRICH_MANAGER Access permissions
+
+- **URL:** https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/resource-specific-roles/role_dtss_idbuilder_enrich_manager-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+- **Path:** Reltio Documentation Portal v2 sitemap > Objectives > Administer system > System administration at a glance > Access management at a glance > Access management reference > Authorization > System roles > Resource-specific roles
+- **Summary:** Learn about ROLE_DTSS_IDBUILDER_ENRICH_MANAGER role to manage access permissions for DTSS ID Builder Enrich.
 - **See also:** [System roles](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 
 #### ROLE_AGENT_APPROVER Access permissions
