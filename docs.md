@@ -1,6 +1,6 @@
 # Reltio Documentation
 
-_Generated: 2026-12-02 02:36 UTC_
+_Generated: 2026-12-04 02:37 UTC_
 
 _Topics: 4296_
 
@@ -93582,29 +93582,7 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured Category to Category relationship type that comes with the SAP Reltio's velocity pack for Retail. Use this relationship type when you want to identify connections between two ProductCategory entity types.
 
-**Category to Category**
-- **URI:** configuration/relationTypes/CategorytoCategory
-- **Label:** Category to Category
-- **Description:** Self-referential ProductCategory relationship establishing the parent-child merchandise hierarchy. Effective dating preserves historical reporting through a reclassification.
-- **Type:** 
-- **Direction:** 
-- **Implicit:** false
-- **Start Object:** ProductCategory
-- **Start Label:** CategoryHasCategory
-- **End Object:** ProductCategory
-- **End Label:** ProductCategory
-
-
-| Name | Label | Type | Description | Survivorship | Match Fields (nested) | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **CategoryID** | Category ID | String | Identifier of the child category. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/CategoryID |
-| **CategoryName** | Category Name | String | Name of the child category. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/CategoryName |
-| **Description** | Description | String | Description of the link. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/Description |
-| **ParentCategoryID** | Parent Category ID | String | Identifier of the parent category. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/ParentCategoryID |
-| **HierarchyLevel** | Hierarchy Level | String | Depth of the child node within the hierarchy. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/HierarchyLevel |
-| **IsActive** | Is Active | String | Whether the link is currently in effect. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/IsActive |
-| **StartDate** | Start Date | Timestamp | Start of the link validity. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/StartDate |
-| **EndDate** | End Date | Timestamp | End of the link validity. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/EndDate |
+*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vRRqY1Fib-4oXg4ISsXr5vMmb3wyxCx3pdpEUR9Q4Fc3LxDUDRZoIBUmJk4YGI4Z79p_ywD-U0VZ_pD/pubhtml?gid=2019403819&single=true&widget=true&headers=false&chrome=false]*
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -110294,6 +110272,8 @@ Body (optional):
 
 JSON Array of entity URIs to re-cleanse. Only these entities will be re-cleansed in this case.
 
+> **Note:** This task processes entities only. To re-cleanse relationships, see [r api entitities recleanserelation](https://docs.reltio.com/search?q=r-api-entitities-recleanserelation&utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
 
 
 ---
@@ -115490,6 +115470,7 @@ Use the `Configuration API` to manage configuration sub-resources for entity typ
 The following operations are available:
 
 - [Cleanse configuration for entity types](https://docs.reltio.com/en/developer-resources/system-administration-apis/system-administration-apis-at-a-glance/configuration-api/manage-configuration-sub-resources/cleanse-configuration-for-entity-types?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+- [r apidev cleanseconfigrelation](https://docs.reltio.com/search?q=r-apidev-cleanseconfigrelation&utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 - [Survivorship groups for entity types](https://docs.reltio.com/en/developer-resources/system-administration-apis/system-administration-apis-at-a-glance/configuration-api/manage-configuration-sub-resources/survivorship-groups-for-entity-types?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 - [Survivorship groups for relation types](https://docs.reltio.com/en/developer-resources/system-administration-apis/system-administration-apis-at-a-glance/configuration-api/manage-configuration-sub-resources/survivorship-groups-for-relation-types?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 - [Match groups for entity types](https://docs.reltio.com/en/developer-resources/system-administration-apis/system-administration-apis-at-a-glance/configuration-api/manage-configuration-sub-resources/match-groups-for-entity-types?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
@@ -275508,7 +275489,9 @@ For information on where to obtain and how to use these application connectors, 
 
 Learn about the architecture of zero-copy integration from Google BigQuery.
 
-Zero-copy integration from Google BigQuery uses keyless Google Cloud service account impersonation and interaction mappings to retrieve interaction and transaction data from BigQuery. BigQuery remains the source for interaction and transaction data, while Reltio remains the source for mastered profile data.
+Zero-copy integration from Google BigQuery uses keyless Google Cloud service account impersonation and interaction mappings to retrieve interaction and transaction data from BigQuery. It also uses the impersonation to run segment queries in BigQuery.
+
+test - [test for breaking link](https://docs.reltio.com/search?q=test_for_breaking_link&utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 
 The following roles work with zero-copy integration from Google BigQuery: 
 
@@ -275527,19 +275510,25 @@ The following roles work with zero-copy integration from Google BigQuery:
 
 The architecture connects Reltio to BigQuery through a BigQuery connection, an interaction mapping, and keyless service account impersonation. The connection identifies the BigQuery environment, while the interaction mapping identifies the source object, returned attributes, interaction type, and profile-linking rules.
 
-The architecture diagram illustrates how Reltio authenticates to BigQuery, queries the mapped source, and displays matching interactions in Reltio Intelligent 360. 
+The following diagram illustrates how Reltio authenticates to BigQuery, queries the mapped source, and displays matching interactions in Reltio Intelligent 360. 
 
 *Image: i-Reltio_Zero_Copy_GBQ_architecture.png*
+
+The following diagram illustrates how Reltio runs a segment query in BigQuery and updates the segment. The numbers match the steps in the preceding sequence. 
+
+*Image: i-apps-integ-gbq-segmentation-query-flow-pub.png*
 
 ## Authentication and access control
 
 A Reltio source identity impersonates a service account owned by your organization. Google Cloud IAM Credentials issues a short-lived access token, which Reltio uses to query the BigQuery API. Reltio does not store a service account key.
 
-Access depends on two Google Cloud IAM grants. Your organization grants the Reltio source identity permission to impersonate the customer-owned service account. The customer-owned service account has permission to run BigQuery jobs and read the mapped data. Google Cloud IAM validates these grants before issuing the short-lived access token that Reltio uses to query BigQuery.
+Access depends on two Google Cloud IAM grants. Your organization grants the Reltio source identity permission to impersonate the customer-owned service account. The customer-owned service account has permission to run BigQuery jobs and read the mapped data. For segmentation, it can also write to the export dataset, because BigQuery writes the segment results there. Google Cloud IAM validates these grants before issuing the short-lived access token that Reltio uses to query BigQuery.
 
 ## Query flow and profile linking
 
 The interaction mapping created during setup identifies the BigQuery table or view, the member types, the crosswalk column for each member type, and interaction attribute columns.
+
+Segmentation reads the export that a data pipeline writes to BigQuery. It uses the interaction mapping only when a segment rule includes interaction attributes. Reltio processes a request in a different sequence for each capability.
 
 When Reltio Intelligent 360 requests interactions for a profile, Reltio processes the request in the following sequence: 
 
@@ -275547,7 +275536,15 @@ When Reltio Intelligent 360 requests interactions for a profile, Reltio processe
 2. Reltio uses the interaction mapping to create a filtered query for rows containing those crosswalk IDs.
 3. Reltio sends the query to the mapped BigQuery table or view through the saved BigQuery connection.
 4. BigQuery returns the matching rows and mapped columns to Reltio.
-5. Reltio displays the returned values in the profile's interaction timeline without storing the BigQuery data.
+5. Reltio displays the returned values in the profile's interaction timeline without storing the BigQuery data
+
+When a segment refreshes, Reltio processes it in the following sequence: 
+
+1. Reltio converts the segment rule into a BigQuery query.
+2. Reltio submits the query as a BigQuery job in the billing project through the saved BigQuery connection.
+3. The query reads the export in the export dataset. When the rule uses interaction attributes, the query also reads the mapped interaction tables or views.
+4. BigQuery writes the identifiers of the matching entities to the`segment_results` table in the export dataset.
+5. Reltio uses those identifiers to update the segment.
 
 ## Network and service dependencies
 
@@ -275560,7 +275557,7 @@ The integration requires access to these Google Cloud services:
 
   Reltio sends filtered queries to the BigQuery API at `bigquery.googleapis.com`.
 
-Reltio retrieves and displays interaction data from BigQuery only when the BigQuery project is accessible, the required IAM permissions are valid, and the IAM Credentials and BigQuery APIs are operational.
+Reltio retrieves interaction data and runs segment queries in BigQuery only when the BigQuery project is accessible, the required IAM permissions are valid, and the IAM Credentials and BigQuery APIs are operational.
 
 
 
@@ -296133,7 +296130,7 @@ The following table describes the parameters in chain cleansing.
 | `chain` | Specifies the list of cleanse functions that are applied in sequence in the chain. |
 | `proceedOnSuccess` | Specifies whether the chain proceeds to the next cleanse step if the current cleanse function succeeds.  The default value is `true`. |
 | `proceedOnFailure` | Specifies whether the chain proceeds to the next cleanse step if the current cleanse function does not succeed.  The default value is `true`. |
-| `filter` | An optional condition on a cleanse function. It controls whether the function runs for specific entity attribute values. Using a filter prevents unnecessary processing and restricts the function to relevant data. |
+| `filter` | An optional condition on a cleanse function. It controls whether the function runs for specific entity or relationship attribute values. Using a filter prevents unnecessary processing and restricts the function to relevant data. |
 | `params` | Specifies additional parameters for the cleanse function. |
 
 In a chain, each cleanse function runs only when the previous function allows the chain to continue.
@@ -296147,12 +296144,12 @@ The following JSON shows an `outputMapping` configuration with `AVC` set as mand
 
 ```
 "outputMapping": [
-  {
-    "attribute": "configuration/entityTypes/Location/attributes/AVC",
-    "mandatory": true,
-    "allValues": false,
-    "cleanseAttribute": "AVC"
-  }
+ {
+   "attribute": "configuration/entityTypes/Location/attributes/AVC",
+   "mandatory": true,
+   "allValues": false,
+   "cleanseAttribute": "AVC"
+ }
 ]
 ```
 
@@ -296169,11 +296166,11 @@ The following example shows the `StringFunctionCleanser` and `AddressCleanser` r
 
 ```
 {
- "Address1": "12021 Wilmington (Ave) 1st$ Fl",
- "City": "Los Angeles",
- "State": "CA",
- "Country": "United States",
- "Pincode": "90059"
+"Address1": "12021 Wilmington (Ave) 1st$ Fl",
+"City": "Los Angeles",
+"State": "CA",
+"Country": "United States",
+"Pincode": "90059"
 }
 ```
 
@@ -296185,11 +296182,11 @@ Applying the `StringFunctionCleanser` to the sample address produces this output
 
 ```
 {
- "Address1": "12021 Wilmington Ave 1st Fl",
- "City": "Los Angeles",
- "State": "CA",
- "Country": "United States",
- "Pincode": "90059"
+"Address1": "12021 Wilmington Ave 1st Fl",
+"City": "Los Angeles",
+"State": "CA",
+"Country": "United States",
+"Pincode": "90059"
 }
 ```
 
@@ -296199,35 +296196,35 @@ Applying the `AddressCleanser` to the address, after the string cleanse, produce
 
 ```
 {
- "PremiseNumber": "12021",
- "DeliveryAddress": "12021 Wilmington Ave Fl 1",
- "Address": "12021 Wilmington Ave Fl 1<BR>Los Angeles CA 90059-3019",
- "DeliveryAddress1": "12021 Wilmington Ave Fl 1",
- "Locality": "Los Angeles",
- "AdministrativeArea": "CA",
- "CountryName": "United States",
- "PostalCode": "90059-3019",
- "PostalCodePrimary": "90059",
- "PostalCodeSecondary": "3019",
- "Latitude": "33.923550",
- "SubBuilding": "Fl 1",
- "Premise": "12021",
- "Address1": "12021 Wilmington Ave Fl 1",
- "Address2": "Los Angeles CA 90059-3019",
- "ISO3166-2": "US",
- "ISO3166-3": "USA",
- "GeoAccuracy": "P4",
- "GeoDistance": "0.0",
- "ISO3166-N": "840",
- "Thoroughfare": "Wilmington Ave",
- "Longitude": "-118.239390",
- "AVC": "V44-I55-P7-100",
- "PremiseNumberStatus": "fsVerifiedNoChange",
- "LocalityStatus": "fsVerifiedNoChange",
- "SubAdministrativeArea": "Los Angeles",
- "AdministrativeAreaStatus": "fsAdded",
- "ThoroughfareStatus": "fsVerifiedNoChange",
- "MatchRuleLabel": "1a"
+"PremiseNumber": "12021",
+"DeliveryAddress": "12021 Wilmington Ave Fl 1",
+"Address": "12021 Wilmington Ave Fl 1<BR>Los Angeles CA 90059-3019",
+"DeliveryAddress1": "12021 Wilmington Ave Fl 1",
+"Locality": "Los Angeles",
+"AdministrativeArea": "CA",
+"CountryName": "United States",
+"PostalCode": "90059-3019",
+"PostalCodePrimary": "90059",
+"PostalCodeSecondary": "3019",
+"Latitude": "33.923550",
+"SubBuilding": "Fl 1",
+"Premise": "12021",
+"Address1": "12021 Wilmington Ave Fl 1",
+"Address2": "Los Angeles CA 90059-3019",
+"ISO3166-2": "US",
+"ISO3166-3": "USA",
+"GeoAccuracy": "P4",
+"GeoDistance": "0.0",
+"ISO3166-N": "840",
+"Thoroughfare": "Wilmington Ave",
+"Longitude": "-118.239390",
+"AVC": "V44-I55-P7-100",
+"PremiseNumberStatus": "fsVerifiedNoChange",
+"LocalityStatus": "fsVerifiedNoChange",
+"SubAdministrativeArea": "Los Angeles",
+"AdministrativeAreaStatus": "fsAdded",
+"ThoroughfareStatus": "fsVerifiedNoChange",
+"MatchRuleLabel": "1a"
 }
 ```
 
@@ -296237,280 +296234,280 @@ To achieve the desired result, we recommend you use different `resultingValuesSo
 
 ```
 {
-  "cleanseConfig": {
-    "mappings": [
-      {
-        "uri": "configuration/entityTypes/Location/cleanse/mappings/address",
-        "outputMapping": [
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/VerificationStatus",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "VerificationStatus"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/VerificationStatusDetails",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "VerificationStatusDetails"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/StateProvince",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "AdministrativeArea"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/City",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "Locality"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/Country",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "ISO3166-2"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/Zip/attributes/Zip5",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "PostalCodePrimary"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/Zip/attributes/Zip4",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "PostalCodeSecondary"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/GeoLocation/attributes/Latitude",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "Latitude"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/GeoLocation/attributes/Longitude",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "Longitude"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/GeoLocation/attributes/GeoAccuracy",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "GeoAccuracy"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/Organization",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "Organization"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/DeliveryAddress1",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "DeliveryAddress1"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/AddressLine1",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "DeliveryAddress1"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/AddressLine2",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "DeliveryAddress2"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/ISO3166-2",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "ISO3166-2"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/ISO3166-3",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "ISO3166-3"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/DeliveryAddress",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "DeliveryAddress"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/PremiseNumber",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "PremiseNumber"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/ISO3166-N",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "ISO3166-N"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/Unmatched",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "Unmatched"
-          },
-          {
-            "attribute": "configuration/entityTypes/Location/attributes/AVC",
-            "mandatory": false,
-            "allValues": false,
-            "cleanseAttribute": "AVC"
-          }
-        ]
-      }
-    ],
-    "infos": [
-      {
-        "uri": "configuration/entityTypes/Location/cleanse/infos/other",
-        "useInCleansing": true,
-        "sequence": [
-          {
-            "chain": [
-              {
-                "cleanseFunction": "Loqate",
-                "resultingValuesSourceTypeUri": "configuration/sources/ReltioCleanser",
-                "proceedOnSuccess": true,
-                "proceedOnFailure": false,
-                "mapping": {
-                  "inputMapping": [
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/AddressLine1",
-                      "mandatory": true,
-                      "allValues": false,
-                      "cleanseAttribute": "Address1"
-                    },
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/AddressLine2",
-                      "mandatory": false,
-                      "allValues": false,
-                      "cleanseAttribute": "Address2"
-                    },
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/Country",
-                      "mandatory": false,
-                      "allValues": false,
-                      "cleanseAttribute": "Country"
-                    },
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/StateProvince",
-                      "mandatory": false,
-                      "allValues": false,
-                      "cleanseAttribute": "AdministrativeArea"
-                    },
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/City",
-                      "mandatory": false,
-                      "allValues": false,
-                      "cleanseAttribute": "Locality"
-                    },
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/Zip/attributes/Zip5",
-                      "mandatory": false,
-                      "allValues": false,
-                      "cleanseAttribute": "PostalCode"
-                    },
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/Organization",
-                      "mandatory": false,
-                      "allValues": false,
-                      "cleanseAttribute": "Organization"
-                    }
-                  ],
-                  "outputMappingRef": "configuration/entityTypes/Location/cleanse/mappings/address/outputMapping"
-                },
-                "params": {
-                  "verificationStatusMapping": {
-                    "Verified": [
-                      "V(4|5).*"
-                    ],
-                    "Partially Verified": [
-                      "V(1|2|3).*",
-                      "P.*"
-                    ],
-                    "Unverified": [
-                      "U.*"
-                    ],
-                    "Ambiguous": [
-                      "A.*"
-                    ],
-                    "Conflict": [
-                      "C.*"
-                    ],
-                    "Reverted": [
-                      "R.*"
-                    ]
-                  }
-                }
-              },
-              {
-                "cleanseFunction": "StringFunctionCleanser",
-                "resultingValuesSourceTypeUri": "configuration/sources/StringCleanser",
-                "proceedOnSuccess": true,
-                "proceedOnFailure": true,
-                "mapping": {
-                  "inputMapping": [
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/AddressLine1",
-                      "mandatory": true,
-                      "allValues": false,
-                      "cleanseAttribute": "AddressLine1"
-                    },
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/AddressLine2",
-                      "mandatory": true,
-                      "allValues": false,
-                      "cleanseAttribute": "AddressLine2"
-                    },
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/City",
-                      "mandatory": true,
-                      "allValues": false,
-                      "cleanseAttribute": "City"
-                    }
-                  ],
-                  "outputMapping": [
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/AddressLine1",
-                      "mandatory": true,
-                      "allValues": false,
-                      "cleanseAttribute": "AddressLine1"
-                    },
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/AddressLine2",
-                      "mandatory": true,
-                      "allValues": false,
-                      "cleanseAttribute": "AddressLine2"
-                    },
-                    {
-                      "attribute": "configuration/entityTypes/Location/attributes/City",
-                      "mandatory": true,
-                      "allValues": false,
-                      "cleanseAttribute": "City"
-                    }
-                  ]
-                },
-                "params": {
-                  "casing": "Title"
-                }
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  }
+ "cleanseConfig": {
+   "mappings": [
+     {
+       "uri": "configuration/entityTypes/Location/cleanse/mappings/address",
+       "outputMapping": [
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/VerificationStatus",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "VerificationStatus"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/VerificationStatusDetails",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "VerificationStatusDetails"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/StateProvince",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "AdministrativeArea"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/City",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "Locality"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/Country",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "ISO3166-2"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/Zip/attributes/Zip5",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "PostalCodePrimary"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/Zip/attributes/Zip4",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "PostalCodeSecondary"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/GeoLocation/attributes/Latitude",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "Latitude"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/GeoLocation/attributes/Longitude",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "Longitude"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/GeoLocation/attributes/GeoAccuracy",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "GeoAccuracy"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/Organization",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "Organization"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/DeliveryAddress1",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "DeliveryAddress1"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/AddressLine1",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "DeliveryAddress1"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/AddressLine2",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "DeliveryAddress2"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/ISO3166-2",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "ISO3166-2"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/ISO3166-3",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "ISO3166-3"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/DeliveryAddress",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "DeliveryAddress"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/PremiseNumber",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "PremiseNumber"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/ISO3166-N",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "ISO3166-N"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/Unmatched",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "Unmatched"
+         },
+         {
+           "attribute": "configuration/entityTypes/Location/attributes/AVC",
+           "mandatory": false,
+           "allValues": false,
+           "cleanseAttribute": "AVC"
+         }
+       ]
+     }
+   ],
+   "infos": [
+     {
+       "uri": "configuration/entityTypes/Location/cleanse/infos/other",
+       "useInCleansing": true,
+       "sequence": [
+         {
+           "chain": [
+             {
+               "cleanseFunction": "Loqate",
+               "resultingValuesSourceTypeUri": "configuration/sources/ReltioCleanser",
+               "proceedOnSuccess": true,
+               "proceedOnFailure": false,
+               "mapping": {
+                 "inputMapping": [
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/AddressLine1",
+                     "mandatory": true,
+                     "allValues": false,
+                     "cleanseAttribute": "Address1"
+                   },
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/AddressLine2",
+                     "mandatory": false,
+                     "allValues": false,
+                     "cleanseAttribute": "Address2"
+                   },
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/Country",
+                     "mandatory": false,
+                     "allValues": false,
+                     "cleanseAttribute": "Country"
+                   },
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/StateProvince",
+                     "mandatory": false,
+                     "allValues": false,
+                     "cleanseAttribute": "AdministrativeArea"
+                   },
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/City",
+                     "mandatory": false,
+                     "allValues": false,
+                     "cleanseAttribute": "Locality"
+                   },
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/Zip/attributes/Zip5",
+                     "mandatory": false,
+                     "allValues": false,
+                     "cleanseAttribute": "PostalCode"
+                   },
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/Organization",
+                     "mandatory": false,
+                     "allValues": false,
+                     "cleanseAttribute": "Organization"
+                   }
+                 ],
+                 "outputMappingRef": "configuration/entityTypes/Location/cleanse/mappings/address/outputMapping"
+               },
+               "params": {
+                 "verificationStatusMapping": {
+                   "Verified": [
+                     "V(4|5).*"
+                   ],
+                   "Partially Verified": [
+                     "V(1|2|3).*",
+                     "P.*"
+                   ],
+                   "Unverified": [
+                     "U.*"
+                   ],
+                   "Ambiguous": [
+                     "A.*"
+                   ],
+                   "Conflict": [
+                     "C.*"
+                   ],
+                   "Reverted": [
+                     "R.*"
+                   ]
+                 }
+               }
+             },
+             {
+               "cleanseFunction": "StringFunctionCleanser",
+               "resultingValuesSourceTypeUri": "configuration/sources/StringCleanser",
+               "proceedOnSuccess": true,
+               "proceedOnFailure": true,
+               "mapping": {
+                 "inputMapping": [
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/AddressLine1",
+                     "mandatory": true,
+                     "allValues": false,
+                     "cleanseAttribute": "AddressLine1"
+                   },
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/AddressLine2",
+                     "mandatory": true,
+                     "allValues": false,
+                     "cleanseAttribute": "AddressLine2"
+                   },
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/City",
+                     "mandatory": true,
+                     "allValues": false,
+                     "cleanseAttribute": "City"
+                   }
+                 ],
+                 "outputMapping": [
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/AddressLine1",
+                     "mandatory": true,
+                     "allValues": false,
+                     "cleanseAttribute": "AddressLine1"
+                   },
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/AddressLine2",
+                     "mandatory": true,
+                     "allValues": false,
+                     "cleanseAttribute": "AddressLine2"
+                   },
+                   {
+                     "attribute": "configuration/entityTypes/Location/attributes/City",
+                     "mandatory": true,
+                     "allValues": false,
+                     "cleanseAttribute": "City"
+                   }
+                 ]
+               },
+               "params": {
+                 "casing": "Title"
+               }
+             }
+           ]
+         }
+       ]
+     }
+   ]
+ }
 }
 ```
 

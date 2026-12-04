@@ -2,7 +2,7 @@
 
 > The complete Reltio product documentation corpus — 4,169 topics — optimized for AI consumption and available as structured Markdown. No authentication required.
 
-![Last synced](https://img.shields.io/badge/Last%20synced-2026--12--02-blue)
+![Last synced](https://img.shields.io/badge/Last%20synced-2026--12--04-blue)
 ![Topics](https://img.shields.io/badge/Topics-4%2C169-green)
 ![Format](https://img.shields.io/badge/Format-Markdown-lightgrey)
 ![Access](https://img.shields.io/badge/Access-Public%2C%20no%20auth-brightgreen)
