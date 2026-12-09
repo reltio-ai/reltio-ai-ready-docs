@@ -1,8 +1,8 @@
 # Reltio Documentation
 
-_Generated: 2026-12-04 02:37 UTC_
+_Generated: 2026-12-09 02:38 UTC_
 
-_Topics: 4296_
+_Topics: 4298_
 
 ---
 
@@ -191,10 +191,10 @@ The system supports two approaches for resolving update conflicts:
 
 # Streaming table fields in Reltio Data Sharing with Databricks
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Databricks at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Databricks at a glance
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/streaming-table-fields-in-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/streaming-table-fields-in-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Databricks streaming-table fields, Reltio Data Sharing with Databricks fields, Databricks entity streaming tables, Databricks relation streaming tables, Databricks interaction streaming tables
 
@@ -764,7 +764,8 @@ When you need to indicate a feature's status, such as EA, Preview, or Deprecatio
 | **Attention:** Take a sneak peek at this new feature to be included in our upcoming GA release. For more information on our Preview release procedure, see topic [Reltio release process](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/tenants-at-a-glance/tenant-operation/reltio-release-process?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). | note_preview_release |
 | **Attention:** This feature is available to limited users testing our new API Experience. Other users are welcome to take a look as this content evolves over the course of the limited testing program. Meanwhile, you can find our current API content in section [About developer resources](https://docs.reltio.com/en/developer-resources/about-developer-resources?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). | note_api_beta |
 | **Note:** You can obtain the sample code for building LCAs by cloning the repository directly. | note_LCA_repo_availability |
-| **Important:** This documentation applies only to Reltio Data Sharing subscriptions created before September 21, 2026. If your subscription was created on or after September 21, 2026, refer to the [Reltio data sharing - essentials](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) documentation instead. | note_data_sharing |
+| **Important:** This documentation applies only to Reltio data sharing subscriptions activated before September 21, 2026. If your subscription was activated on or after September 21, 2026, refer to the [Reltio data sharing overview: subscriptions activated on or after 21 September 2026](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) documentation instead. | old_note_data_sharing |
+| **Important:** This documentation applies only to Reltio data sharing subscriptions activated on or after September 21, 2026. If your subscription was activated before September 21, 2026, refer to the [Reltio data sharing overview: subscriptions activated before 21 September 2026](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) documentation instead. | new_note_data_sharing |
 
 ## OOB or Add-on features
 
@@ -1060,6 +1061,72 @@ Try another of these personalization paths:
 - [About objectives](https://docs.reltio.com/en/objectives/about-objectives?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 
 Each path leads to the same content — choose the one that works best for you.
+
+
+
+---
+
+# Product name glossary
+
+> **Section:** Reltio
+
+
+**Source:** https://docs.reltio.com/en/reltio/product-name-glossary?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+
+Learn about the product naming updates coming in February 2027 and how previous names map to the new names.
+
+In February 2027, we are introducing simpler, more consistent names for Reltio products and capabilities across the Reltio documentation portal and a few UI labels in the Reltio UI. This topic lists the naming changes and maps previous names to their new equivalents, so you can easily find the capabilities you already use.
+
+## Why we're making this change
+
+With these upcoming product naming updates, we're bringing everything we offer under one name, Reltio, and focusing our portfolio on one core idea: agentic data unification. Here's what that means:
+
+- Capabilities, not products. Separately branded capabilities become features of the product.
+- Nothing is removed. What changes is how we name, organize, and describe what you already use.
+
+## What this means for you
+
+- No change to your entitlements. Your contract, subscriptions, and access stay exactly as they are.
+- Previous names stay searchable. The documentation portal overview page lists each previous name as "also known as" next to the new name.
+- Small UI wording changes. There are no major UI changes. Three labels will update:
+  - Reltio Connected Data Platform will now be Reltio.
+  - Integration Hub will now be Integration hub.
+  - For customers with Shield only, Reltio Shield will now be advanced encryption.
+
+## Previous and new product names
+
+| Previous name | New name |
+| --- | --- |
+| Reltio Connected Data Platform | Reltio |
+| Reltio Data Cloud | Reltio |
+| Reltio Multidomain Master Data Management | MDM capability |
+| Reltio Intelligent 360 | Entity 360 capabilities |
+| Reltio Customer 360 | 360-degree entity profiles |
+| Reltio Customer 360 Data Product | 360-degree entity profiles |
+| Reltio Entity Resolution | Entity resolution, match and merge |
+| Relationship management | Hierarchy management |
+| Reltio Intelligent Data Graph | Intelligent data graph |
+| Reltio Flexible Entity Resolution Network (FERN) | Flexible entity resolution network (FERN) |
+| Reltio Lightspeed Data Delivery Network | Ultra-fast API reads |
+| Business Critical Edition (BCE) | Multi-region high availability |
+| Reltio Shield | Advanced encryption |
+| Reltio Integration Hub (RIH) | Integration hub |
+| Reltio MCP Server | MCP server |
+| Reltio Identity Builder | Identity enrichment |
+| Reltio Ontology Builder | Velocity pack builder |
+| Reltio IDE | Integrated development environment |
+| Reltio Observability Hub | Observability hub |
+| Reltio Address Autocomplete | Address autocomplete |
+| Reltio Private Link | Connector for private link |
+| Reltio Application Integrations | Application integration capabilities |
+| Reltio Integration for [system] | integration to [system] |
+| Reltio Data Pipeline for [cloud data warehouse] | data pipeline for [cloud data warehouse] |
+| Reltio Data Sharing with [cloud data warehouse] | data sharing with [cloud data warehouse] |
+| Reltio Zero Copy Integration to Microsoft Fabric | Data sharing with Microsoft Fabric (outbound) |
+| Reltio Zero Copy Interaction Integration from [cloud data warehouse] | zero-copy interaction integration from [cloud data warehouse] |
+| Reltio Enrichment with [enrichment provider] | Enrichment integration from [enrichment provider] |
+| Reltio for [market segment] | Velocity pack for [market segment] |
 
 
 
@@ -2086,7 +2153,7 @@ Simplify data governance by making trusted data assets in Reltio easily discover
 
 **Zero Copy Integrations**
 
-Gain secure access to Reltio's AI-ready data directly within Microsoft Fabric in near real time without moving it, and enable reliable insights with less effort. See [Reltio Data Sharing with Microsoft Fabric at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+Gain secure access to Reltio's AI-ready data directly within Microsoft Fabric in near real time without moving it, and enable reliable insights with less effort. See [Reltio Data Sharing with Microsoft Fabric at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 **Data pipelines**
 
@@ -13476,7 +13543,7 @@ The Early Access (EA) program for this feature starts February 24, 2025.
 | Target roles | Data Product OwnerData StewardReltio Configurator |
 | Configuration required | Yes |
 | Additional subscription required | Yes |
-| Find out more | [Reltio Data Sharing with Microsoft Fabric at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) |
+| Find out more | [Reltio Data Sharing with Microsoft Fabric at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) |
 
 ## Reltio Lightspeed Data Delivery Network
 
@@ -14244,7 +14311,7 @@ Reltio Data Sharing with Microsoft Fabric is now generally available. You can se
 
 This zero-copy integration enables you to build and consume analytics, BI solutions, and AI applications with trusted, governed data, while reducing compliance risks and avoiding the cost and complexity of data replication. It also enables you to access data in a simplified schema or a flattened format.
 
-For more information, see [Reltio Data Sharing with Microsoft Fabric at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+For more information, see [Reltio Data Sharing with Microsoft Fabric at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 **Data Pipelines now lives in Data Sharing**
 
@@ -14633,7 +14700,7 @@ Whether triggered by real-time events or scheduled jobs, the integration synchro
 
 **Reltio Data Sharing with Databricks** allows you to securely access AI-ready and trusted data from Reltio in near real time directly within Databricks, without moving or copying data. No traditional extract - load - transform (ELT) data pipeline steps required.
 
-This [Zero Copy integration](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) enables you to build and consume analytics, BI solutions, and AI applications with trusted, governed data, while reducing compliance risks and avoiding the cost and complexity of data replication. It also allows you to access data in a simplified schema or a flattened format.
+This [Zero Copy integration](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) enables you to build and consume analytics, BI solutions, and AI applications with trusted, governed data, while reducing compliance risks and avoiding the cost and complexity of data replication. It also allows you to access data in a simplified schema or a flattened format.
 
 | Get going with this feature | Get going with this feature |
 | --- | --- |
@@ -14642,7 +14709,7 @@ This [Zero Copy integration](https://docs.reltio.com/en/applications/data-integr
 | Target roles | DeveloperReltio ConfiguratorSolution Architect |
 | Configuration required | Yes |
 | Additional subscription required | Yes |
-| Find out more | [Reltio Data Sharing with Databricks at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) |
+| Find out more | [Reltio Data Sharing with Databricks at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) |
 
 ## Unstructured Data Studio
 
@@ -15954,7 +16021,7 @@ For more information, see [RDM legacy URL deprecation – Aug 2027](https://docs
 
 ## Additional object-level properties in Reltio Data Sharing with Databricks
 
-Reltio Data Sharing with Databricks now includes additional object-level properties in the supported [streaming tables](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/streaming-table-fields-in-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) in the data share. These properties provide more information about object types, merge outcomes, and event timing, which helps you trace changes and understand how records were processed in your shared data. Reltio adds each applicable property automatically, so you do not need to take any action.
+Reltio Data Sharing with Databricks now includes additional object-level properties in the supported [streaming tables](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/streaming-table-fields-in-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) in the data share. These properties provide more information about object types, merge outcomes, and event timing, which helps you trace changes and understand how records were processed in your shared data. Reltio adds each applicable property automatically, so you do not need to take any action.
 
 | Property | Type | Streaming tables it applies to | Description |
 | --- | --- | --- | --- |
@@ -15972,7 +16039,7 @@ The data type of each property depends on whether the property already exists in
 
 To change the data type of an existing property to its intended data type, contact [Reltio support](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
-For detailed field definitions and complete field lists for each streaming table, see [Streaming table fields for Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/streaming-table-fields-in-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+For detailed field definitions and complete field lists for each streaming table, see [Streaming table fields for Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/streaming-table-fields-in-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 ## Improved language matching for localized RDM values
 
@@ -16334,7 +16401,7 @@ Monitoring data share is now available for each of your data shares in the **Dat
 
 Available in **Console > Data Sharing > Data Share**. Select **Monitor** for a data share to open its Monitoring page.
 
-For more information, see [Monitoring data share](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/monitoring-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) and [View data sharing activity](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/monitoring-data-share/view-data-sharing-activity?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+For more information, see [Monitoring data share](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/monitoring-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) and [View data sharing activity](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/monitoring-data-share/view-data-sharing-activity?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 ## Real-time address suggestions with Address autocomplete
 
@@ -16348,7 +16415,7 @@ Reltio Data Sharing with Databricks shared entity, relation, and interaction obj
 
 New Reltio tenants that enable Reltio Data Sharing with Databricks receive streaming tables automatically, with no additional configuration required. Tenants with an existing Databricks data share continue using materialized views. However, we strongly recommend upgrading your data shares to use streaming tables. Contact [Reltio Support](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) to upgrade your tenant and existing data shares to streaming tables.
 
-For more information, see [Best practices for Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+For more information, see [Best practices for Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 
 
@@ -17070,7 +17137,7 @@ With this added context, teams can better understand where values came from, wha
 | Target roles | , , , |
 | Configuration required | Yes |
 | Additional subscription required | Yes |
-| Find out more | [Reltio data sharing - essentials](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) |
+| Find out more | [Reltio data sharing overview: subscriptions activated on or after 21 September 2026](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) |
 
 ## Reltio AgentFlow is now Autonomous agents
 
@@ -93582,7 +93649,29 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured Category to Category relationship type that comes with the SAP Reltio's velocity pack for Retail. Use this relationship type when you want to identify connections between two ProductCategory entity types.
 
-*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vRRqY1Fib-4oXg4ISsXr5vMmb3wyxCx3pdpEUR9Q4Fc3LxDUDRZoIBUmJk4YGI4Z79p_ywD-U0VZ_pD/pubhtml?gid=2019403819&single=true&widget=true&headers=false&chrome=false]*
+**Category to Category**
+- **URI:** configuration/relationTypes/CategorytoCategory
+- **Label:** Category to Category
+- **Description:** Self-referential ProductCategory relationship establishing the parent-child merchandise hierarchy. Effective dating preserves historical reporting through a reclassification.
+- **Type:** 
+- **Direction:** 
+- **Implicit:** false
+- **Start Object:** ProductCategory
+- **Start Label:** CategoryHasCategory
+- **End Object:** ProductCategory
+- **End Label:** ProductCategory
+
+
+| Name | Label | Type | Description | Survivorship | Match Fields (nested) | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **CategoryID** | Category ID | String | Identifier of the child category. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/CategoryID |
+| **CategoryName** | Category Name | String | Name of the child category. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/CategoryName |
+| **Description** | Description | String | Description of the link. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/Description |
+| **ParentCategoryID** | Parent Category ID | String | Identifier of the parent category. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/ParentCategoryID |
+| **HierarchyLevel** | Hierarchy Level | String | Depth of the child node within the hierarchy. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/HierarchyLevel |
+| **IsActive** | Is Active | String | Whether the link is currently in effect. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/IsActive |
+| **StartDate** | Start Date | Timestamp | Start of the link validity. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/StartDate |
+| **EndDate** | End Date | Timestamp | End of the link validity. | LUD |  | false | false | false | false | false |  | configuration/relationTypes/CategorytoCategory/attributes/EndDate |
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -110271,8 +110360,6 @@ POST {ApplicationURL}/api/{tenantId}/cleanse
 Body (optional):
 
 JSON Array of entity URIs to re-cleanse. Only these entities will be re-cleansed in this case.
-
-> **Note:** This task processes entities only. To re-cleanse relationships, see [r api entitities recleanserelation](https://docs.reltio.com/search?q=r-api-entitities-recleanserelation&utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 
 
@@ -222588,11 +222675,11 @@ Click the notification for a match rule to navigate directly to the **MATCH RULE
 
 Learn how you can assign users to receive notifications from a few Reltio services.
 
-Reltio Multidomain MDMReltio Intelligent 360
-
 A Notification service provides a means to deliver a message to a set of recipients. For more information about Notifications, see [Notifications page](https://docs.reltio.com/en/applications/console/configuration-applications/notification-management-at-a-glance/notifications-page?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 Select `Notification Management` from the `Console` page to access the application or navigate to [notificationMgmt](https://console.reltio.com/notificationMgmt).
+
+This topic applies to the following products:Reltio Multidomain MDMReltio Intelligent 360
 
 *Image: console_notification_management.png*
 
@@ -222612,7 +222699,7 @@ The user added will receive emails and notifications in Reltio with information 
 
 ## Data pipeline notification types
 
-Reltio Data Pipeline notify and send email alerts to recipients recipients when a credential is invalid or expired, or when an Azure staging SAS token is approaching expiration, so that administrators can resolve the issue before pipeline processing is disrupted. Configure recipients by selecting the **Edit** icon for a notification service and selecting users from **Who will receive the notification**.
+Reltio Data Pipeline notify and send email alerts to recipients when a credential is invalid or expired, or when an Azure staging SAS token is approaching expiration, so that administrators can resolve the issue before pipeline processing is disrupted. Configure recipients by selecting the **Edit** icon for a notification service and selecting users from **Who will receive the notification**.
 
 The following table describes when each Data Pipeline notification is sent and the corresponding recovery action:
 
@@ -225807,10 +225894,10 @@ Reltio **Data Share** provides a zero-copy integration between the Reltio Contex
 
 Reltio supports:
 
-- Microsoft Fabric, see [Reltio Data Sharing with Microsoft Fabric at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+- Microsoft Fabric, see [Reltio Data Sharing with Microsoft Fabric at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 - 
 
-  Databricks, see [Reltio Data Sharing with Databricks at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+  Databricks, see [Reltio Data Sharing with Databricks at a glance](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 ## Navigate to Data Share
 
@@ -225818,7 +225905,7 @@ Reltio supports:
 
 *Image: i-apps-console-tenantmgmt-sharing.png*
 
-To get going, see the topics to configure each supported cloud data warehouse, for example [Configure Data Sharing with MS Fabric using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric/configure-data-sharing-with-ms-fabric-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) or [Configure Data Sharing with Databricks using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/configure-data-sharing-with-databricks-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+To get going, see the topics to configure each supported cloud data warehouse, for example [Configure Data Sharing with MS Fabric using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric/configure-data-sharing-with-ms-fabric-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) or [Configure Data Sharing with Databricks using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/configure-data-sharing-with-databricks-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 
 
@@ -228735,8 +228822,10 @@ The conversation interface includes the following features in every view:
 
 **Source:** https://docs.reltio.com/en/applications/hub/bulk-match-review-at-a-glance/bulk-match-review-navigation?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
+**Keywords:** bulk match review navigation, open bulk match review in hub, bulk match review anatomy, switch between review modes, review potential matches in bulk, label potential matches in bulk, filter operational values, navigation, reviewing, resolving
 
-Learn how to find your way around with Bulk match review
+
+Learn about Bulk match review navigation.
 
 > **Note:** This feature is available to limited users through the Reltio Early Access (EA) program. Interested in finding out more about this feature or participating in our EA program? Get details in topic Early Access (EA) features.
 
@@ -228756,16 +228845,27 @@ If `No results found` is displayed, use Search to select a specific profile whos
 
 The **Bulk match** page contains tabs for the entity types defined for the specified profile, for example, Location, Individual, Organization, and Household.
 
-To review potential matches in bulk, select one or more check boxes from the **Profile** column. The **Match Review** bar then prompts you to choose between:
+If you enabled Reviewing mode, use the mode drop-down list in the upper-right corner of the page to choose how you work with potential matches:
+
+- **Resolving (apply changes to data)**: Make changes directly to your data. Actions such as merge immediately update records in the system.
+- **Reviewing (evaluate without changing data)**: Give feedback on potential matches without changing any data. Your responses help calculate the match precision score.
+
+In Resolving mode, to review potential matches in bulk, select one or more check boxes from the **Profile** column. The **Match Review** bar then prompts you to choose between:
 
 - **MERGE ALL**, or
 - **NOT A MATCH**.
 
-  > **Attention:** The maximum number of profile pairs you can apply **MERGE ALL** or **NOT A MATCH** to in a single request is 25.
+  > **Attention:** The maximum number of profile pairs you can apply **MERGE ALL** or **NOT A MATCH** to in a single request is 100 by default. Your tenant might use a different limit.
+
+
 
 *Image: ui_bulkmatchmain.png*
 
 For instructions on how to perform your data unification and management tasks using this application, see [Review and resolve matches in bulk](https://docs.reltio.com/en/objectives/manage-profiles/profile-management-at-a-glance/profile-management-operation/review-and-resolve-matches-in-bulk?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+In Reviewing mode, point to a pair and select the thumbs-up icon (**Agree**) or the thumbs-down icon (**Disagree**). You can also select one or more check boxes from the **Profile** column. The **Match Review** bar then prompts you to choose between **AGREE** or **DISAGREE**. The page header shows the number of pairs you have reviewed. Reviewing a pair does not merge or exclude any profile.
+
+For instructions on how to label match pairs in Reviewing mode, see [Label match pairs in Bulk match review](https://docs.reltio.com/en/objectives/manage-profiles/profile-management-at-a-glance/profile-management-operation/label-match-pairs-in-bulk-match-review?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 ## Filter Operational Values (OVs)
 
@@ -267962,7 +268062,7 @@ When a Data Pipeline is disabled, tenant data is not exported to the destination
 
 Learn how to resolve outdated entity URIs in the relationship dataset after an entity merge.
 
-The `startObject` and `endObject` fields store the URIs of the two entities in a relationship. After a merge, either field can still contain the URI of an entity that lost the merge, so a lookup by the winning entity’s URI can miss that relationship. This affects Data Share datasets for [Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) and [Microsoft Fabric](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), and in data pipeline datasets for [Snowflake](https://docs.reltio.com/en/applications/data-integrations/data-pipelines-at-a-glance/reltio-data-pipeline-for-snowflake-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Databricks](https://docs.reltio.com/en/applications/data-integrations/data-pipelines-at-a-glance/reltio-data-pipeline-for-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), and [BigQuery](https://docs.reltio.com/en/applications/data-integrations/data-pipelines-at-a-glance/reltio-data-pipeline-for-gbq-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+The `startObject` and `endObject` fields store the URIs of the two entities in a relationship. After a merge, either field can still contain the URI of an entity that lost the merge, so a lookup by the winning entity’s URI can miss that relationship. This affects Data Share datasets for [Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) and [Microsoft Fabric](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), and in data pipeline datasets for [Snowflake](https://docs.reltio.com/en/applications/data-integrations/data-pipelines-at-a-glance/reltio-data-pipeline-for-snowflake-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), [Databricks](https://docs.reltio.com/en/applications/data-integrations/data-pipelines-at-a-glance/reltio-data-pipeline-for-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), and [BigQuery](https://docs.reltio.com/en/applications/data-integrations/data-pipelines-at-a-glance/reltio-data-pipeline-for-gbq-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 To resolve this, resync your relationship data as follows:
 
@@ -268492,17 +268592,19 @@ A dataset or view with current winner entity references in both start and end ob
 
 ---
 
-# Best practices for Reltio data sharing with Microsoft Fabric - essentials
+# Best practices for Reltio data sharing with Microsoft Fabric
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Microsoft Fabric - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Microsoft Fabric
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials/best-practices-for-reltio-data-sharing-with-microsoft-fabric---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric/best-practices-for-reltio-data-sharing-with-microsoft-fabric?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Microsoft Fabric data share best practices, Data Share usage guidelines, streaming tables querying, supported data sets, analytics workloads, data engineering workflows, BI and reporting integration, ML pipelines, landing tables, 490 type limit, hierarchical All Values schema, four hour data synchronization, Reltio data sharing with Microsoft Fabric - essentials
 
 
-Learn about recommended practices for using streaming tables in Reltio data sharing with Microsoft Fabric - essentials so that you can query the supported tables and avoid unsupported downstream usage.
+Learn about recommended practices for using streaming tables in Reltio data sharing with Microsoft Fabric so that you can query the supported tables and avoid unsupported downstream usage.
+
+## 
 
 ## Recommended practices
 
@@ -268535,7 +268637,7 @@ Use the following tables to query data.
 
 These tables use the hierarchical All Values schema, which includes all values available for each attribute.
 
-> **Note:** Data synchronization is triggered every four hours. The time required for updates to become available in the shared tables depends on the volume of data to be processed and the processing duration.
+> **Note:** Data synchronization is triggered every eight hours. The time required for updates to become available in the shared tables depends on the volume of data to be processed and the processing duration.
 
 ## Practices to avoid
 
@@ -268547,19 +268649,19 @@ Do not use data shares to build downstream systems for non-analytics use cases.
 
 ---
 
-# Configure Reltio data sharing with Databricks - essentials
+# Configure Reltio data sharing with Databricks
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Databricks - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data sharing databricks, Reltio Data Sharing Essentials with Databricks, reltio data share adapter, create databricks delta share, reltio console data share setup, api based configuration databricks, delta sharing identifier databricks, data pipeline admin role, one share per tenant, test and production tenants
 
 
-Learn how to configure Reltio data sharing with Databricks - essentials using the Console UI or REST APIs.
+Learn how to configure Reltio data sharing with Databricks using the Console UI or REST APIs.
 
-Reltio data sharing with Databricks - essentials shares your tenant data with a Databricks workspace through Open Sharing.
+Reltio data sharing with Databricks shares your tenant data with a Databricks workspace through Open Sharing.
 
 Before configuring a data share with Databricks, confirm that your tenant is eligible and that you have the required configuration details and privileges.
 
@@ -268567,7 +268669,7 @@ Before configuring a data share with Databricks, confirm that your tenant is eli
 | --- | --- |
 | Reltio tenant | Tenant ID and environment name |
 | Supported tenant types | Test or production |
-| Data sharing subscription | Active subscription for Reltio data sharing with Databricks - essentials |
+| Data sharing subscription | Active subscription for Reltio data sharing with Databricks |
 | Databricks Open Sharing Identifier | Open Sharing identifier of the target Databricks environment |
 | User permissions | `ROLE_DATA_PIPELINE_ADMIN` or equivalent |
 
@@ -268577,38 +268679,38 @@ Before configuring a data share with Databricks, confirm that your tenant is eli
 
 > **Note:** Each tenant supports a single active All Values data share only.
 
-## Configuration methods for Reltio data sharing with Databricks - essentials
+## Configuration methods for Reltio data sharing with Databricks
 
 To create a new Databricks data share, choose the method that best fits your environment:
 
-- [Configure Reltio data sharing with Databricks - essentials using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs): Uses the Console UI for guided setup.
-- [Configure Reltio data sharing with Databricks - essentials using APIs](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs): Uses REST APIs to programmatically configure the share.
+- [Configure Reltio data sharing with Databricks using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs): Uses the Console UI for guided setup.
+- [Configure Reltio data sharing with Databricks using APIs](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs): Uses REST APIs to programmatically configure the share.
 
 
 
 ---
 
-# Configure Reltio data sharing with Microsoft Fabric - essentials
+# Configure Reltio data sharing with Microsoft Fabric
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Microsoft Fabric - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Microsoft Fabric
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data sharing microsoft fabric, Reltio Data Sharing Essentials with Microsoft Fabric, reltio console data share setup, ui based configuration microsoft fabric, api based configuration fabric integration, check prerequisites for data sharing, subscription required for data sharing, recipient email for fabric data share, tenant admin configure data sharing, one share per tenant, test and production tenants, integration, governance, analytics
 
 
-Learn how to configure Reltio data sharing with Microsoft Fabric - essentials using the Console UI or REST APIs.
+Learn how to configure Reltio data sharing with Microsoft Fabric using the Console UI or REST APIs.
 
-Reltio data sharing with Microsoft Fabric - essentials shares your tenant data with a Microsoft Fabric Lakehouse.
+Reltio data sharing with Microsoft Fabric shares your tenant data with a Microsoft Fabric Lakehouse.
 
-Before configuring Reltio data sharing with Microsoft Fabric - essentials, confirm that your tenant is eligible and that you have the required configuration details and privileges.
+Before configuring Reltio data sharing with Microsoft Fabric, confirm that your tenant is eligible and that you have the required configuration details and privileges.
 
 | Prerequisite | Required information |
 | --- | --- |
 | Reltio tenant | Tenant ID and environment name |
 | Supported tenant types | Test or production |
-| Data sharing subscription | Active subscription for Reltio data sharing with Microsoft Fabric - essentials |
+| Data sharing subscription | Active subscription for Reltio data sharing with Microsoft Fabric |
 | Fabric tenant details | Region and availability zone of the Fabric instance |
 | Recipient information | Email address of Fabric recipient for the data share |
 | Permissions | `ROLE_DATA_PIPELINE_ADMIN` or equivalent |
@@ -268619,36 +268721,40 @@ Before configuring Reltio data sharing with Microsoft Fabric - essentials, confi
 
 > **Note:** Each tenant supports a single active All Values data share only.
 
-## Configuration methods for Reltio data sharing with Microsoft Fabric - essentials
+## Configuration methods for Reltio data sharing with Microsoft Fabric
 
 To create a new Microsoft Fabric data share, choose the method that best fits your environment: 
 
 - 
 
-  [Configure Reltio data sharing with Microsoft Fabric - essentials using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs): Uses the Console UI for guided setup.
+  [Configure Reltio data sharing with Microsoft Fabric using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs): Uses the Console UI for guided setup.
 - 
 
-  [Configure Reltio data sharing with Microsoft Fabric - essentials using APIs](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs): Uses REST APIs to programmatically configure the share.
+  [Configure Reltio data sharing with Microsoft Fabric using APIs](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs): Uses REST APIs to programmatically configure the share.
 
 
 
 ---
 
-# Monitoring data share for Reltio data sharing - essentials
+# Monitoring data share for Reltio data sharing
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/monitoring-data-share-for-reltio-data-sharing---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/monitoring-data-share-for-reltio-data-sharing?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** monitor data sharing in reltio, Reltio Data Sharing Essentials monitoring, data volume processed per data share, messages sent across data shares, track data share activity, confirm data sharing is working, data sharing monitoring, data volume, messages sent, data share
 
 
 Learn about the data volume and messages processed for your data shares.
 
-Monitoring data share shows the data volume and the CRUD events processed within a time period for the data shares set up in your Reltio tenant. Review these [measures](#concept-9408/section-7243) to monitor the throughput of the data shared with your cloud data warehouse.
+Monitoring data share shows the data volume and the CRUD events processed within a time period for the data shares set up in your Reltio tenant. Review these [measures](#concept-9408/section-7243)
 
-To see these measures for a specific data share, [view data sharing activity](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/monitoring-data-share-for-reltio-data-sharing---essentials/view-share-activity-in-reltio-data-sharing---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) in the console.
+
+
+to monitor the throughput of the data shared with your cloud data warehouse.
+
+To see these measures for a specific data share, [view data sharing activity](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/monitoring-data-share-for-reltio-data-sharing/view-share-activity-in-reltio-data-sharing?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) in the console.
 
 ## Monitoring measures
 
@@ -268661,26 +268767,23 @@ Monitoring covers two measures of data sharing activity:
 
 ---
 
-# Reltio data sharing - essentials
+# Reltio data sharing overview: subscriptions activated on or after 21 September 2026
 
-> **Section:** Applications > Data Integrations
+> **Section:** Applications > Data Integrations > Reltio data sharing
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Reltio Data Sharing Essentials, zero copy integrations overview, use zero copy in reltio, how to enable zero copy, cloud data warehouse governance, share data with databricks and microsoft fabric, four hour data refresh, schema evolution data share, test and production tenants, integration, governance, analytics, ai/ml
 
 
-Learn about Reltio data sharing - essentials and how it delivers data from the Reltio Context Intelligence Platform to your cloud data warehouses.
+Learn about Reltio data sharing and how it delivers data from the Reltio Context Intelligence Platform to your cloud data warehouses.
 
-Reltio data sharing - essentials delivers data from the Reltio Context Intelligence Platform directly to your cloud data warehouses for analytics, business intelligence, and AI/ML workloads.
+Reltio data sharing delivers data from the Reltio Context Intelligence Platform directly to your cloud data warehouses for analytics, business intelligence, and AI/ML workloads.
 
-> **Important:** Reltio Data Sharing - essentials is supported only for Reltio non-BCE tenants. It is not supported for Reltio Business Critical Edition (BCE) tenants.
+> **Important:** Reltio Data Sharing is supported only for Reltio non-BCE tenants. It is not supported for Reltio Business Critical Edition (BCE) tenants.
 
-The following roles use Reltio data sharing - essentials:
-
-- 
-
+The following roles use Reltio data sharing:
 
 - 
 
@@ -268688,20 +268791,23 @@ The following roles use Reltio data sharing - essentials:
 - 
 
 
+- 
 
-## How Reltio data sharing - essentials works
 
-Reltio data sharing - essentials securely makes trusted data from the Reltio Context Intelligence Platform available to supported cloud data platforms without requiring traditional data movement or duplication. By eliminating the need for ETL/ELT-based data replication, it helps reduce operational complexity and data redundancy while supporting security and governance requirements. Data synchronization is triggered every four hours, enabling Reltio data to be used for advanced analytics, business intelligence, and AI/ML workloads.
+
+## How Reltio data sharing works
+
+Reltio data sharing securely makes trusted data from the Reltio Context Intelligence Platform available to supported cloud data platforms without requiring traditional data movement or duplication. By eliminating the need for ETL/ELT-based data replication, it helps reduce operational complexity and data redundancy while supporting security and governance requirements. Data synchronization is triggered every eight hours, enabling Reltio data to be used for advanced analytics, business intelligence, and AI/ML workloads.
 
 *Image: reltio_data_sharing_essentials.png*
 
-## Benefits of data sharing - essentials
+## Benefits of data sharing
 
-Delivering trusted data to cloud data platforms can introduce challenges related to data movement, operational complexity, cost, and governance. Reltio data sharing - essentials addresses these challenges by:
+Delivering trusted data to cloud data platforms can introduce challenges related to data movement, operational complexity, cost, and governance. Reltio data sharing addresses these challenges by:
 
 - 
 
-  Enabling timely access to Reltio data for analytics, business intelligence, and AI/ML workloads, with data synchronization triggered every four hours.
+  Enabling timely access to Reltio data for analytics, business intelligence, and AI/ML workloads, with data synchronization triggered every eight hours.
 - 
 
   Reducing infrastructure and storage overhead by minimizing the need to move and maintain duplicate copies of data.
@@ -268712,11 +268818,11 @@ Delivering trusted data to cloud data platforms can introduce challenges related
 
   Simplifying downstream consumption by providing Reltio data in a consumption-optimized format.
 
-## When to use data sharing - essentials
+## When to use data sharing
 
 - 
 
-  Make trusted Reltio data available directly in supported cloud data platforms, with data synchronization triggered every four hours.
+  Make trusted Reltio data available directly in supported cloud data platforms, with data synchronization triggered every eight hours.
 - 
 
   Minimize data movement and duplication while enabling downstream consumption of Reltio data.
@@ -268724,14 +268830,14 @@ Delivering trusted data to cloud data platforms can introduce challenges related
 
   Enable analytics, business intelligence, AI/ML, and reporting use cases using trusted data from the Reltio Context Intelligence Platform.
 
-## Products that include Reltio data sharing - essentials
+## Products that include Reltio data sharing
 
 - Reltio Multidomain MDM
 - Reltio Intelligent 360
 
-## Schema evolution in data sharing - essentials
+## Schema evolution in data sharing
 
-Schema evolution in Reltio data sharing - essentials refers to additive changes to the structure of your data, such as adding new attributes, entity types, relationship types, or interaction types. When you make an additive change to the structure of your data in Reltio, Reltio automatically synchronizes it to the data share and creates new columns or tables as needed.
+Schema evolution in Reltio data sharing refers to additive changes to the structure of your data, such as adding new attributes, entity types, relationship types, or interaction types. When you make an additive change to the structure of your data in Reltio, Reltio automatically synchronizes it to the data share and creates new columns or tables as needed.
 
 Data sharing supports only the following new additions:
 
@@ -268748,25 +268854,25 @@ Data sharing supports only the following new additions:
 
   Interaction types
 
-Reltio data sharing - essentials does not support automatic schema evolution in the case of deleting an attribute or changing the data type of an existing attribute. When you make one of these changes in Reltio, Reltio does not apply it to the data share. The existing tables keep the deleted attributes. A change in data type might affect the data share and requires recreation of the data share.
+Reltio data sharing does not support automatic schema evolution in the case of deleting an attribute or changing the data type of an existing attribute. When you make one of these changes in Reltio, Reltio does not apply it to the data share. The existing tables keep the deleted attributes. A change in data type might affect the data share and requires recreation of the data share.
 
 
 
 ---
 
-# Reltio data sharing with Databricks - essentials
+# Reltio data sharing with Databricks
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** reltio data sharing essentials databricks, databricks zerocopy integration, delta sharing reltio databricks, zero copy data exchange, configure data sharing with databricks, analytics integration databricks, data lakehouse integration, delta lake open table format, hierarchical schema all values, four hour data refresh
 
 
-Learn about Reltio data sharing with Databricks - essentials and how it shares data with your Databricks Unity Catalog using Open Sharing.
+Learn about Reltio data sharing with Databricks and how it shares data with your Databricks Unity Catalog using Open Sharing.
 
-Reltio data sharing with Databricks - essentials delivers data directly into your Databricks Unity Catalog using Open Sharing.
+Reltio data sharing with Databricks delivers data directly into your Databricks Unity Catalog using Open Sharing.
 
 The following roles use Reltio data sharing with Databricks:
 
@@ -268778,22 +268884,22 @@ The following roles use Reltio data sharing with Databricks:
 
 -
 
-## Reltio data sharing with Databricks - essentials overview
+## Reltio data sharing with Databricks overview
 
-Reltio data sharing with Databricks - essentials provides a single, governed data share that makes trusted Reltio data available directly in Databricks Unity Catalog without physically moving or duplicating the data. Data synchronization is triggered every four hours, with the time required for updates to become available depending on the volume of data to be processed and the processing duration. This provides a predictable and efficient foundation for analytics, machine learning, AI, and other downstream data workloads.
+Reltio data sharing with Databricks provides a single, governed data share that makes trusted Reltio data available directly in Databricks Unity Catalog without physically moving or duplicating the data. Data synchronization is triggered every eight hours, with the time required for updates to become available depending on the volume of data to be processed and the processing duration. This provides a predictable and efficient foundation for analytics, machine learning, AI, and other downstream data workloads.
 
 *Image: reltio_data_sharing_essentials_databricks.png*
 
-## Benefits of Reltio data sharing with Databricks - essentials
+## Benefits of Reltio data sharing with Databricks
 
-Reltio data sharing with Databricks - essentials enables you to:
+Reltio data sharing with Databricks enables you to:
 
 - 
 
   Eliminate ETL complexity by accessing Reltio data directly in Databricks without manually moving or replicating it, reducing operational overhead.
 - 
 
-  Access regularly synchronized data for analytics and business intelligence, with data synchronization triggered every four hours. The time required for updates to become available depends on the volume of data to be processed and the processing duration.
+  Access regularly synchronized data for analytics and business intelligence, with data synchronization triggered every eight hours. The time required for updates to become available depends on the volume of data to be processed and the processing duration.
 - 
 
   Maintain security, compliance, and governance while accessing Reltio data through a governed sharing mechanism.
@@ -268804,9 +268910,9 @@ Reltio data sharing with Databricks - essentials enables you to:
 
   Access comprehensive Reltio data through the All Values schema, including operational and non-operational values for each attribute, with crosswalks data lineage supporting richer analytics and downstream use cases.
 
-## When to use Reltio data sharing with Databricks - essentials
+## When to use Reltio data sharing with Databricks
 
-Consider Reltio data sharing with Databricks - essentials when you need to: 
+Consider Reltio data sharing with Databricks when you need to: 
 
 - 
 
@@ -268821,32 +268927,32 @@ Consider Reltio data sharing with Databricks - essentials when you need to:
 
   Access key Reltio data objects in Databricks, including entities, relationships, interactions, matches, merges, and links.
 
-## Products that include Reltio data sharing with Databricks - essentials
+## Products that include Reltio data sharing with Databricks
 
 - Reltio Multidomain MDM
 - Reltio Intelligent 360
 
-Create data shares in **Console** under **Data Sharing**. Learn how the integration works in [Reltio data sharing with Databricks - essentials architecture](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/reltio-data-sharing-with-databricks---essentials-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), then follow [Configure Reltio data sharing with Databricks - essentials](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) to set up a data share.
+Create data shares in **Console** under **Data Sharing**. Learn how the integration works in [Reltio data sharing with Databricks architecture](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/reltio-data-sharing-with-databricks-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), then follow [Configure Reltio data sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) to set up a data share.
 
 
 
 ---
 
-# Reltio data sharing with Databricks - essentials architecture
+# Reltio data sharing with Databricks architecture
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Databricks - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/reltio-data-sharing-with-databricks---essentials-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/reltio-data-sharing-with-databricks-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** microsoft fabric data share architecture, reltio fabric adapter architecture, delta lake table format fabric, onelake lakehouse integration, reltio data pipeline service, fabric workspace data sharing, power bi copilot consumption, four hour data refresh
 
 
-Learn about the Reltio data sharing with Databricks - essentials architecture and how it shares Delta Lake-formatted data with your Databricks Unity Catalog.
+Learn about the Reltio data sharing with Databricks architecture and how it shares Delta Lake-formatted data with your Databricks Unity Catalog.
 
-Reltio data sharing with Databricks - essentials automates the infrastructure required to prepare and share Delta Lake-formatted Reltio data with your Databricks Unity Catalog using Open Sharing. The Reltio Databricks architecture provides secure and governed access to trusted Reltio data for analytics, business intelligence, and AI/ML workloads, without requiring customers to move or maintain separate copies of the shared data.
+Reltio data sharing with Databricks automates the infrastructure required to prepare and share Delta Lake-formatted Reltio data with your Databricks Unity Catalog using Open Sharing. The Reltio Databricks architecture provides secure and governed access to trusted Reltio data for analytics, business intelligence, and AI/ML workloads, without requiring customers to move or maintain separate copies of the shared data.
 
-The following roles use the Reltio data sharing with Databricks - essentials: 
+The following roles use the Reltio data sharing with Databricks: 
 
 - 
 
@@ -268860,7 +268966,7 @@ The following diagram shows how Reltio shares data with your Databricks workspac
 
 *Image: reltio_data_sharing_essentials_image_2.png*
 
-## How the Reltio data sharing with Databricks - essentials architecture works
+## How the Reltio data sharing with Databricks architecture works
 
 The diagram above illustrates how data flows from the Reltio Context Intelligence Platform to your Databricks environment:
 
@@ -268869,7 +268975,7 @@ The diagram above illustrates how data flows from the Reltio Context Intelligenc
   Data Pipeline Service in Reltio: Data from the Reltio Context Intelligence Platform, including entities, relationships, and interactions, is processed by the Data Pipeline Service, which queues, stages, and prepares the data for sharing.
 - 
 
-  Data sharing with Databricks: The data is transformed into the open Delta Lake table format and securely shared using the sharing identifier provided during data share setup. With Reltio data sharing with Databricks - essentials, data synchronization is triggered every four hours. The time required for updates to become available depends on the volume of data to be processed and the processing duration.
+  Data sharing with Databricks: The data is transformed into the open Delta Lake table format and securely shared using the sharing identifier provided during data share setup. With Reltio data sharing with Databricks, data synchronization is triggered every eight hours. The time required for updates to become available depends on the volume of data to be processed and the processing duration.
 - 
 
   Consumption in Databricks: Once the shared data is available through Unity Catalog, you can use Databricks services and applications to query, analyze, govern, and consume the data for downstream use cases.
@@ -268878,27 +268984,27 @@ The diagram above illustrates how data flows from the Reltio Context Intelligenc
 
 With this architecture, your tenant receives Reltio data directly in your own Databricks Unity Catalog. You can use the data for analytics, reporting, and compliance without additional integration work.
 
-To set up a data share, see [Configure Reltio data sharing with Databricks - essentials](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+To set up a data share, see [Configure Reltio data sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 
 
 ---
 
-# Reltio data sharing with Microsoft Fabric - essentials
+# Reltio data sharing with Microsoft Fabric
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** reltio data sharing essentials microsoft fabric, microsoft fabric zerocopy integration, share data with microsoft fabric lakehouse, enable data governance in fabric, when to use microsoft fabric sharing, configure data sharing in console, onelake storage, hierarchical schema all values, four hour data refresh, integration, governance, analytics, ai/ml
 
 
-Learn about Reltio data sharing with Microsoft Fabric - essentials and how it shares data with your Microsoft Fabric Lakehouse.
+Learn about Reltio data sharing with Microsoft Fabric and how it shares data with your Microsoft Fabric Lakehouse.
 
-Reltio data sharing with Microsoft Fabric - essentials shares data directly with your Microsoft Fabric Lakehouse.
+Reltio data sharing with Microsoft Fabric shares data directly with your Microsoft Fabric Lakehouse.
 
-The following roles use Reltio data sharing with Microsoft Fabric- essentials:
+The following roles use Reltio data sharing with Microsoft Fabric:
 
 - 
 
@@ -268908,22 +269014,22 @@ The following roles use Reltio data sharing with Microsoft Fabric- essentials:
 
 -
 
-## Reltio data sharing with Microsoft Fabric - essentials overview
+## Reltio data sharing with Microsoft Fabric overview
 
-Reltio data sharing with Microsoft Fabric - essentials provides a single, governed data share that makes trusted Reltio data available directly in your Microsoft Fabric Lakehouse without physically moving or duplicating the data. Data synchronization is triggered every four hours, with the time required for updates to become available depending on the volume of data to be processed and the processing duration. This provides a predictable and efficient foundation for analytics, machine learning, AI, and other downstream data workloads.
+Reltio data sharing with Microsoft Fabric provides a single, governed data share that makes trusted Reltio data available directly in your Microsoft Fabric Lakehouse without physically moving or duplicating the data. Data synchronization is triggered every eight hours, with the time required for updates to become available depending on the volume of data to be processed and the processing duration. This provides a predictable and efficient foundation for analytics, machine learning, AI, and other downstream data workloads.
 
 *Image: reltio_data_sharing_essentials_MS_fabric.png*
 
-## Benefits of Reltio data sharing with Microsoft Fabric - essentials
+## Benefits of Reltio data sharing with Microsoft Fabric
 
-Reltio data sharing with Microsoft Fabric - essentials enables you to:
+Reltio data sharing with Microsoft Fabric enables you to:
 
 - 
 
   Eliminate ETL complexity by accessing Reltio data directly in Microsoft Fabric without manually moving or replicating it, reducing operational overhead.
 - 
 
-  Access regularly synchronized data for analytics and business intelligence, with data synchronization triggered every four hours. The time required for updates to become available depends on the volume of data to be processed and the processing duration.
+  Access regularly synchronized data for analytics and business intelligence, with data synchronization triggered every eight hours. The time required for updates to become available depends on the volume of data to be processed and the processing duration.
 - 
 
   Maintain security, compliance, and governance while accessing Reltio data through a governed sharing mechanism.
@@ -268934,9 +269040,9 @@ Reltio data sharing with Microsoft Fabric - essentials enables you to:
 
   Access comprehensive Reltio data through the All Values schema, including operational and non-operational values for each attribute, with crosswalks data lineage supporting richer analytics and downstream use cases.
 
-## When to use Reltio data sharing with Microsoft Fabric - essentials
+## When to use Reltio data sharing with Microsoft Fabric
 
-Consider Reltio data sharing with Microsoft Fabric - essentials when you need:
+Consider Reltio data sharing with Microsoft Fabric when you need:
 
 - 
 
@@ -268951,36 +269057,36 @@ Consider Reltio data sharing with Microsoft Fabric - essentials when you need:
 
   Access key Reltio data objects in Microsoft Fabric, including entities, relationships, interactions, matches, merges, and links.
 
-## Products that include Reltio data sharing with Microsoft Fabric - essentials
+## Products that include Reltio data sharing with Microsoft Fabric
 
 - Reltio Multidomain MDM
 - Reltio Intelligent 360
 
-Create data shares in **Console** under **Data Sharing**. Learn how the integration works in [Reltio data sharing with Microsoft Fabric - essentials architecture](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials/reltio-data-sharing-with-microsoft-fabric---essentials-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), then follow [Configure Reltio data sharing with Microsoft Fabric - essentials](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) to set up a data share.
+Create data shares in **Console** under **Data Sharing**. Learn how the integration works in [Reltio data sharing with Microsoft Fabric architecture](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric/reltio-data-sharing-with-microsoft-fabric-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs), then follow [Configure Reltio data sharing with Microsoft Fabric](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) to set up a data share.
 
 
 
 ---
 
-# Reltio data sharing with Microsoft Fabric - essentials architecture
+# Reltio data sharing with Microsoft Fabric architecture
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Microsoft Fabric - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Microsoft Fabric
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials/reltio-data-sharing-with-microsoft-fabric---essentials-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric/reltio-data-sharing-with-microsoft-fabric-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** microsoft fabric data share architecture, reltio fabric adapter architecture, delta lake table format fabric, onelake lakehouse integration, reltio data pipeline service, fabric workspace data sharing, power bi copilot consumption, four hour data refresh
 
 
 Learn how Reltio shares data with Microsoft Fabric.
 
-Reltio data sharing with Microsoft Fabric - essentials automates the infrastructure required to prepare and share Delta Lake-formatted Reltio data with Microsoft Fabric using External Sharing. This architecture provides secure and governed access to trusted Reltio data for analytics, business intelligence, and AI/ML workloads, without requiring customers to move or maintain separate copies of the shared data.
+Reltio data sharing with Microsoft Fabric automates the infrastructure required to prepare and share Delta Lake-formatted Reltio data with Microsoft Fabric using External Sharing. This architecture provides secure and governed access to trusted Reltio data for analytics, business intelligence, and AI/ML workloads, without requiring customers to move or maintain separate copies of the shared data.
 
 The following diagram shows how Reltio shares data with your Microsoft Fabric tenant:
 
 *Image: MF_removed_refresh_rate.png*
 
-## How the Reltio data sharing with Microsoft Fabric - essentials architecture works
+## How the Reltio data sharing with Microsoft Fabric architecture works
 
 The above diagram illustrates the flow of data from the Reltio Context Intelligence Platform to your Microsoft Fabric environment:
 
@@ -268989,7 +269095,7 @@ The above diagram illustrates the flow of data from the Reltio Context Intellige
   Data Pipeline Service in Reltio: Data from the Reltio Context Intelligence Platform, including entities, relationships, and interactions, is processed by the Data Pipeline Service, which queues, stages, and prepares the data for sharing.
 - 
 
-  Data share with Microsoft Fabric: The data is transformed into streaming tables and securely shared with the recipient specified during data share setup. With Reltio data sharing with Microsoft Fabric - essentials, data synchronization is triggered every four hours. The time required for updates to become available depends on the volume of data to be processed and the processing duration.
+  Data share with Microsoft Fabric: The data is transformed into streaming tables and securely shared with the recipient specified during data share setup. With Reltio data sharing with Microsoft Fabric, data synchronization is triggered every eight hours. The time required for updates to become available depends on the volume of data to be processed and the processing duration.
 - 
 
   Consumption in Microsoft Fabric: Once the shared data is available in the Lakehouse, you can use Microsoft Fabric services, including Power BI, Copilot, and other analytics tools, to query, analyze, govern, and consume the data.
@@ -268998,23 +269104,52 @@ The above diagram illustrates the flow of data from the Reltio Context Intellige
 
 With this architecture, your tenant receives Reltio data directly in your own Fabric workspace. You can use the data for analytics, reporting, and compliance without additional integration work.
 
-To set up a data share, see [Configure Reltio data sharing with Microsoft Fabric - essentials](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+To set up a data share, see [Configure Reltio data sharing with Microsoft Fabric](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 
 
 ---
 
-# Best practices for Reltio data sharing with Databricks - essentials
+# Reltio data sharing
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Databricks - essentials
+> **Section:** Applications > Data Integrations
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/best-practices-for-reltio-data-sharing-with-databricks---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** data sharing, Databricks, Microsoft Fabric
+
+
+Learn about Reltio data sharing and how it delivers trusted data from the Reltio Context Intelligence Platform to your cloud data platforms.
+
+Reltio data sharing makes trusted data from the Reltio Context Intelligence Platform available in supported cloud data platforms, such as Databricks and Microsoft Fabric. It does this without traditional data movement or duplication, so you can use Reltio data for analytics, business intelligence, and AI/ML workloads.
+
+> **Important:** The documentation you must follow depends on the date your Reltio data sharing subscription was activated.
+
+## Which documentation to use
+
+- If your subscription was activated **before September 21, 2026**, use the [Reltio data sharing overview: subscriptions activated before 21 September 2026](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+- If your subscription was activated **on or after September 21, 2026**, use the [Reltio data sharing overview: subscriptions activated on or after 21 September 2026](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+Both sets of documentation describe Reltio data sharing. Check the note at the top of each topic to confirm that it applies to your subscription.
+
+
+
+---
+
+# Best practices for Reltio data sharing with Databricks
+
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Databricks
+
+
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/best-practices-for-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** streaming tables best practices, Data Share usage guidelines, Streaming tables querying, Supported data sets, Analytics workloads, Data engineering workflows, BI and reporting integration, ML pipelines, Landing tables, 490 type limit, hierarchical schema all values, four hour refresh interval
 
 
-Learn about recommended practices for using streaming tables in Reltio data sharing with Databricks - essentials so that you can query the supported tables and avoid unsupported downstream usage.
+Learn about recommended practices for using streaming tables in Reltio data sharing with Databricks so that you can query the supported tables and avoid unsupported downstream usage.
+
+## 
 
 ## Recommended practices
 
@@ -269037,7 +269172,7 @@ These streaming tables use the hierarchical All Values schema, which includes al
 
 > **Note:** - 
 >
->   Data synchronization is triggered every four hours. The time required for updates to become available in the shared tables depends on the volume of data to be processed and the processing duration.
+>   Data synchronization is triggered every eight hours. The time required for updates to become available in the shared tables depends on the volume of data to be processed and the processing duration.
 > - 
 >
 >   The data share supports a cumulative maximum of 490 entity, relationship, and interaction types. If your business configuration contains more than 490 types, you must apply filtering to limit the data share to a maximum of 490 types.Contact [Reltio Support](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) to learn more about configuring the filter.
@@ -269063,17 +269198,19 @@ Do not use data shares to build downstream systems for non-analytics use cases.
 
 ---
 
-# Best practices for setting up Reltio data sharing with Databricks - essentials
+# Best practices for setting up Reltio data sharing with Databricks
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Databricks - essentials > Configure Reltio data sharing with Databricks - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Databricks > Configure Reltio data sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials/best-practices-for-setting-up-reltio-data-sharing-with-databricks---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks/best-practices-for-setting-up-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Databricks DataShare setup, DataShare sync best practices, Initial data load validation, Reltio data unification validation, Disable DataShare during initial load, Enable DataShare after validation, DataPipelineConfig configuration, Datashare adapter configuration, GET dataPipelineConfig API, PUT dataPipelineConfig API, syncToDataPipeline API, Initial full data sync sequence, Entity and relation data sync, Matches merges links sync, Interactions sync, Automatic data synchronization, Sequential data sync process, DataShare steady state behavior, Avoid early DataShare enablement, Avoid bulk sync performance issues, Data pipeline best practices, Reltio Databricks integration, DataShare configuration guidelines
 
 
 Follow these practices when you set up a Databricks data share so that the initial load and the ongoing sync perform as expected.
+
+## 
 
 ## Recommended practices
 
@@ -269199,17 +269336,19 @@ Do not trigger a full sync for all data sets simultaneously, as this can negativ
 
 ---
 
-# Best practices for setting up Reltio data sharing with Microsoft Fabric - essentials
+# Best practices for setting up Reltio data sharing with Microsoft Fabric
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Microsoft Fabric - essentials > Configure Reltio data sharing with Microsoft Fabric - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Microsoft Fabric > Configure Reltio data sharing with Microsoft Fabric
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials/best-practices-for-setting-up-reltio-data-sharing-with-microsoft-fabric---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric/best-practices-for-setting-up-reltio-data-sharing-with-microsoft-fabric?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Microsoft Fabric data share setup, data share sync best practices, Initial data load validation, Reltio data unification validation, Disable data share during initial load, Enable data share after validation, DataPipelineConfig configuration, data share adapter configuration, GET dataPipelineConfig API, PUT dataPipelineConfig API, syncToDataPipeline API, Initial full data sync sequence, Entity and relation data sync, Matches merges links sync, Interactions sync, Sequential data sync process, Avoid early data share enablement, Avoid bulk sync performance issues, Reltio Microsoft Fabric integration, Reltio data sharing with Microsoft Fabric - essentials
 
 
 Follow these practices when you set up a Microsoft Fabric data share so that the initial load and the ongoing sync perform as expected.
+
+## 
 
 ## Recommended practices
 
@@ -269333,12 +269472,12 @@ Do not trigger a full sync for all data sets simultaneously, as this can negativ
 
 ---
 
-# Data structure for Reltio data sharing with Databricks - essentials
+# Data structure for Reltio data sharing with Databricks
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Databricks - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/data-structure-for-reltio-data-sharing-with-databricks---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/data-structure-for-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Reltio Data Sharing Essentials with Databricks, Databricks shared schema, Databricks streaming tables, Delta Sharing, Open Sharing, landing tables and streaming tables, reltio_datashare schema name, hierarchical schema all values
 
@@ -269347,7 +269486,7 @@ Learn more about the schema and streaming tables shared with your Databricks wor
 
 ## 
 
-Reltio data sharing with Databricks - essentials provides your Databricks workspace with read-only access to Reltio-managed streaming tables through [Open Sharing](https://docs.databricks.com/aws/en/opensharing/).
+Reltio data sharing with Databricks provides your Databricks workspace with read-only access to Reltio-managed streaming tables through [Open Sharing](https://docs.databricks.com/aws/en/opensharing/).
 
 The shared schema contains streaming tables for entities, relations, interactions, matches, merges, and links. You can access these tables from Databricks SQL, notebooks, dashboards, and AI and machine learning workloads.
 
@@ -269372,25 +269511,25 @@ The shared schema organizes each Reltio data type into its corresponding landing
 | Merges | `merges_landingTable` | `merges` |
 | Links | `links_landingTable` | `links` |
 
-Data synchronization for each streaming table is triggered every four hours, with updates becoming available after the corresponding events have been processed. Landing tables are visible in the shared schema but are intended for internal processing and should not be used for downstream consumption or analysis.
+Data synchronization for each streaming table is triggered every eight hours, with updates becoming available after the corresponding events have been processed. Landing tables are visible in the shared schema but are intended for internal processing and should not be used for downstream consumption or analysis.
 
-[Best practices for Reltio data sharing with Databricks - essentials](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/best-practices-for-reltio-data-sharing-with-databricks---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) explains which tables to query.
+[Best practices for Reltio data sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/best-practices-for-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) explains which tables to query.
 
 
 
 ---
 
-# Streaming table fields in Reltio data sharing with Databricks - essentials
+# Streaming table fields in Reltio data sharing with Databricks
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Databricks - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/streaming-table-fields-in-reltio-data-sharing-with-databricks---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/streaming-table-fields-in-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Databricks streaming-table fields, Reltio Data Sharing Essentials with Databricks fields, Databricks entity streaming tables, Databricks relation streaming tables, Databricks interaction streaming tables, match merge link fields, hierarchical schema attributes
 
 
-Learn more about the fields available in Reltio data sharing with Databricks - essentials streaming tables.
+Learn more about the fields available in Reltio data sharing with Databricks streaming tables.
 
 ## 
 
@@ -269554,12 +269693,12 @@ The link streaming tables contain the following fields.
 
 ---
 
-# Configure Reltio data sharing with Databricks - essentials using APIs
+# Configure Reltio data sharing with Databricks using APIs
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Databricks - essentials > Configure Reltio data sharing with Databricks - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Databricks > Configure Reltio data sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data share databricks api, Reltio Data Sharing Essentials with Databricks, create datashare adapter databricks, api setup data sharing, delta sharing api configuration, databricksConfig.identifier, adapter setup rest call, metastore permissions databricks recipient, all values hierarchical schema
 
@@ -269573,11 +269712,11 @@ Using the REST APIs, create and configure a data share to make data from your Re
 - Valid tenant ID and environment
 - Authentication token with the `ROLE_DATA_PIPELINE_ADMIN` role
 - Valid Databricks Open Sharing identifier
-- An active subscription for Reltio data sharing with Databricks - essentials
+- An active subscription for Reltio data sharing with Databricks
 
 > **Note:** While creating a new data share, ensure you provide a unique name for the data share that does not match any existing or deleted data shares.
 
-When configuring Reltio data sharing with Databricks - essentials, you must refer to [Best practices for setting up Reltio data sharing with Databricks - essentials](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials/best-practices-for-setting-up-reltio-data-sharing-with-databricks---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+When configuring Reltio data sharing with Databricks, you must refer to [Best practices for setting up Reltio data sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks/best-practices-for-setting-up-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 
 To configure a Databricks data share using APIs
@@ -269625,17 +269764,17 @@ GRANT CREATE CATALOG ON METASTORE TO `<user-email-address>`;
 
 ---
 
-# Configure Reltio data sharing with Databricks - essentials using Console UI
+# Configure Reltio data sharing with Databricks using Console UI
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Databricks - essentials > Configure Reltio data sharing with Databricks - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Databricks > Configure Reltio data sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data sharing databricks, Reltio Data Sharing Essentials with Databricks, create databricks data share console, ui based databricks integration, sharing identifier field, databricks delta share console steps, metastore permissions databricks recipient, all values hierarchical schema
 
 
-Learn how to configure Reltio data sharing with Databricks - essentials in the Reltio Console UI.
+Learn how to configure Reltio data sharing with Databricks in the Reltio Console UI.
 
 In the Console UI, create a data share to make data from your Reltio tenant available in your Databricks workspace. Once the data share is created and the data is available, you can access and query the shared Reltio tables through Databricks Unity Catalog.
 
@@ -269643,11 +269782,11 @@ In the Console UI, create a data share to make data from your Reltio tenant avai
 
 - Reltio user with the role `ROLE_DATA_PIPELINE_ADMIN`
 - Valid Databricks Open Sharing identifier
-- An active subscription for Reltio data sharing with Databricks - essentials
+- An active subscription for Reltio data sharing with Databricks
 
 > **Note:** While creating a new data share, ensure you provide a unique name for the data share that does not match any existing or deleted data shares.
 
-While configuring Reltio data sharing with Databricks - essentials, you must refer to [Best practices for setting up Reltio data sharing with Databricks - essentials](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-databricks---essentials/configure-reltio-data-sharing-with-databricks---essentials/best-practices-for-setting-up-reltio-data-sharing-with-databricks---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+While configuring Reltio data sharing with Databricks, you must refer to [Best practices for setting up Reltio data sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-databricks/configure-reltio-data-sharing-with-databricks/best-practices-for-setting-up-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 
 To configure a Databricks data share in Reltio Console
@@ -269692,12 +269831,12 @@ GRANT CREATE CATALOG ON METASTORE TO `<user-email-address>`;
 
 ---
 
-# Configure Reltio data sharing with Microsoft Fabric - essentials using APIs
+# Configure Reltio data sharing with Microsoft Fabric using APIs
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Microsoft Fabric - essentials > Configure Reltio data sharing with Microsoft Fabric - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Microsoft Fabric > Configure Reltio data sharing with Microsoft Fabric
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data sharing ms fabric api, Reltio Data Sharing Essentials with Microsoft Fabric, create data share adapter microsoft fabric, how to set up data share api, generate data share link with api, provision microsoft fabric resources, rest api for data sharing, adapter configuration parameters fabric, datashare-fabric adapter type, all values hierarchical schema, integration, governance, api
 
@@ -269707,7 +269846,7 @@ Using the REST APIs, you create a Microsoft Fabric data share, set up the data s
 - A valid tenant ID and environment
 - An authentication token with the required role, `ROLE_DATA_PIPELINE_ADMIN`
 - Details of your Microsoft Fabric environment, including region and recipient email
-- An active subscription for Reltio data sharing with Microsoft Fabric - essentials
+- An active subscription for Reltio data sharing with Microsoft Fabric
 
 
 To configure a Microsoft Fabric data share using APIs
@@ -269773,17 +269912,17 @@ Your data share is created, set up, and ready to use. Microsoft Fabric recipient
 
 ---
 
-# Configure Reltio data sharing with Microsoft Fabric - essentials using Console UI
+# Configure Reltio data sharing with Microsoft Fabric using Console UI
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Reltio data sharing with Microsoft Fabric - essentials > Configure Reltio data sharing with Microsoft Fabric - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Reltio data sharing with Microsoft Fabric > Configure Reltio data sharing with Microsoft Fabric
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials/configure-reltio-data-sharing-with-microsoft-fabric---essentials-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric/configure-reltio-data-sharing-with-microsoft-fabric-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data sharing microsoft fabric, Reltio Data Sharing Essentials with Microsoft Fabric, set up ms fabric integration, data share console ui steps, how to share data with microsoft fabric, enable reltio data sharing fabric, create microsoft fabric data share, generate share link in console, recipient email fabric data share, all values hierarchical schema, integration, governance, sharing
 
 
-Learn how to configure Reltio data sharing with Microsoft Fabric - essentials in the Reltio Console UI.
+Learn how to configure Reltio data sharing with Microsoft Fabric in the Reltio Console UI.
 
 In the Console UI, you create a data share that connects your Reltio tenant to a Microsoft Fabric Lakehouse. After you create the data share, you generate a share link for the recipient to accept. **Prerequisites**
 
@@ -269795,7 +269934,7 @@ In the Console UI, you create a data share that connects your Reltio tenant to a
   Details of your Microsoft Fabric environment, including region and receiver email
 - 
 
-  An active subscription for Reltio data sharing with Microsoft Fabric - essentials
+  An active subscription for Reltio data sharing with Microsoft Fabric
 
 
 To configure a Microsoft Fabric data share in Reltio Console
@@ -269831,12 +269970,12 @@ Your data share is configured and the recipient can now access data in Microsoft
 
 ---
 
-# View share activity in Reltio data sharing - essentials
+# View share activity in Reltio data sharing
 
-> **Section:** Applications > Data Integrations > Reltio data sharing - essentials > Monitoring data share for Reltio data sharing - essentials
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated on or after 21 September 2026 > Monitoring data share for Reltio data sharing
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing---essentials/monitoring-data-share-for-reltio-data-sharing---essentials/view-share-activity-in-reltio-data-sharing---essentials?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-on-or-after-21-september-2026/monitoring-data-share-for-reltio-data-sharing/view-share-activity-in-reltio-data-sharing?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** view data sharing activity in reltio, Reltio Data Sharing Essentials monitoring, open data share monitoring page, check data volume processed for data share, view messages sent across data shares, monitor data share in console, set time range for monitoring, data sharing monitoring, data volume, messages sent, time range
 
@@ -276354,10 +276493,10 @@ To confirm that the integration returns interaction data, perform the following 
 
 # Reltio Data Sharing with Databricks architecture
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Databricks at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Databricks at a glance
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/reltio-data-sharing-with-databricks-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/reltio-data-sharing-with-databricks-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** data share databricks architecture, delta sharing reltio architecture, cloud storage delta lake, databricks lakehouse integration, reltio data pipeline hub, ai ready architecture databricks, zero copy architecture overview, data share adapter databricks
 
@@ -276388,10 +276527,10 @@ With this architecture, each customer tenant receives Reltio data directly in th
 
 # Configure Reltio Data Sharing with Databricks
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Databricks at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Databricks at a glance
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data sharing databricks, reltio data share adapter, cloud setup databricks s3 adls gcs, create databricks delta share, reltio console data share setup, api based configuration databricks, workspace identifier databricks, enable ov only share
 
@@ -276415,8 +276554,8 @@ Before configuring a data share with Databricks, confirm that your tenant is eli
 
 To create a new Databricks data share, choose the method that best fits your environment:
 
-- [Configure Data Sharing with Databricks using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/configure-data-sharing-with-databricks-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) — Use the Console UI for guided setup
-- [Configure Data Sharing with Databricks using APIs](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/configure-data-sharing-with-databricks-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) — Use REST APIs to programmatically configure the share
+- [Configure Data Sharing with Databricks using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/configure-data-sharing-with-databricks-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) — Use the Console UI for guided setup
+- [Configure Data Sharing with Databricks using APIs](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/configure-data-sharing-with-databricks-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) — Use REST APIs to programmatically configure the share
 
 
 
@@ -276424,10 +276563,10 @@ To create a new Databricks data share, choose the method that best fits your env
 
 # Reltio Data Sharing with Databricks at a glance
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** reltio data sharing databricks, databricks zerocopy integration, delta sharing reltio databricks, ai ready data sharing, zero copy data exchange, configure data sharing with databricks, analytics integration databricks, governed data lakehouse, delta lake open table format
 
@@ -276472,7 +276611,7 @@ Use this feature when you want to:
 
 Reltio Entity ResolutionReltio Multidomain MDMReltio Intelligent 360
 
-You can start by reviewing [the architecture](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/reltio-data-sharing-with-databricks-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) or [configuring a data share](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) from the **Console** under **Data Sharing**.
+You can start by reviewing [the architecture](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/reltio-data-sharing-with-databricks-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) or [configuring a data share](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) from the **Console** under **Data Sharing**.
 
 
 
@@ -276480,10 +276619,10 @@ You can start by reviewing [the architecture](https://docs.reltio.com/en/applica
 
 # Best practices for setting up Reltio Data Sharing with Databricks
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Databricks at a glance > Configure Reltio Data Sharing with Databricks
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Databricks at a glance > Configure Reltio Data Sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/best-practices-for-setting-up-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/best-practices-for-setting-up-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Databricks DataShare setup, DataShare sync best practices, Initial data load validation, Reltio data unification validation, Disable DataShare during initial load, Enable DataShare after validation, DataPipelineConfig configuration, Activity log configuration, activityLogEnabled setting, Datashare adapter configuration, GET dataPipelineConfig API, PUT dataPipelineConfig API, syncToDataPipeline API, Initial full data sync sequence, Entity and relation data sync, Matches merges links sync, Interactions and workflows sync, Activity data handling, Activity data sync enablement, Automatic data synchronization, Sequential data sync process, DataShare steady state behavior, Streaming data synchronization, Avoid early DataShare enablement, Avoid bulk sync performance issues, Avoid early activity logging, Manual vs automatic data sync, Data pipeline best practices, Reltio Databricks integration, DataShare configuration guidelines
 
@@ -276641,10 +276780,10 @@ Enable activity log sync after running the one time activity of initial full dat
 
 # Performance benchmarks for data sharing with Databricks
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Databricks at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Databricks at a glance
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/performance-benchmarks-for-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/performance-benchmarks-for-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** performance benchmarks for databricks sharing, full data share benchmark databricks, steady state data share benchmark, sync to data pipeline benchmark, databricks common dataset sync time, per entity dataset sync delay, benchmarking, databricks, integration
 
@@ -276680,7 +276819,7 @@ The following table summarizes the benchmark conditions and measured result for 
 | Data model | Unique entity records |
 | Share time | ~10 hours 15 minutes |
 
-For full data share benchmark, the data share was set up according to the [Best practices for setting up Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/best-practices-for-setting-up-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). The recorded time includes only the time required to share data from Reltio to Databricks. It does not include the time required to load data into Reltio primary storage. These benchmark results are valid only for environments that follow the documented best practices. If these best practices are not followed, actual sync times can differ significantly, and these results must not be used as a benchmark.
+For full data share benchmark, the data share was set up according to the [Best practices for setting up Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/best-practices-for-setting-up-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). The recorded time includes only the time required to share data from Reltio to Databricks. It does not include the time required to load data into Reltio primary storage. These benchmark results are valid only for environments that follow the documented best practices. If these best practices are not followed, actual sync times can differ significantly, and these results must not be used as a benchmark.
 
 ## Steady-state data share benchmark
 
@@ -276704,10 +276843,10 @@ The following table summarizes the benchmark conditions and measured result for 
 
 # Monitoring data share
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/monitoring-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/monitoring-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** monitor data sharing in reltio, data volume processed per data share, messages sent across data shares, track data share activity, confirm data sharing is working, data sharing monitoring, data volume, messages sent, data share
 
@@ -276716,7 +276855,7 @@ Learn about the data volume and messages processed for your data shares.
 
 Monitoring data share shows the data volume and the CRUD events processed within a time period for the data shares set up in your Reltio tenant. Review them to monitor the throughput of the data shared with your cloud data warehouse.
 
-To see these measures for a specific data share, [view data sharing activity](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/monitoring-data-share/view-data-sharing-activity?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) in the console.
+To see these measures for a specific data share, [view data sharing activity](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/monitoring-data-share/view-data-sharing-activity?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) in the console.
 
 ## Monitoring measures
 
@@ -276731,10 +276870,10 @@ Monitoring covers two measures of data sharing activity:
 
 # Best practices for Reltio Data Sharing with Databricks
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Databricks at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Databricks at a glance
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Databricks data share best practices, streaming tables vs materialized views, data share tenant configuration, upgrade data share to streaming tables, materialized views data share Databricks, streaming tables data share Databricks, Reltio Data Sharing with Databricks, data share upgrade status, choosing streaming tables or materialized views, contact Reltio Support data share
 
@@ -276747,10 +276886,10 @@ Reltio shares data with Databricks using either streaming tables or materialized
 
 - 
 
-  If you have upgraded your data share to streaming tables, follow [Best practices for Reltio Data Sharing with Databricks with Streaming tables](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks/best-practices-for-reltio-data-sharing-with-databricks-with-streaming-tables?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+  If you have upgraded your data share to streaming tables, follow [Best practices for Reltio Data Sharing with Databricks with Streaming tables](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks/best-practices-for-reltio-data-sharing-with-databricks-with-streaming-tables?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 - 
 
-  If your data share still uses materialized views, follow [Best practices for Reltio Data Sharing with Databricks with Materialized views](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks/best-practices-for-reltio-data-sharing-with-databricks-with-materialized-views?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+  If your data share still uses materialized views, follow [Best practices for Reltio Data Sharing with Databricks with Materialized views](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks/best-practices-for-reltio-data-sharing-with-databricks-with-materialized-views?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 - 
 
   If you are unsure which configuration applies to your tenant, or your data share has not yet been upgraded, contact [Reltio Support](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) for assistance.
@@ -276761,10 +276900,10 @@ Reltio shares data with Databricks using either streaming tables or materialized
 
 # Best practices for Reltio Data Sharing with Databricks with Materialized views
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Databricks at a glance > Best practices for Reltio Data Sharing with Databricks
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Databricks at a glance > Best practices for Reltio Data Sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks/best-practices-for-reltio-data-sharing-with-databricks-with-materialized-views?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks/best-practices-for-reltio-data-sharing-with-databricks-with-materialized-views?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Data Sharing best practices, Data Share usage guidelines, Serverless compute optimization, Materialized views performance, Streaming tables querying, Supported data sets, Analytics workloads, Data engineering workflows, BI and reporting integration, ML pipelines, Query performance optimization, Direct access to materialized views, Data Share architecture, Unsupported tables, Landing tables and JSON tables, Compute best practices, Avoid non-dedicated compute, Data access patterns, Downstream analytics systems, Data pipeline optimization
 
@@ -276816,14 +276955,14 @@ For interactive data analysis use cases,
 
 
 
-> **Note:** Direct access to source tables does not include the [schema simplification](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/schema-simplification-for-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) provided by materialized views.
+> **Note:** Direct access to source tables does not include the [schema simplification](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/schema-simplification-for-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) provided by materialized views.
 
 **Traditional (batch) data analysis**: This analysis is based on scheduled or periodic data consumption, where strict data freshness is not required.
 
 For traditional data analysis use cases,
 
 - Reltio provides datasets for each types of entities, relationships, and interactions via materialized views.
-- Based on the data share setup, these materialized views [simplify schema](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/schema-simplification-for-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) and make the data easier to consume in the downstream applications.
+- Based on the data share setup, these materialized views [simplify schema](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/schema-simplification-for-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) and make the data easier to consume in the downstream applications.
 
 
 
@@ -276860,10 +276999,10 @@ Do not use data shares to build downstream systems for non-analytics use cases.
 
 # Best practices for Reltio Data Sharing with Databricks with Streaming tables
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Databricks at a glance > Best practices for Reltio Data Sharing with Databricks
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Databricks at a glance > Best practices for Reltio Data Sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks/best-practices-for-reltio-data-sharing-with-databricks-with-streaming-tables?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks/best-practices-for-reltio-data-sharing-with-databricks-with-streaming-tables?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Data Sharing best practices, Data Share usage guidelines, Serverless compute optimization, Materialized views performance, Streaming tables querying, Supported data sets, Analytics workloads, Data engineering workflows, BI and reporting integration, ML pipelines, Query performance optimization, Direct access to materialized views, Data Share architecture, Unsupported tables, Landing tables and JSON tables, Compute best practices, Avoid non-dedicated compute, Data access patterns, Downstream analytics systems, Data pipeline optimization
 
@@ -276919,10 +277058,10 @@ Do not use data shares to build downstream systems for non-analytics use cases.
 
 # Data structure for Reltio Data Sharing with Databricks
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Databricks at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Databricks at a glance
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/data-structure-for-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/data-structure-for-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** Reltio Data Sharing with Databricks, Databricks shared schema, Databricks streaming tables, Delta Sharing
 
@@ -276956,7 +277095,7 @@ The shared schema organizes each Reltio data type into its corresponding landing
 | Workflows | `workflow_landingTable` | `workflows` |
 | Activities | Not applicable | `activities` |
 
-Reltio updates each streaming table as Data Sharing processes the corresponding events. Landing tables are visible in the shared schema but are not intended for downstream analysis. [Best practices for Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) explains which tables to query.
+Reltio updates each streaming table as Data Sharing processes the corresponding events. Landing tables are visible in the shared schema but are not intended for downstream analysis. [Best practices for Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/best-practices-for-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) explains which tables to query.
 
 ## Schema representation
 
@@ -276975,10 +277114,10 @@ The setup of your data share determines the schema representation:
 
 # Configure Data Sharing with Databricks using APIs
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Databricks at a glance > Configure Reltio Data Sharing with Databricks
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Databricks at a glance > Configure Reltio Data Sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/configure-data-sharing-with-databricks-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/configure-data-sharing-with-databricks-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data share databricks api, create datashare adapter databricks, api setup data sharing, delta sharing api configuration, databricksConfig.identifier, adapter setup rest call, workspace sharing api, delete databricks delta share, databricks share deletion support request
 
@@ -276994,7 +277133,7 @@ Prerequisites:
 
 > **Note:** While creating a new data share, ensure you provide a unique name for the data share that does not match any existing or deleted data shares.
 
-When configuring Data Sharing with Databricks, you must refer to [Best practices for setting up Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/best-practices-for-setting-up-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+When configuring Data Sharing with Databricks, you must refer to [Best practices for setting up Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/best-practices-for-setting-up-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 Use the Reltio REST APIs to configure a Databricks Delta Share.
 
@@ -277042,10 +277181,10 @@ GRANT CREATE CATALOG ON METASTORE TO `<user-email-address>`;
 
 # Configure Data Sharing with Databricks using Console UI
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Databricks at a glance > Configure Reltio Data Sharing with Databricks
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Databricks at a glance > Configure Reltio Data Sharing with Databricks
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/configure-data-sharing-with-databricks-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/configure-data-sharing-with-databricks-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data sharing databricks, create databricks data share console, ui based databricks integration, workspace identifier field, enable ov only data share, generate share link console, databricks delta share console steps, delete databricks delta share, databricks share deletion support request
 
@@ -277060,7 +277199,7 @@ Prerequisites:
 
 > **Note:** While creating a new data share, ensure you provide a unique name for the data share that does not match any existing or deleted data shares.
 
-When configuring Data Sharing with Databricks, you must refer to [Best practices for setting up Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/best-practices-for-setting-up-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+When configuring Data Sharing with Databricks, you must refer to [Best practices for setting up Reltio Data Sharing with Databricks](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-databricks-at-a-glance/configure-reltio-data-sharing-with-databricks/best-practices-for-setting-up-reltio-data-sharing-with-databricks?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 Use the following steps in the Reltio Console to configure a Databricks Delta Share and define the target location for data delivery.
 
@@ -277096,10 +277235,10 @@ GRANT CREATE CATALOG ON METASTORE TO `<user-email-address>`;
 
 # View data sharing activity
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Monitoring data share
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Monitoring data share
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/monitoring-data-share/view-data-sharing-activity?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/monitoring-data-share/view-data-sharing-activity?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** view data sharing activity in reltio, open data share monitoring page, check data volume processed for data share, view messages sent across data shares, monitor data share in console, set time range for monitoring, data sharing monitoring, data volume, messages sent, time range
 
@@ -277128,10 +277267,10 @@ To view data sharing activity for a data share
 
 # Reltio Data Sharing with Microsoft Fabric architecture
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Microsoft Fabric at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Microsoft Fabric at a glance
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance/reltio-data-sharing-with-microsoft-fabric-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance/reltio-data-sharing-with-microsoft-fabric-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** data share at a glance, reltio data share console, zero copy integration overview, navigate to data share application, configure data share with microsoft fabric, ai ready governed data sharing, supported cloud data warehouses sharing, tenant management data sharing console, integration, governance, analytics
 
@@ -277160,10 +277299,10 @@ With this architecture, each customer tenant receives Reltio data directly in th
 
 # Configure Data Sharing with MS Fabric using APIs
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Microsoft Fabric at a glance > Configure Reltio Data Sharing with Microsoft Fabric
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Microsoft Fabric at a glance > Configure Reltio Data Sharing with Microsoft Fabric
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric/configure-data-sharing-with-ms-fabric-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric/configure-data-sharing-with-ms-fabric-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data sharing ms fabric api, create data share adapter microsoft fabric, how to set up data share api, generate data share link with api, provision microsoft fabric resources, rest api for data sharing, adapter configuration parameters fabric, share ov only data api, integration, governance, api
 
@@ -277194,7 +277333,7 @@ POST {env}-data-pipeline-hub.reltio.com/api/tenants/{tenantId}/adapters
 | `enabled` | Boolean | Enable or disable the adapter |
 | `fabricConfig.region` | String | Region and availability zone of the Fabric instance |
 | `fabricConfig.receiverEmails` | Array | Email address of the recipient of the data share |
-| `fabricConfig.ovOnly` | Boolean | Set to `true` to share only OV data. This will also share the data in a simplified schema format, see [Schema simplification for Data Share](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/schema-simplification-for-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).  Default is `false`, to send all data. |
+| `fabricConfig.ovOnly` | Boolean | Set to `true` to share only OV data. This will also share the data in a simplified schema format, see [Schema simplification for Data Share](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/schema-simplification-for-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).  Default is `false`, to send all data. |
    ```
 POST test-data-pipeline-hub.reltio.com/api/tenants/f4K3XQ7EecQZGBE/adapters { "type": "datashare-fabric", "name": "datashare", "enabled": true, "fabricConfig": { "region": "eastus2", "ovOnly": false, "receiverEmails": [ "user1@company.com" ] } }
    ```
@@ -277237,10 +277376,10 @@ Your data share adapter is created, set up, and ready to use. Microsoft Fabric r
 
 # Configure Data Sharing with MS Fabric using Console UI
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Microsoft Fabric at a glance > Configure Reltio Data Sharing with Microsoft Fabric
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Microsoft Fabric at a glance > Configure Reltio Data Sharing with Microsoft Fabric
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric/configure-data-sharing-with-ms-fabric-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric/configure-data-sharing-with-ms-fabric-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data sharing microsoft fabric, set up ms fabric integration, data share console ui steps, how to share data with microsoft fabric, enable reltio data sharing fabric, create microsoft fabric data share, operational values only data share, generate share link in console, integration, governance, sharing
 
@@ -277265,7 +277404,7 @@ Prerequisites:
 | **Name** | Enter an alphanumeric identifier, 3–20 characters long, with no spaces. |
 | **Region & availability zone** | Select the geographic region where your Microsoft Fabric account is hosted. |
 | **Recipient email address** | Enter a valid email address of the recipient. Press Enter after entering the address. |
-| **Share OV values only** | Select to share only operational values. This will also share the data in a simplified schema format, see [Schema simplification for Data Share](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/schema-simplification-for-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).  Leave clear to include all data. |
+| **Share OV values only** | Select to share only operational values. This will also share the data in a simplified schema format, see [Schema simplification for Data Share](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/schema-simplification-for-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).  Leave clear to include all data. |
 4. Save the configuration.
    Reltio provisions the necessary MS Fabric resources automatically.
 5. Generate a share link.
@@ -277283,10 +277422,10 @@ Your data share is configured and the recipient can now access AI-ready data in 
 
 # Configure Reltio Data Sharing with Microsoft Fabric
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance > Reltio Data Sharing with Microsoft Fabric at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026 > Reltio Data Sharing with Microsoft Fabric at a glance
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** configure data sharing microsoft fabric, reltio console data share setup, ui based configuration microsoft fabric, api based configuration fabric integration, check prerequisites for data sharing, subscription required for data sharing, recipient email for fabric data share, tenant admin configure data sharing, integration, governance, analytics
 
@@ -277295,8 +277434,8 @@ Learn how to configure Reltio Data Sharing with Microsoft Fabric to deliver gove
 
 Ready to start using **Data Sharing** with Microsoft Fabric? Choose the configuration method that works best for your environment:
 
-- [Configure Data Sharing with MS Fabric using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric/configure-data-sharing-with-ms-fabric-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) (Recommended)— simpler, UI-based configuration in the Console
-- [Configure Data Sharing with MS Fabric using APIs](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric/configure-data-sharing-with-ms-fabric-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) — API-based configuration for programmatic setup
+- [Configure Data Sharing with MS Fabric using Console UI](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric/configure-data-sharing-with-ms-fabric-using-console-ui?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) (Recommended)— simpler, UI-based configuration in the Console
+- [Configure Data Sharing with MS Fabric using APIs](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric/configure-data-sharing-with-ms-fabric-using-apis?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) — API-based configuration for programmatic setup
 
 ## Before you start
 
@@ -277318,10 +277457,10 @@ Before configuring Reltio Data Sharing with Microsoft Fabric, ensure you have th
 
 # Reltio Data Sharing with Microsoft Fabric at a glance
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** reltio data sharing microsoft fabric, microsoft fabric zerocopy integration, share trusted data with fabric, near real time data sharing, flattened schema for ai workloads, enable data governance in fabric, when to use microsoft fabric sharing, configure data sharing in console, integration, governance, analytics, ai/ml
 
@@ -277366,7 +277505,7 @@ Use Data Sharing with Microsoft Fabric when you need:
 
 Reltio Entity ResolutionReltio Multidomain MDMReltio Intelligent 360
 
-You can start by reviewing [the architecture](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance/reltio-data-sharing-with-microsoft-fabric-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) or configuring a data share from the **Console** under **Data Sharing**, see [Configure Reltio Data Sharing with Microsoft Fabric](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+You can start by reviewing [the architecture](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance/reltio-data-sharing-with-microsoft-fabric-architecture?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) or configuring a data share from the **Console** under **Data Sharing**, see [Configure Reltio Data Sharing with Microsoft Fabric](https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/reltio-data-sharing-with-microsoft-fabric-at-a-glance/configure-reltio-data-sharing-with-microsoft-fabric?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 
 
@@ -279056,10 +279195,10 @@ The required Databricks administrators and object owners are identified. The cat
 
 # Schema simplification for Data Share
 
-> **Section:** Applications > Data Integrations > Reltio Data Sharing at a glance
+> **Section:** Applications > Data Integrations > Reltio data sharing > Reltio data sharing overview: subscriptions activated before 21 September 2026
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance/schema-simplification-for-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026/schema-simplification-for-data-share?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** schema simplification data share, simplified schema ov only, hierarchical schema all values, flatten schema for analytics, ai ready simplified schema, when to use simplified schema, representation of attributes schema, design choices schema simplification, integration, governance, analytics
 
@@ -279212,12 +279351,12 @@ After configuring a supported cloud data warehouse, view mapped interaction and 
 
 ---
 
-# Reltio Data Sharing at a glance
+# Reltio data sharing overview: subscriptions activated before 21 September 2026
 
-> **Section:** Applications > Data Integrations
+> **Section:** Applications > Data Integrations > Reltio data sharing
 
 
-**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing-at-a-glance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/applications/data-integrations/reltio-data-sharing/reltio-data-sharing-overview-subscriptions-activated-before-21-september-2026?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** zero copy integrations overview, use zero copy in reltio, real time data delivery, governed data warehouse access, ai ready data integration, how to enable zero copy, trusted data for analytics, cloud data warehouse governance, integration, governance, analytics, ai/ml
 
@@ -279244,7 +279383,7 @@ Data Product OwnerData StewardReltio Configurator
 
 Organizations face growing challenges with data silos, latency, and governance when delivering data to cloud data platforms. Reltio Data Sharing address these issues by:
 
-- Providing access to data within minutes, for analytics, BI and AL/ML workloads
+- Providing access to data within minutes, for analytics, BI and AI/ML workloads
 - Reducing infrastructure and storage costs by avoiding data duplication
 - Enhancing governance and compliance through secure data access
 - Enabling fast time-to-insight with AI-ready, consumption-optimized data
