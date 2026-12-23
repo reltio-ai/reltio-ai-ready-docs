@@ -1,8 +1,8 @@
 # Reltio Documentation
 
-_Generated: 2026-12-18 02:40 UTC_
+_Generated: 2026-12-23 02:42 UTC_
 
-_Topics: 4451_
+_Topics: 4464_
 
 ---
 
@@ -17587,6 +17587,37 @@ Reltio now lets you select multiple records from a completed job and review them
 
 For more information, see [Bulk review job records](https://docs.reltio.com/en/products/autonomous-agents/autonomous-agents-overview/automated-long-running-tasks/bulk-review-job-records?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
+## Enhancements to the Data explorer agent
+
+Data stewards often work with saved searches, review data change requests, and check how an agent reached its answer in separate places. When these steps happen in the same conversation, stewards can confirm an answer or ask a broad question without leaving the chat.
+
+The **Data explorer** agent now supports the following features:
+
+- **Data change requests:** Look up a data change request by its ID, by the person who created it, or by an affected entity, without leaving the chat. The agent does not create, edit, or apply data change requests.
+- **Saved searches:** Ask questions about the entities in a saved search you can access.
+- **Evidence in answers:** The agent answers based on your tenant data and includes evidence for each response.
+- **Handling of ambiguous questions:** When a term is ambiguous, the agent asks a clarifying question before it searches.
+- **Handling large result sets:** When a question would return a very large result set, the agent asks whether to show the first 10 results or to narrow down the question first.
+- **Answer sources:** The agent answers from your tenant data and Reltio documentation, and does not search the web.
+
+For more information, see [Data explorer](https://docs.reltio.com/en/products/autonomous-agents/autonomous-agents-overview/autonomous-agents-catalog/data-explorer?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+## Search unstructured knowledge bases using the Data explorer agent
+
+The Data explorer agent answers questions using your structured Reltio data — entity profiles, relationships, and match history. Related information often lives separately in the knowledge bases you build in Unstructured augmentation, from contracts, policies, and other documents.
+
+You can now add knowledge bases to the Data explorer agent, so it can search them alongside your structured data. When you ask a question, the agent grounds its answer in both your unified profiles and the relevant documents, and cites the source document for any content it retrieves from a knowledge base.
+
+For more information, see [Add knowledge bases to the Data explorer agent](https://docs.reltio.com/en/products/autonomous-agents/autonomous-agents-overview/autonomous-agents-catalog/data-explorer/add-knowledge-bases-to-the-data-explorer-agent?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+
+## Track Unstructured augmentation credit usage
+
+Unstructured augmentation extracts structured data from your documents and makes them searchable through knowledge bases.
+
+The new **Usage dashboard** shows how your organization consumes credits against its contract. The dashboard displays your shared credit balance across Reltio AI capabilities, daily credits used and pages extracted for Unstructured extraction, and consumption by tenant. You can monitor usage before your credits run out. The **Usage dashboard** data refreshes daily and includes usage through the previous day.
+
+For more information, see [Unstructured augmentation Usage dashboard](https://docs.reltio.com/en/products/autonomous-agents/unstructured-augmentation-overview/unstructured-augmentation-billing-and-credit-usage/unstructured-augmentation-usage-dashboard?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
 ## Manage hierarchies with greater confidence and efficiency
 
 The Advanced hierarchy management enhancements help you prevent unintended changes, remove outdated nodes, understand node connections, and reduce integration effort when setting up hierarchies.
@@ -17617,6 +17648,20 @@ Communications service providers often store the same customers, subscriptions, 
 The Velocity pack for Telecom gives you a preconfigured data model, so you don't start from a blank tenant. It includes entity types, relationships, match rules, survivorship, validations, reference data, and a Hub profile that connect the paying organization, individual, subscription, product, and service in one view. Billing and network inventory systems remain the systems of record for rating, charging, and the live network.
 
 For more information, see [Velocity pack for Telecom](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-telecom?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+## Introducing the velocity pack for Oil & Gas
+
+Facility, well, reservoir, and organization data is spread across engineering, production accounting, maintenance, GIS, regulator, and financial reporting systems. The same well or facility has a different name and code in each system. It is also hard to see which business area is accountable for a facility, which partners own it, and which reservoir a completion produces from.
+
+The velocity pack for Oil & Gas provides a preconfigured data model with matching, survivorship, validation, and reference data for upstream oil and gas operators. The pack covers facilities and wells, fields and reservoirs, business and delivery accountability and reporting units, and owners, operators, and partners, so you can move directly to source onboarding and record stewardship without building the data model from scratch.
+
+For more information, see [Velocity pack for Oil & Gas](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+## Velocity pack for Travel & Entertainment (Hotels) renamed to Velocity pack for Hospitality
+
+The Velocity Pack for Travel & Entertainment (Hotels) is now called the Velocity Pack for Hospitality. Functionality, configurations are unchanged, and no action is required for existing customers.
+
+For more information, see [Velocity pack for Hospitality](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-hospitality?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 ## Zero-copy integration from Amazon Redshift
 
@@ -17649,7 +17694,7 @@ For more information, see [Understanding synchronous updates in Reltio Lightspee
 
 When you load or update data in Reltio, updates from a source system may arrive out of chronological order. If an older update arrives after a newer one, it may overwrite more recent data in your tenant, resulting in outdated information.
 
-Reltio now provides an option to skip outdated crosswalk updates based on their source update dates. When enabled, Reltio skips older updates while continuing to process other eligible updates, helping you preserve the most recent data from each source system. API responses also identify skipped crosswalks and objects, giving you visibility into which updates Reltio didn't apply.
+Reltio now provides an option to skip outdated crosswalk updates based on their source update dates. When enabled, Reltio skips older updates while continuing to process other crosswalk updates, helping you preserve the most recent data from each source system. API responses also identify skipped crosswalks and objects, giving you visibility into which updates Reltio didn't apply.
 
 This feature is disabled by default. You can enable it for individual entity and relationship API requests or submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) to enable it at the tenant level.
 
@@ -17694,21 +17739,29 @@ With support for both AI-assisted authoring and manual editing, you can perform 
 
 For more information, see [Reference data management in the integrated development experience](https://docs.reltio.com/en/developer-resources/ai-integrations/integrated-development-experience-overview/reference-data-management-in-the-integrated-development-experience?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
+## Canonical value now included at the top-level of RDM lookups API responses
+
+In Reference Data Management (RDM), lookups API responses include each lookup's canonical value in the `sourceMappings` array. You search that array to find the value marked as canonical.
+
+RDM lookups API responses can now include each lookup's canonical value in a top-level value field, alongside its code. You can read the canonical value directly without searching the `sourceMappings` array.
+
+For more information, see [Canonical values in RDM lookups API responses](https://docs.reltio.com/en/developer-resources/reference-data-management-apis/reference-data-management-apis-at-a-glance/rdm-api/canonical-values-in-rdm-lookups-api-responses?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+## View custom attributes across canonical values in the RDM Values tab
+
+Custom attributes hold extra information about each canonical value in a Reference Data Management lookup type. For example, a Country lookup type can store each country's capital or population with that country.
+
+You can now display custom attributes as columns on the **Values** tab of a lookup type. This gives you a consolidated view of the custom attribute values for all canonical values, so you can review them without opening each canonical value.
+
+For more information, see [Show custom attribute values as columns](https://docs.reltio.com/en/applications/rdm/rdm-at-a-glance/rdm-operation/custom-attributes-for-lookup-types/show-custom-attribute-values-as-columns?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
 ## Reltio Address Cleanser update
 
 The Reltio Address Cleanser is updated with the latest data refresh. These updates include data improvements and issue fixes across multiple countries and improve verification results and cleansed address output.
 
-Key improvements include the official postal format for New Zealand addresses, a routing code on addresses in Germany, and a property-type value on addresses in France.. Parsing and locality corrections also apply in the United Kingdom, Australia, Canada, Brazil, Switzerland, and other refreshed countries.
+Key improvements include the official postal format for New Zealand addresses, a routing code on addresses in Germany, and a property-type value on addresses in France. Parsing and locality corrections also apply in the United Kingdom, Australia, Canada, Brazil, Switzerland, and other refreshed countries.
 
 For more information, see [Reltio Address Cleanser update - November 2026](https://docs.reltio.com/en/reltio/platform-changes-at-a-glance/reltio-address-cleanser-update---november-2026?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
-
-## Search unstructured knowledge bases using the Data explorer agent
-
-The Data explorer agent answers questions using your structured Reltio data — entity profiles, relationships, and match history. Related information often lives separately in the knowledge bases you build in Unstructured augmentation, from contracts, policies, and other documents.
-
-You can now add knowledge bases to the Data explorer agent, so it can search them alongside your structured data. When you ask a question, the agent grounds its answer in both your unified profiles and the relevant documents, and cites the source document for any content it retrieves from a knowledge base.
-
-For more information, see [Add knowledge bases to the Data explorer agent](https://docs.reltio.com/en/products/autonomous-agents/autonomous-agents-overview/autonomous-agents-catalog/data-explorer/add-knowledge-bases-to-the-data-explorer-agent?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
 
 
 
@@ -27607,12 +27660,12 @@ For more information, see [Data explorer](https://docs.reltio.com/en/products/au
 
 **Source:** https://docs.reltio.com/en/products/autonomous-agents/autonomous-agents-overview/autonomous-agents-catalog/data-explorer?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** explore entity relationships in reltio, view match history for entity, natural language data query, inspect data model configuration, analyze match rules and duplicates, read only agent for data review, view merge tree lineage, Data explorer agent usage, audit trail, permissions, match rules, autonomous agents
+**Keywords:** explore entity relationships in reltio, view match history for entity, natural language data query, inspect data model configuration, analyze match rules and duplicates, read only agent for data review, view merge tree lineage, Data explorer agent usage, audit trail, permissions, match rules, autonomous agents, data change request lookup, explore entities in a saved search
 
 
 Learn about what the Data explorer Agent does and when to use it.
 
-The **Data explorer** agent is a read-only assistant that helps you interact with your data through natural language queries. It retrieves entity details, matches, relationships, and tenant metadata without modifying them.
+The **Data explorer** agent is a read-only assistant that helps you interact with your data through natural language queries. It retrieves entity details, matches, relationships, tenant metadata, data change requests, and saved search results without modifying them.
 
 ## Who is it for?
 
@@ -27631,6 +27684,8 @@ Use this agent when you need to:
 - Explore entity profiles or relationship graphs
 - Investigate potential duplicates and match statistics
 - Understand your tenant’s data model, configuration, and permissions
+- Review a data change request by its ID, by the person who created it, or by an affected entity
+- Explore the entities in a saved search
 
 The agent runs in autonomous agents through the MCP Server in read-only mode.
 
@@ -27647,12 +27702,14 @@ It increases user confidence and transparency by making data accessible without 
 - Merge history and lineage reporting
 - Interaction and timeline exploration
 - Audit trail and permission visibility
+- Read-only data change request lookup by ID, creator, or affected entity
+- Entity retrieval from a saved search
 
 ## Inputs and outputs
 
 | Inputs | Outputs |
 | --- | --- |
-| Natural language query:   **Entity ID** – Provide a unique identifier for a specific entity. For example, `entities/abc123`.  **Attribute Filter** – Use match conditions like equals, exists, missing, or range to search based on attribute values.  **Free Text Query** – Enter natural language prompts such as “Find John Smith in California.”  **Pagination Settings** – Define how many results to return, where to start, and how to sort them.  **Field Selection** – Specify which attributes to include in the response, such as name, email, or all available fields.  **Relation Parameters** – Provide relation types, graph depth, or entity roles to explore relationships between entities.  **Match Filters** – Set parameters like score range, match rule, or confidence level to refine match results.  **Model Request** – Ask for data model definitions such as entity types, relation types, and survivorship rules.  **Audit Filters** – Query the history of merges or unmerges using timestamps, event types, or user information.  **Interaction Filters** – Filter interactions by type, status, or timestamp to retrieve activity timelines.  **Tenant Metadata Request** – Request tenant-wide metadata, including data model structure and security settings. | **Entity Details** – Full entity profile including URI, labels, attributes, and source system crosswalks.  **Search Results** – List of matching entities with support for pagination, offset tracking, and result counts.  **Relationship Data** – Connected entities with direction, relation type, and relationship attributes.  **Match Analysis** – Summary of potential matches showing scores, confidence levels, and match rules triggered.  **Match Statistics** – Tenant-wide statistics grouped by entity type, match rule, or confidence category.  **Data Model Details** – Configuration for entity types, attributes, survivorship rules, and match logic.  **Merge History** – Logged actions with timestamps, merged entities, users, and applied rules.  **Interaction Records** – Timeline of interactions linked to the entity, filtered by type or date.  **Tenant Overview** – Overview of tenant settings including model structure, roles, and permission definitions. |
+| Natural language query:   **Entity ID** – Provide a unique identifier for a specific entity. For example, `entities/abc123`.  **Attribute Filter** – Use match conditions like equals, exists, missing, or range to search based on attribute values.  **Free Text Query** – Enter natural language prompts such as “Find John Smith in California.”  **Pagination Settings** – Define how many results to return, where to start, and how to sort them.  **Field Selection** – Specify which attributes to include in the response, such as name, email, or all available fields.  **Relation Parameters** – Provide relation types, graph depth, or entity roles to explore relationships between entities.  **Match Filters** – Set parameters like score range, match rule, or confidence level to refine match results.  **Model Request** – Ask for data model definitions such as entity types, relation types, and survivorship rules.  **Audit Filters** – Query the history of merges or unmerges using timestamps, event types, or user information.  **Interaction Filters** – Filter interactions by type, status, or timestamp to retrieve activity timelines.  **Tenant Metadata Request** – Request tenant-wide metadata, including data model structure and security settings.  **Data Change Request** – Ask about a data change request by its ID, by the person who created it, or by an affected entity.  **Saved Search** – Specify the saved search to use. Follow-up questions use that saved search until you select a different one. | **Entity Details** – Full entity profile including URI, labels, attributes, and source system crosswalks.  **Search Results** – List of matching entities with support for pagination, offset tracking, and result counts.  **Relationship Data** – Connected entities with direction, relation type, and relationship attributes.  **Match Analysis** – Summary of potential matches showing scores, confidence levels, and match rules triggered.  **Match Statistics** – Tenant-wide statistics grouped by entity type, match rule, or confidence category.  **Data Model Details** – Configuration for entity types, attributes, survivorship rules, and match logic.  **Merge History** – Logged actions with timestamps, merged entities, users, and applied rules.  **Interaction Records** – Timeline of interactions linked to the entity, filtered by type or date.  **Tenant Overview** – Overview of tenant settings including model structure, roles, and permission definitions.  **Data Change Request Details** – The matching data change request, or the requests for that creator or entity.  **Saved Search Results** – The entities that match the saved search criteria. If more than one saved search matches the request, the agent asks which one you mean. If the saved search is missing or inaccessible, the agent returns a clear message. |
 
 ## Watch how it works
 
@@ -27670,9 +27727,9 @@ For more information, see [Prompt samples for Data explorer](https://docs.reltio
 
 ## Safeguards, permissions, and governance
 
-- Read-only by design — cannot modify, delete, or create records
-- Respects user roles and permission scopes
-- Audits all queries and viewed entities
+- The agent is read-only by design and cannot modify, delete, or create records.
+- Respects user roles and permission scopes.
+- Audits all queries and viewed entities.
 
 ## Limitations and edge cases
 
@@ -34250,7 +34307,7 @@ This table identifies the preconfigured Generic interaction type that comes for 
 **Keywords:** data model for industrial manufacturing in reltio intelligent 360, entity relationship and interaction types in intelligent 360, reltio intelligent 360 data model overview, view entities and interactions in intelligent 360, configure the industrial manufacturing data model for intelligent 360, intelligent 360, data model
 
 
-Learn about entities, attributes, relationships, and interactions included for the Industrial Manufacturing velocity pack in Reltio Intelligent 360.
+Learn about the entities, attributes, relationships, and interactions included in the data model for the Industrial Manufacturing velocity pack in Reltio Intelligent 360.
 
 The data model for the Industrial Manufacturing velocity pack in Reltio Intelligent 360 provides a predefined set of entity types, each with specific attributes and relationship types similar to Reltio MDM. For more information, see [Entity types for the Industrial Manufacturing velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) and [Relationship types for the Industrial Manufacturing velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
@@ -34262,21 +34319,21 @@ For general information on entity, attribute, relationship, and interaction type
 
 ---
 
-# Asset Condition Meas interaction type for the Industrial Manufacturing velocity pack
+# Asset Condition Measurement interaction type for the Industrial Manufacturing velocity pack
 
 > **Section:** Products > Reltio Intelligent 360 > Reltio Intelligent 360 at a glance > Reltio Intelligent 360 reference > Reltio Intelligent 360 velocity packs > Data Model for the Industrial Manufacturing velocity pack in Reltio Intelligent 360
 
 
-**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-industrial-manufacturing-velocity-pack-in-reltio-intelligent-360/asset-condition-meas-interaction-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-industrial-manufacturing-velocity-pack-in-reltio-intelligent-360/asset-condition-measurement-interaction-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** asset condition meas interaction type in industrial manufacturing, track asset condition meas events in reltio, industrial manufacturing velocity pack interaction types, configure asset condition meas interaction in reltio console, record asset condition meas activity in reltio mdm, asset condition meas, interaction types, events
+**Keywords:** asset condition measurement interaction type in industrial manufacturing, track asset condition measurement events in reltio, industrial manufacturing velocity pack interaction types, configure asset condition measurement interaction in reltio console, record asset condition measurement activity in reltio mdm, asset condition measurement, interaction types, events
 
 
-Learn about the Asset Condition Meas interaction type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Asset Condition Measurement interaction type preconfigured in the Industrial Manufacturing velocity pack.
 
 Interaction types define the kinds of transactional events that have an associated date and time.
 
-This table identifies the preconfigured Asset Condition Meas interaction type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this interaction type when you want to track Asset Condition Meas events.
+This table identifies the preconfigured Asset Condition Measurement interaction type that comes with the Industrial Manufacturing velocity pack. Use this interaction type when you want to track Asset Condition Measurement events.
 
 **AssetConditionMeasurementEvent**
 - **URI:** configuration/interactionTypes/AssetConditionMeasurementEvent
@@ -34314,11 +34371,11 @@ This table identifies the preconfigured Asset Condition Meas interaction type th
 **Keywords:** customer sales interaction type in industrial manufacturing, track customer sales events in reltio, industrial manufacturing velocity pack interaction types, configure customer sales interaction in reltio console, record customer sales activity in reltio mdm, customer sales, interaction types, events
 
 
-Learn about the Customer Sales interaction type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Customer Sales interaction type preconfigured in the Industrial Manufacturing velocity pack.
 
 Interaction types define the kinds of transactional events that have an associated date and time.
 
-This table identifies the preconfigured Customer Sales interaction type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this interaction type when you want to track Customer Sales events.
+This table identifies the preconfigured Customer Sales interaction type that comes with the Industrial Manufacturing velocity pack. Use this interaction type when you want to track Customer Sales events.
 
 **CustomerSalesInteraction**
 - **URI:** configuration/interactionTypes/CustomerSalesInteraction
@@ -34343,21 +34400,21 @@ This table identifies the preconfigured Customer Sales interaction type that com
 
 ---
 
-# Eng Change Approval interaction type for the Industrial Manufacturing velocity pack
+# Engineering Change Approval interaction type for the Industrial Manufacturing velocity pack
 
 > **Section:** Products > Reltio Intelligent 360 > Reltio Intelligent 360 at a glance > Reltio Intelligent 360 reference > Reltio Intelligent 360 velocity packs > Data Model for the Industrial Manufacturing velocity pack in Reltio Intelligent 360
 
 
-**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-industrial-manufacturing-velocity-pack-in-reltio-intelligent-360/eng-change-approval-interaction-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-industrial-manufacturing-velocity-pack-in-reltio-intelligent-360/engineering-change-approval-interaction-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** eng change approval interaction type in industrial manufacturing, track eng change approval events in reltio, industrial manufacturing velocity pack interaction types, configure eng change approval interaction in reltio console, record eng change approval activity in reltio mdm, eng change approval, interaction types, events
+**Keywords:** engineering change approval interaction type in industrial manufacturing, track engineering change approval events in reltio, industrial manufacturing velocity pack interaction types, configure engineering change approval interaction in reltio console, record engineering change approval activity in reltio mdm, engineering change approval, interaction types, events
 
 
-Learn about the Eng Change Approval interaction type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Engineering Change Approval interaction type preconfigured in the Industrial Manufacturing velocity pack.
 
 Interaction types define the kinds of transactional events that have an associated date and time.
 
-This table identifies the preconfigured Eng Change Approval interaction type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this interaction type when you want to track Eng Change Approval events.
+This table identifies the preconfigured Engineering Change Approval interaction type that comes with the Industrial Manufacturing velocity pack. Use this interaction type when you want to track Engineering Change Approval events.
 
 **EngineeringChangeApprovalEvent**
 - **URI:** configuration/interactionTypes/EngineeringChangeApprovalEvent
@@ -34394,11 +34451,11 @@ This table identifies the preconfigured Eng Change Approval interaction type tha
 **Keywords:** goods movement interaction type in industrial manufacturing, track goods movement events in reltio, industrial manufacturing velocity pack interaction types, configure goods movement interaction in reltio console, record goods movement activity in reltio mdm, goods movement, interaction types, events
 
 
-Learn about the Goods Movement interaction type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Goods Movement interaction type preconfigured in the Industrial Manufacturing velocity pack.
 
 Interaction types define the kinds of transactional events that have an associated date and time.
 
-This table identifies the preconfigured Goods Movement interaction type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this interaction type when you want to track Goods Movement events.
+This table identifies the preconfigured Goods Movement interaction type that comes with the Industrial Manufacturing velocity pack. Use this interaction type when you want to track Goods Movement events.
 
 **GoodsMovementEvent**
 - **URI:** configuration/interactionTypes/GoodsMovementEvent
@@ -34435,11 +34492,11 @@ This table identifies the preconfigured Goods Movement interaction type that com
 **Keywords:** maintenance work order interaction type in industrial manufacturing, track maintenance work order events in reltio, industrial manufacturing velocity pack interaction types, configure maintenance work order interaction in reltio console, record maintenance work order activity in reltio mdm, maintenance work order, interaction types, events
 
 
-Learn about the Maintenance Work Order interaction type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Maintenance Work Order interaction type preconfigured in the Industrial Manufacturing velocity pack.
 
 Interaction types define the kinds of transactional events that have an associated date and time.
 
-This table identifies the preconfigured Maintenance Work Order interaction type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this interaction type when you want to track Maintenance Work Order events.
+This table identifies the preconfigured Maintenance Work Order interaction type that comes with the Industrial Manufacturing velocity pack. Use this interaction type when you want to track Maintenance Work Order events.
 
 **MaintenanceWorkOrderEvent**
 - **URI:** configuration/interactionTypes/MaintenanceWorkOrderEvent
@@ -34471,21 +34528,21 @@ This table identifies the preconfigured Maintenance Work Order interaction type 
 
 ---
 
-# Matl Compliance Assess interaction type for the Industrial Manufacturing velocity pack
+# Material Compliance Assessment interaction type for the Industrial Manufacturing velocity pack
 
 > **Section:** Products > Reltio Intelligent 360 > Reltio Intelligent 360 at a glance > Reltio Intelligent 360 reference > Reltio Intelligent 360 velocity packs > Data Model for the Industrial Manufacturing velocity pack in Reltio Intelligent 360
 
 
-**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-industrial-manufacturing-velocity-pack-in-reltio-intelligent-360/matl-compliance-assess-interaction-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-industrial-manufacturing-velocity-pack-in-reltio-intelligent-360/material-compliance-assessment-interaction-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** matl compliance assess interaction type in industrial manufacturing, track matl compliance assess events in reltio, industrial manufacturing velocity pack interaction types, configure matl compliance assess interaction in reltio console, record matl compliance assess activity in reltio mdm, matl compliance assess, interaction types, events
+**Keywords:** material compliance assessment interaction type in industrial manufacturing, track material compliance assessment events in reltio, industrial manufacturing velocity pack interaction types, configure material compliance assessment interaction in reltio console, record material compliance assessment activity in reltio mdm, material compliance assessment, interaction types, events
 
 
-Learn about the Matl Compliance Assess interaction type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Material Compliance Assessment interaction type preconfigured in the Industrial Manufacturing velocity pack.
 
 Interaction types define the kinds of transactional events that have an associated date and time.
 
-This table identifies the preconfigured Matl Compliance Assess interaction type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this interaction type when you want to track Matl Compliance Assess events.
+This table identifies the preconfigured Material Compliance Assessment interaction type that comes with the Industrial Manufacturing velocity pack. Use this interaction type when you want to track Material Compliance Assessment events.
 
 **MaterialComplianceAssessmentEvent**
 - **URI:** configuration/interactionTypes/MaterialComplianceAssessmentEvent
@@ -34522,11 +34579,11 @@ This table identifies the preconfigured Matl Compliance Assess interaction type 
 **Keywords:** production order interaction type in industrial manufacturing, track production order events in reltio, industrial manufacturing velocity pack interaction types, configure production order interaction in reltio console, record production order activity in reltio mdm, production order, interaction types, events
 
 
-Learn about the Production Order interaction type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Production Order interaction type preconfigured in the Industrial Manufacturing velocity pack.
 
 Interaction types define the kinds of transactional events that have an associated date and time.
 
-This table identifies the preconfigured Production Order interaction type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this interaction type when you want to track Production Order events.
+This table identifies the preconfigured Production Order interaction type that comes with the Industrial Manufacturing velocity pack. Use this interaction type when you want to track Production Order events.
 
 **ProductionOrderEvent**
 - **URI:** configuration/interactionTypes/ProductionOrderEvent
@@ -34567,11 +34624,11 @@ This table identifies the preconfigured Production Order interaction type that c
 **Keywords:** purchase order interaction type in industrial manufacturing, track purchase order events in reltio, industrial manufacturing velocity pack interaction types, configure purchase order interaction in reltio console, record purchase order activity in reltio mdm, purchase order, interaction types, events
 
 
-Learn about the Purchase Order interaction type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Purchase Order interaction type preconfigured in the Industrial Manufacturing velocity pack.
 
 Interaction types define the kinds of transactional events that have an associated date and time.
 
-This table identifies the preconfigured Purchase Order interaction type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this interaction type when you want to track Purchase Order events.
+This table identifies the preconfigured Purchase Order interaction type that comes with the Industrial Manufacturing velocity pack. Use this interaction type when you want to track Purchase Order events.
 
 **PurchaseOrderEvent**
 - **URI:** configuration/interactionTypes/PurchaseOrderEvent
@@ -34610,11 +34667,11 @@ This table identifies the preconfigured Purchase Order interaction type that com
 **Keywords:** quality inspection interaction type in industrial manufacturing, track quality inspection events in reltio, industrial manufacturing velocity pack interaction types, configure quality inspection interaction in reltio console, record quality inspection activity in reltio mdm, quality inspection, interaction types, events
 
 
-Learn about the Quality Inspection interaction type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Quality Inspection interaction type preconfigured in the Industrial Manufacturing velocity pack.
 
 Interaction types define the kinds of transactional events that have an associated date and time.
 
-This table identifies the preconfigured Quality Inspection interaction type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this interaction type when you want to track Quality Inspection events.
+This table identifies the preconfigured Quality Inspection interaction type that comes with the Industrial Manufacturing velocity pack. Use this interaction type when you want to track Quality Inspection events.
 
 **QualityInspectionEvent**
 - **URI:** configuration/interactionTypes/QualityInspectionEvent
@@ -34652,11 +34709,11 @@ This table identifies the preconfigured Quality Inspection interaction type that
 **Keywords:** serialized unit field interaction type in industrial manufacturing, track serialized unit field events in reltio, industrial manufacturing velocity pack interaction types, configure serialized unit field interaction in reltio console, record serialized unit field activity in reltio mdm, serialized unit field, interaction types, events
 
 
-Learn about the Serialized Unit Field interaction type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Serialized Unit Field interaction type preconfigured in the Industrial Manufacturing velocity pack.
 
 Interaction types define the kinds of transactional events that have an associated date and time.
 
-This table identifies the preconfigured Serialized Unit Field interaction type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this interaction type when you want to track Serialized Unit Field events.
+This table identifies the preconfigured Serialized Unit Field interaction type that comes with the Industrial Manufacturing velocity pack. Use this interaction type when you want to track Serialized Unit Field events.
 
 **SerializedUnitFieldEvent**
 - **URI:** configuration/interactionTypes/SerializedUnitFieldEvent
@@ -34691,11 +34748,11 @@ This table identifies the preconfigured Serialized Unit Field interaction type t
 **Keywords:** supplier audit interaction type in industrial manufacturing, track supplier audit events in reltio, industrial manufacturing velocity pack interaction types, configure supplier audit interaction in reltio console, record supplier audit activity in reltio mdm, supplier audit, interaction types, events
 
 
-Learn about the Supplier Audit interaction type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Supplier Audit interaction type preconfigured in the Industrial Manufacturing velocity pack.
 
 Interaction types define the kinds of transactional events that have an associated date and time.
 
-This table identifies the preconfigured Supplier Audit interaction type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this interaction type when you want to track Supplier Audit events.
+This table identifies the preconfigured Supplier Audit interaction type that comes with the Industrial Manufacturing velocity pack. Use this interaction type when you want to track Supplier Audit events.
 
 **SupplierAuditEvent**
 - **URI:** configuration/interactionTypes/SupplierAuditEvent
@@ -40147,10 +40204,10 @@ This table identifies the preconfigured Usage Event interaction type that comes 
 
 # Data Model for the Utilities velocity pack in Reltio Intelligent 360
 
-> **Section:** Products > Reltio Intelligent 360 > Reltio Intelligent 360 at a glance > Reltio Intelligent 360 reference > Reltio Intelligent 360 velocity packs
+> **Section:** Products > Reltio Intelligent 360 > Reltio Intelligent 360 at a glance > Reltio Intelligent 360 reference > Reltio Intelligent 360 velocity packs > Data Model for the High Tech velocity pack in Reltio Intelligent 360
 
 
-**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-utilities-velocity-pack-in-reltio-intelligent-360?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-high-tech-velocity-pack-in-reltio-intelligent-360/data-model-for-the-utilities-velocity-pack-in-reltio-intelligent-360?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** data model for utilities in reltio intelligent 360, entity relationship and interaction types in intelligent 360, reltio intelligent 360 data model overview, view entities and interactions in intelligent 360, configure the utilities data model for intelligent 360, intelligent 360, data model
 
@@ -40169,10 +40226,10 @@ For general information on entity, attribute, relationship, and interaction type
 
 # Customer Contact interaction type for the Utilities velocity pack
 
-> **Section:** Products > Reltio Intelligent 360 > Reltio Intelligent 360 at a glance > Reltio Intelligent 360 reference > Reltio Intelligent 360 velocity packs > Data Model for the Utilities velocity pack in Reltio Intelligent 360
+> **Section:** Products > Reltio Intelligent 360 > Reltio Intelligent 360 at a glance > Reltio Intelligent 360 reference > Reltio Intelligent 360 velocity packs > Data Model for the High Tech velocity pack in Reltio Intelligent 360 > Data Model for the Utilities velocity pack in Reltio Intelligent 360
 
 
-**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-utilities-velocity-pack-in-reltio-intelligent-360/customer-contact-interaction-type-for-the-utilities-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-high-tech-velocity-pack-in-reltio-intelligent-360/data-model-for-the-utilities-velocity-pack-in-reltio-intelligent-360/customer-contact-interaction-type-for-the-utilities-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** customer contact interaction type in utilities, track customer contact events in reltio, utilities velocity pack interaction types, configure customer contact interaction in reltio console, record customer contact activity in reltio mdm, customer contact, interaction types, events
 
@@ -40217,10 +40274,10 @@ This table identifies the preconfigured Customer Contact interaction type that c
 
 # Meter Reading interaction type for the Utilities velocity pack
 
-> **Section:** Products > Reltio Intelligent 360 > Reltio Intelligent 360 at a glance > Reltio Intelligent 360 reference > Reltio Intelligent 360 velocity packs > Data Model for the Utilities velocity pack in Reltio Intelligent 360
+> **Section:** Products > Reltio Intelligent 360 > Reltio Intelligent 360 at a glance > Reltio Intelligent 360 reference > Reltio Intelligent 360 velocity packs > Data Model for the High Tech velocity pack in Reltio Intelligent 360 > Data Model for the Utilities velocity pack in Reltio Intelligent 360
 
 
-**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-utilities-velocity-pack-in-reltio-intelligent-360/meter-reading-interaction-type-for-the-utilities-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-high-tech-velocity-pack-in-reltio-intelligent-360/data-model-for-the-utilities-velocity-pack-in-reltio-intelligent-360/meter-reading-interaction-type-for-the-utilities-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** meter reading interaction type in utilities, track meter reading events in reltio, utilities velocity pack interaction types, configure meter reading interaction in reltio console, record meter reading activity in reltio mdm, meter reading, interaction types, events
 
@@ -40262,10 +40319,10 @@ This table identifies the preconfigured Meter Reading interaction type that come
 
 # Service Order interaction type for the Utilities velocity pack
 
-> **Section:** Products > Reltio Intelligent 360 > Reltio Intelligent 360 at a glance > Reltio Intelligent 360 reference > Reltio Intelligent 360 velocity packs > Data Model for the Utilities velocity pack in Reltio Intelligent 360
+> **Section:** Products > Reltio Intelligent 360 > Reltio Intelligent 360 at a glance > Reltio Intelligent 360 reference > Reltio Intelligent 360 velocity packs > Data Model for the High Tech velocity pack in Reltio Intelligent 360 > Data Model for the Utilities velocity pack in Reltio Intelligent 360
 
 
-**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-utilities-velocity-pack-in-reltio-intelligent-360/service-order-interaction-type-for-the-utilities-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+**Source:** https://docs.reltio.com/en/products/reltio-intelligent-360/reltio-intelligent-360-at-a-glance/reltio-intelligent-360-reference/reltio-intelligent-360-velocity-packs/data-model-for-the-high-tech-velocity-pack-in-reltio-intelligent-360/data-model-for-the-utilities-velocity-pack-in-reltio-intelligent-360/service-order-interaction-type-for-the-utilities-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
 **Keywords:** service order interaction type in utilities, track service order events in reltio, utilities velocity pack interaction types, configure service order interaction in reltio console, record service order activity in reltio mdm, service order, interaction types, events
 
@@ -48033,103 +48090,7 @@ The Location entity type contains data about basic location information, such as
 
 This table identifies the properties for the Location entity type specified in the Reltio for B2B Data Domains configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
-**Location**
-- **URI:** configuration/entityTypes/Location
-- **Label:** Location
-- **Description:** Location info, such as address details and geocode attributes
-- **Abstract:** false
-- **Data Label Pattern:** {AddressLine1}[, {AddressLine2}][, {City}][, {StateProvince}][, {PostalCode}][, {Country}]
-
-
-| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **AddressInput** | Address Input | Blob | Full address block consolidated into a single attribute | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AddressInput |
-| **AddressLine1** | Address Line 1 | String | First line of the location's postal address | SRC_SYS [ReltioCleanser,Reltio,Salesforce,ServiceNow,SAP] | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AddressLine1 |
-| **AddressLine2** | Address Line 2 | String | Second line of the location's postal address | OtherAttributeWinnerCrosswalk | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AddressLine2 |
-| **City** | City | String | Most common population center data element within a country (e.g., US city, Canadian municipality) | OtherAttributeWinnerCrosswalk | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/City |
-| **StateProvince** | State or Province | String | Most common geographic data element within a country (e.g., US state, Canadian province) | OtherAttributeWinnerCrosswalk | false | false |  | true | true | rdm/lookupTypes/States | configuration/entityTypes/Location/attributes/StateProvince |
-| **PostalCode** | PostalCode | Nested | Postal code for a particular delivery point (e.g., US Zip code, UK postcode) | OtherAttributeWinnerCrosswalk | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PostalCode |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ PostalCode | Postal Code | String | Postal code for a particular delivery point |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PostalCode/attributes/PostalCode |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Zip5 | Zip5 | String | 5-digit US ZIP code for a particular delivery point |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PostalCode/attributes/Zip5 |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Zip4 | Zip4 | String | 4-digit US ZIP+4 suffix for a particular delivery point |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PostalCode/attributes/Zip4 |
-| **Country** | Country | String | Country of the location's postal address | OtherAttributeWinnerCrosswalk | false | false |  | true | true | rdm/lookupTypes/Countries | configuration/entityTypes/Location/attributes/Country |
-| **AVC** | AVC | String | Address verification code of the location's postal address, as returned from the address verification/cleansing service | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AVC |
-| **VerificationStatus** | Verification Status | String | Verification status of the location's postal address, as returned from the address verification/cleansing service | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/VerificationStatus |
-| **VerificationStatusDetails** | Verification Status Details | Blob | Details for the returned verification status of the location's postal address, as provided by the address verification/cleansing service | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/VerificationStatusDetails |
-| **ISO3166-2** | ISO 3166-1 Alpha-2 | String | ISO-compliant, 2-character country code of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ISO3166-2 |
-| **ISO3166-3** | ISO 3166-1 Alpha-3 | String | ISO-compliant, 3-character country code of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ISO3166-3 |
-| **ISO3166-N** | ISO 3166-1 Numeric | String | ISO-compliant, numeric country code of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ISO3166-N |
-| **SuperAdministrativeArea** | Super Admin Area | String | The largest geographic data element within a country | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/SuperAdministrativeArea |
-| **Street** | Street | String | Name of the most common thoroughfare, street, or block data element of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Street |
-| **AdministrativeArea** | Administrative Area | String | Most common geographic data element within a country (e.g., US state, Canadian province) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AdministrativeArea |
-| **SubAdministrativeArea** | Sub-administrative Area | String | Smallest geographic data element within a country (e.g., US county) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/SubAdministrativeArea |
-| **Unit** | Unit | Nested | Details of the unit at the delivery point of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Unit |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ UnitName | Unit Name | String | Name that describes the type of unit at the delivery point of the location's postal address |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Unit/attributes/UnitName |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ UnitValue | Unit Value | String | Alphanumeric value assigned to the unit at the delivery point of the location's postal address |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Unit/attributes/UnitValue |
-| **Floor** | Floor | String | Alphanumeric value assigned to the floor at the delivery point of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Floor |
-| **Building** | Building | String | Descriptive name identifying an individual location or building at the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Building |
-| **SubBuilding** | Sub Building | String | Descriptive name identifying an individual sub-location or sub-building at the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/SubBuilding |
-| **POBox** | PO Box | String | Uniquely addressable post office (PO) box identifier for the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/POBox |
-| **Neighborhood** | Neighborhood | String | Unofficial identifier/description for the sub-area in which the location's postal address is situated | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Neighborhood |
-| **DoubleDependentLocality** | Double Dependent Locality | String | Smallest population center data element, dependent on both the contents of the Locality and DependentLocality fields (e.g., UK Village) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DoubleDependentLocality |
-| **DependentThoroughfare** | Dependent Thoroughfare | String | Dependent street or block data element within a country (e.g., UK Dependent Street) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DependentThoroughfare |
-| **Locality** | Locality | String | Most common population center data element within a country (e.g., US city, Canadian municipality) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Locality |
-| **Organization** | Organization | String | Business name associated with a particular delivery point | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Organization |
-| **Premise** | Premise | String | Type and number of the premise for the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Premise |
-| **County** | County | String | Name of the county as applicable for countries where county represents the smallest geographic data element | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/County |
-| **Unmatched** | Unmatched | String | Contains all input data that cannot be parsed, or is confidently determined to be not part of an address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Unmatched |
-| **GeoLocation** | GeoLocation | Nested | Position of the real-world, geographic location of an object | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/GeoLocation |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Latitude | Latitude | String | Latitudinal coordinates of the real-world, geographic location of the location |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/GeoLocation/attributes/Latitude |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Longitude | Longitude | String | Longitudinal coordinates of the real-world, geographic location of the location |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/GeoLocation/attributes/Longitude |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ GeoAccuracy | GeoAccuracy | String | Codified value that describes the overall level of accuracy with which the latitude and longitude coordinate values for the location have been assigned |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/GeoLocation/attributes/GeoAccuracy |
-| **AutoZoneIndicator** | Automated Zone Indicator | String | Automated Zone Indicator specifies if carrier route sort rates apply to the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AutoZoneIndicator |
-| **CarrierRoute** | Carrier Route | String | Carrier route code assigned to a mail delivery or collection route within a 5-digit ZIP Code | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CarrierRoute |
-| **CMRAIndicator** | CMRA Indicator | String | Indicates whether or not the location's address is associated with a Commercial Mail Receiving Agency (CMRA), more commonly referred to as a maildrop | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CMRAIndicator |
-| **CongressionalDistrict** | Congressional District | String | Congressional district (i.e., an electoral division in American politics) to which the address belongs | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CongressionalDistrict |
-| **DefaultFlag** | Default Flag | String | Indicates whether or not the address matched to a highrise default, rural route default, or street default record when compared to the USPS' ZIP+4 file | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DefaultFlag |
-| **DeliveryPointBarCode** | Delivery Point Bar Code | String | Delivery Point Barcode (DPBC) is a 3-digit code comprised of a 2-digit delivery point code and an appended check digit; when added to the end of a 5-digit ZIP Code and its corresponding, 4-digit ZIP+4, the DPBC completes the formation of an address' 12-digit POSTNET barcode | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DeliveryPointBarCode |
-| **DPVConfirmedIndicator** | DPV Confirmed Indicator | String | Indicates the state of deliverability at the delivery point of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DPVConfirmedIndicator |
-| **DPVFootnotes** | DPV Footnotes | String | Contains crucial details that are intended for use in conjuction with the DPVConfirmedIndicator field, in order to understand the input address’ validity and deliverability | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DPVFootnotes |
-| **eLOTCode** | eLOT Code | String | Used with Enhanced Line of Travel (eLOT), a service that enables mailers to earn lower rates by sorting based on delivery sequence, the eLOT code indicates the first occurrence of delivery made to the add-on range within the carrier route | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/eLOTCode |
-| **eLOTNumber** | eLOT Number | String | Used with Enhanced Line of Travel (eLOT), a service that enables mailers to earn lower rates by sorting based on delivery sequence, the eLOT Number Indicates the approximate delivery order within the sequence number | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/eLOTNumber |
-| **EWSFlag** | EWS Flag | String | Indicates whether an address matched a record in the EWS (Early Warning System) file for newer addresses (resulting in a ZIP+4 no match) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/EWSFlag |
-| **FalsePositiveIndicator** | False Positive Indicator | String | Indicates whether a mailing list is being generated or created during validation, as creating a mailing list through DPV certification is disallowed by the USPS | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/FalsePositiveIndicator |
-| **FIPSCountyCode** | FIPS County Code | String | 3-digit FIPS (Federal Information Processing Standard) code which uniquely identifies counties | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/FIPSCountyCode |
-| **LACSLinkCode** | LACS Link Code | String | Code returned by LACSLink® after querying the LACSLink® database | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/LACSLinkCode |
-| **LACSLinkIndicator** | LACS Link Indicator | String | Indicator returned by LACSLink® after querying the LACSLink® database | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/LACSLinkIndicator |
-| **LACSStatus** | LACS Status | String | Indicates (with a value of 'L') that the input address matched an entry in the Locatable Address Conversion Service database, thereby confirming that the input address was converted from a rural-style address to a city-style address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/LACSStatus |
-| **NoStatIndicator** | No Stat Indicator | String | Indicates the address is not receiving delivery, and the address is not counted as a possible delivery | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/NoStatIndicator |
-| **PMBNumber** | PMB Number | String | Private Mail Box (or PMB) number to be appended to the PrimaryAddressLine field, if applicable (and which follows the PMB Type) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PMBNumber |
-| **PMBType** | PMB Type | String | Private Mail Box (or PMB) type to be appended to the PrimaryAddressLine field, if applicable (and which comes before the PMB Number) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PMBType |
-| **PrimaryAddressLine** | Primary Address Line | String | Primary delivery address line used in CASS certified address validation | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PrimaryAddressLine |
-| **RecordType** | Record Type | String | Record type of an address that has been confirmed as a valid delivery address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/RecordType |
-| **ReturnCode** | Return Code | String | Codified value that provides addtional information about the data returned for the delivery point of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ReturnCode |
-| **SecondaryAddressLine** | Secondary Address Line | String | Secondary delivery address line, if present, used in CASS certified address validation | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/SecondaryAddressLine |
-| **SUITELinkFootnote** | SUITE Link Footnote | String | Code returned after querying the SuiteLink® database that indicates whether or not the input address matched to a record in the SuiteLink® database | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/SUITELinkFootnote |
-| **VacantIndicator** | Vacant Indicator | String | Indicator that the delivery point of the location's postal address was active in the past, but is currently vacant, has most likely been unoccupied for over 90 days, and is not receiving deliveries | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/VacantIndicator |
-| **CensusIndicator** | Census Indicator | String | Returns the address level for which census data was returned (typically at the 'premise' level) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CensusIndicator |
-| **CensusCode** | Census Code | String | Codes published and used to represent Administrative Areas (Admin Level 1-4 in the U.S.) and all Zones with official government codes | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CensusCode |
-| **CensusClassCode** | Census Class Code | String | Alphanumeric code that defines the census classification of a place, as given by the FIPS 55-3 standard | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CensusClassCode |
-| **GNISFeatureID** | GNIS Feature ID | String | Geographic Names Information System (GNIS) Feature ID is a code that is used to represent all known places, features, and areas in the United States that are identified by a proper name | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/GNISFeatureID |
-| **BlockCode** | Block Code | String | A Block Code represents the smallest geographic unit used by the US Census Bureau | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/BlockCode |
-| **BlockGroupCode** | Block Group Code | String | A Block Group Code represents a collection of census blocks | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/BlockGroupCode |
-| **CBSACode** | CBSA Code | String | A 5-digit code representing a Core-Based Statistical Area (CBSA) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CBSACode |
-| **CBSAName** | CBSA Name | String | Name given to a Core-Based Statistical Area (CBSA) and complementary to a CBSA Code | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CBSAName |
-| **MetroDivisionCode** | Metro Division Code | String | Code given to a county or group of contiguous counties that serve as a distinct employment region in a metropolitan statistical area and that have a population core of 2.5 million or more | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/MetroDivisionCode |
-| **MetroDivisionName** | Metro Division Name | String | Name given to a county or group of contiguous counties that serve as a distinct employment region in a metropolitan statistical area and that have a population core of 2.5 million or more | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/MetroDivisionName |
-| **NECTACode** | NECTA Code | String | A 5-digit New England City and Town Areas (NECTAs) code that refers to a geographic area defined using cities and towns in the six New England states | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/NECTACode |
-| **NECTAName** | NECTA Name | String | Name given to a New England City and Town Areas (NECTAs) geographic area, as defined using cities and towns in the six New England states; complements a NECTA Code | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/NECTAName |
-| **NECTADivisionCode** | NECTA Division Code | String | Code for a subdivided, smaller geographic area that, along with other nearby divisions, combines to form a highly populous New England City and Town Area (NECTA) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/NECTADivisionCode |
-| **NECTADivisionName** | NECTA Division Name | String | Name given to a subdivided, smaller geographic area that, along with other nearby divisions, combines to form a highly populous New England City and Town Area (NECTA); complements a NECTA Division Code | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/NECTADivisionName |
-| **OldCensusCode** | Census Code (2010 Census Format) | String | Refers to a previous format of Census Code wherein the FIPS code value of an admin place is prefixed with the corresponding StateCode and separated by a dash | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/OldCensusCode |
-| **OldMSACode** | MSA Code (2010 Census Format) | String | A 4-digit value that represents an obsolete code for an MSA (metropolitan areas), as defined by the OMB in 1990, but which has since been replaced with CBSA codes | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/OldMSACode |
-| **OldMSAName** | MSA Name (2010 Census Format) | String | An obsolete name for an MSA (metropolitan areas), as defined by the OMB in 1990, but which has since been replaced with CBSA names | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/OldMSAName |
-| **TractCode** | Tract Code | String | A 6-digit code that represents census data as defined by geographic entities within counties | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/TractCode |
-| **ResultsString** | Results String | String | Codified value that provides information about the verification process and address of the returned result | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ResultsString |
-| **ParsedGarbage** | Other Parsed Data | String | Captures unallocated information that the CASS engine is able to parse out during the matching process | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ParsedGarbage |
-| **TimeZone_UTC** | Time Zone UTC | String | UTC defines the Coordinated Universal Time; provided by the Time Zone Enhancement Dataset | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/TimeZone_UTC |
-| **TimeZone_DST** | Time Zone DST | String | DST defines the Daylight Saving Time; provided by the Time Zone Enhancement Dataset | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/TimeZone_DST |
-| **TimeZone_Name** | Time Zone Name | String | Time Zone Name; provided by the Time Zone Enhancement Dataset | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/TimeZone_Name |
+*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vRKBbC7XUJedzvdkPmIFAjtqZOUXyEtDydCfGtzU3jt56dDNv2CtlmnL_FconOMqcYU09FWpN486afC/pubhtml?gid=483553121&single=true&widget=true&headers=false&chrome=false]*
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -48774,30 +48735,7 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured Organization address relationship type that comes with the B2B Data Domains velocity pack. Use this relationship type when you want to identify connections between Organization and Location entity types.
 
-**Organization has address**
-- **URI:** configuration/relationTypes/OrganizationHasAddress
-- **Label:** Has Address
-- **Description:** Defines a relationship between an organization and a location
-- **Type:** 
-- **Direction:** directed
-- **Implicit:** false
-- **Start Object:** configuration/entityTypes/Organization
-- **Start Label:** has an address at
-- **End Object:** configuration/entityTypes/Location
-- **End Label:** is an address for
-
-
-| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **AddressType** | Address Type | String |  | Aggregation | false | false |  | true |  | rdm/lookupTypes/AddressTypes | configuration/relationTypes/OrganizationHasAddress/attributes/AddressType |
-| **Status** | Status | String |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Status |
-| **AddressRank** | Address Rank | Int |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/AddressRank |
-| **CareOf** | Care Of | String |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/CareOf |
-| **Primary** | Primary | Boolean |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Primary |
-| **Active** | Active | Boolean |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Active |
-| **Registered** | Registered | Boolean |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Registered |
-| **Business** | Business | Boolean |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Business |
-| **Residential** | Residential | Boolean |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Residential |
+*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vRKBbC7XUJedzvdkPmIFAjtqZOUXyEtDydCfGtzU3jt56dDNv2CtlmnL_FconOMqcYU09FWpN486afC/pubhtml?gid=1479646428&single=true&widget=true&headers=false&chrome=false]*
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -78440,7 +78378,30 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured Broker or Agent address relationship type that comes with the Insurance velocity pack. Use this relationship type when you want to identify connections between Broker or Agent and Location entity types.
 
-*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vSZFrbPoqgE0NzQw7qxOWIJ8hHxHutmkVALWOCUmwK7QytxULj_AL5IeHK_ZfwnZ1pwN6fPb4Hbv-kg/pubhtml?gid=552900589&single=true&widget=true&headers=false&chrome=false]*
+**Broker/Agent has address**
+- **URI:** configuration/relationTypes/BrokerAgentHasAddress
+- **Label:** Has Address (Broker/Agent)
+- **Description:** Defines a relationship between a broker/agent and a location
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/BrokerAgent
+- **Start Label:** has an address at
+- **End Object:** configuration/entityTypes/Location
+- **End Label:** is an address for
+
+
+| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **AddressType** | Address Type | String | Type or category of the broker/agent's address | Aggregation | false | false |  | true |  | rdm/lookupTypes/AddressTypes | configuration/relationTypes/BrokerAgentHasAddress/attributes/AddressType |
+| **Status** | Status | String | Status of the address relative to the broker/agent | LUD | false | false |  | true |  |  | configuration/relationTypes/BrokerAgentHasAddress/attributes/Status |
+| **AddressRank** | Address Rank | Int | Ordinal ranking of the address for contacting the broker/agent | LUD | false | false |  | true |  |  | configuration/relationTypes/BrokerAgentHasAddress/attributes/AddressRank |
+| **CareOf** | Care Of | String | C/O instructions, if applicable | LUD | false | false |  | true |  |  | configuration/relationTypes/BrokerAgentHasAddress/attributes/CareOf |
+| **Primary** | Primary | Boolean | Indicates whether or not the address is the primary address for the broker/agent | LUD | false | false |  | true |  |  | configuration/relationTypes/BrokerAgentHasAddress/attributes/Primary |
+| **Active** | Active | Boolean | Indicates whether or not the address is currently active | LUD | false | false |  | true |  |  | configuration/relationTypes/BrokerAgentHasAddress/attributes/Active |
+| **Registered** | Registered | Boolean | Indicates whether or not the address is a registered address for the broker/agent | LUD | false | false |  | true |  |  | configuration/relationTypes/BrokerAgentHasAddress/attributes/Registered |
+| **Business** | Business | Boolean | Indicates whether or not the address is a business address | LUD | false | false |  | true |  |  | configuration/relationTypes/BrokerAgentHasAddress/attributes/Business |
+| **Residential** | Residential | Boolean | Indicates whether or not the address is a residential address | LUD | false | false |  | true |  |  | configuration/relationTypes/BrokerAgentHasAddress/attributes/Residential |
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -85117,7 +85078,7 @@ Reltio designed velocity packs to give you a head start. Your industry-specific 
 
 # Entity types for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -85127,7 +85088,7 @@ Reltio designed velocity packs to give you a head start. Your industry-specific 
 
 Learn about the entity types in your Industrial Manufacturing velocity pack data model.
 
-Entity types form the foundation of your Industrial Manufacturing velocity pack data model. They contain attributes and metadata properties that define the types of data you manage in the Reltio Context Intelligence Platform.
+Entity types form the foundation of the Industrial Manufacturing velocity pack data model. They contain attributes and metadata properties that define the types of data you manage in the Reltio Context Intelligence Platform.
 
 Reltio designed velocity packs to give you a head start. Your industry-specific pack comes fully configured with the components and rules you will need to realize value in as few as 90 days. If you need to modify it in any way, Reltio Support can help. We do recommend you discuss your configuration changes with Reltio Professional Services or a Reltio partner to ensure they align to the Reltio Way Delivery Methodology.
 
@@ -85139,7 +85100,7 @@ For general information on these data model building blocks, see [Reltio entity 
 
 # Relationship types for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -85195,23 +85156,23 @@ View, edit, and extend lookup types referenced by your preconfigured data model.
 
 ---
 
-# Data Model for the Industrial Manufacturing velocity pack
+# Data model for the Industrial Manufacturing velocity pack
 
 > **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** data model for industrial manufacturing velocity pack, entity and relationship types in industrial manufacturing, explore the industrial manufacturing data model in reltio, view the industrial manufacturing entity relationship diagram, configure the industrial manufacturing data model in reltio, data model, entity types, relationship types
+**Keywords:** data model for industrial manufacturing velocity pack, entity and relationship types in industrial manufacturing, explore the industrial manufacturing data model in reltio, review the preconfigured industrial manufacturing data model, configure the industrial manufacturing data model in reltio, data model, entity types, relationship types
 
 
-Learn about entities, attributes, and relationships included for the Industrial Manufacturing velocity pack data model.
+Learn about the entities, attributes, and relationships included in the Industrial Manufacturing velocity pack data model.
 
 The data model for the Industrial Manufacturing velocity pack provides a predefined set of entity types, each with specific attributes, and relationship types relevant to the Industrial Manufacturing industry.
 
 Reltio designed velocity packs to give you a head start. Your industry-specific pack comes fully configured with the components and rules you will need to realize value in as few as 90 days. If you need to modify it in any way, Reltio Support can help. We do recommend you discuss your configuration changes with Reltio Professional Services or a Reltio partner to ensure they align to the Reltio Way Delivery Methodology.
 
-For details on the preconfigured entity types in this data model, see [Entity types for the Industrial Manufacturing velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+For details on the preconfigured entity types in the data model for the Industrial Manufacturing velocity pack, see [Entity types for the Industrial Manufacturing velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 
 
@@ -85229,7 +85190,7 @@ For details on the preconfigured entity types in this data model, see [Entity ty
 
 Learn what's included in the velocity pack for Industrial Manufacturing.
 
-The velocity pack for Industrial Manufacturing is the Reltio Context Intelligence Platform velocity pack customized for the Industrial Manufacturing industry. This velocity pack gives you a jump start with a preconfigured data model and an intuitive user experience for managing your data. Check out what's included in the box.
+The velocity pack for Industrial Manufacturing is the Reltio Context Intelligence Platform velocity pack customized for the Industrial Manufacturing industry. It covers industrial manufacturing master data with separate Organization and Supplier party records, customer, vendor, and material views, attributed relationships, units of measure, purchasing info record conditions, source lists, bank accounts, bill of materials and plant data, variant classification, and traceability interactions. This velocity pack gives you a jump start with a preconfigured data model and an intuitive user experience for managing your data. Check out what's included in the box.
 
 *Image: start-top-image-mdm-manufacturing.png*
 
@@ -85239,7 +85200,7 @@ The velocity pack for Industrial Manufacturing is the Reltio Context Intelligenc
 
 # Asset entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/asset-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -85247,11 +85208,11 @@ The velocity pack for Industrial Manufacturing is the Reltio Context Intelligenc
 **Keywords:** asset entity type in industrial manufacturing, master asset data in reltio mdm, configure asset entity type in reltio console, asset match rules and survivorship configuration, industrial manufacturing velocity pack asset attributes, model asset entity type attributes in reltio, asset, entity types, survivorship
 
 
-Learn about the Asset entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Asset entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Asset entity type contains the equipment and machinery master, covering production equipment, instruments, vehicles, and functional locations.
+The Asset entity type contains equipment and functional location master records for industrial manufacturing. An asset class separates equipment, functional locations, production resource tools, instruments, vehicles, and facilities, and plant and storage addresses stay on Location.
 
-This table identifies the properties for the Asset entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Asset entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **Asset**
 - **URI:** configuration/entityTypes/Asset
@@ -85316,19 +85277,19 @@ This table identifies the properties for the Asset entity type specified in the 
 
 # Bank Account entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/bank-account-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** bank account entity type in industrial manufacturing, master bank account data in reltio mdm, configure bank account entity type in reltio console, bank account match rules and survivorship configuration, industrial manufacturing velocity pack bank account attributes, model bank account entity type attributes in reltio, iban attributes on the bank account entity, bank account, iban, bic, entity types, survivorship
+**Keywords:** bank account entity type in industrial manufacturing, master bank account data in reltio mdm, configure bank account entity type in reltio console, bank account match rules and survivorship configuration, industrial manufacturing velocity pack bank account attributes, model bank account entity type attributes in reltio, bank account, entity types, survivorship
 
 
-Learn about the Bank Account entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Bank Account entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Bank Account entity type contains the payment-routing master, including IBAN, BIC, bank key, and account holder, for an Organization, Supplier, or Individual. It is modeled as its own record since one party can hold several accounts in different currencies.
+The Bank Account entity type contains payment-routing master records for Organization, Supplier, and Individual holders. It is modeled as an entity so that bank accounts can be verified, reused, and audited.
 
-This table identifies the properties for the Bank Account entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Bank Account entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **BankAccount**
 - **URI:** configuration/entityTypes/BankAccount
@@ -85370,19 +85331,19 @@ This table identifies the properties for the Bank Account entity type specified 
 
 # Bill of Materials entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/bill-of-materials-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** bill of materials entity type in industrial manufacturing, master bill of materials data in reltio mdm, configure bill of materials entity type in reltio console, bill of materials match rules and survivorship configuration, industrial manufacturing velocity pack bill of materials attributes, model bill of materials entity type attributes in reltio, bill of materials, entity types, survivorship
+**Keywords:** bill of materials entity type in industrial manufacturing, master bill of materials data in reltio mdm, configure bill of materials entity type in reltio console, bill of materials match rules and survivorship configuration, industrial manufacturing velocity pack bill of materials attributes, model bill of materials entity type attributes in reltio, bom attributes on the bill of materials entity, bill of materials, bom, ebom, entity types, survivorship
 
 
-Learn about the Bill of Materials entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Bill of Materials entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Bill of Materials entity type contains the versioned structure that defines what a Part or Material is made of, explicitly linked to the plant where it is defined.
+The Bill of Materials entity type contains the header record for a versioned, typed (EBOM, MBOM, or SBOM) bill of materials that defines the component structure of a Part or Material. Versions arrive from PLM and ERP systems and are deduplicated on parent part number, BOM type, and plant.
 
-This table identifies the properties for the Bill of Materials entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Bill of Materials entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **BillOfMaterials**
 - **URI:** configuration/entityTypes/BillOfMaterials
@@ -85439,19 +85400,19 @@ This table identifies the properties for the Bill of Materials entity type speci
 
 # Compliance Obligation entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/compliance-obligation-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** compliance obligation entity type in industrial manufacturing, master compliance obligation data in reltio mdm, configure compliance obligation entity type in reltio console, compliance obligation match rules and survivorship configuration, industrial manufacturing velocity pack compliance obligation attributes, model compliance obligation entity type attributes in reltio, compliance obligation, entity types, survivorship
+**Keywords:** compliance obligation entity type in industrial manufacturing, master compliance obligation data in reltio mdm, configure compliance obligation entity type in reltio console, compliance obligation match rules and survivorship configuration, industrial manufacturing velocity pack compliance obligation attributes, model compliance obligation entity type attributes in reltio, reach attributes on the compliance obligation entity, compliance obligation, reach, svhc, entity types, survivorship
 
 
-Learn about the Compliance Obligation entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Compliance Obligation entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Compliance Obligation entity type contains the specific rule created by a regulatory document, such as a substance threshold or marking requirement, and the materials or assets it applies to.
+The Compliance Obligation entity type contains a specific obligation, permission, or prohibition that a Regulatory Document imposes on a material, product, or asset. Examples include substance restriction thresholds, mandatory data fields, marking requirements, and annual reporting declarations.
 
-This table identifies the properties for the Compliance Obligation entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Compliance Obligation entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **ComplianceObligation**
 - **URI:** configuration/entityTypes/ComplianceObligation
@@ -85508,19 +85469,19 @@ This table identifies the properties for the Compliance Obligation entity type s
 
 # Configuration Item entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/configuration-item-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** configuration item entity type in industrial manufacturing, master configuration item data in reltio mdm, configure configuration item entity type in reltio console, configuration item match rules and survivorship configuration, industrial manufacturing velocity pack configuration item attributes, model configuration item entity type attributes in reltio, bom attributes on the configuration item entity, configuration item, bom, entity types, survivorship
+**Keywords:** configuration item entity type in industrial manufacturing, master configuration item data in reltio mdm, configure configuration item entity type in reltio console, configuration item match rules and survivorship configuration, industrial manufacturing velocity pack configuration item attributes, model configuration item entity type attributes in reltio, bom attributes on the configuration item entity, configuration item, bom, step, entity types, survivorship
 
 
-Learn about the Configuration Item entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Configuration Item entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Configuration Item entity type contains a named configuration baseline, such as a variant or option set, that determines which BOM version applies to a specific product or serial range.
+The Configuration Item entity type contains a named, versioned configuration baseline (a variant, option set, or effectivity range) that governs which BOM variant applies to a product instance or serial number range. Records arrive from PLM and ERP systems and are deduplicated so that production orders and service records can reference them reliably.
 
-This table identifies the properties for the Configuration Item entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Configuration Item entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **ConfigurationItem**
 - **URI:** configuration/entityTypes/ConfigurationItem
@@ -85582,7 +85543,7 @@ This table identifies the properties for the Configuration Item entity type spec
 
 # Engineering Change Request entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/engineering-change-request-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -85590,11 +85551,11 @@ This table identifies the properties for the Configuration Item entity type spec
 **Keywords:** engineering change request entity type in industrial manufacturing, master engineering change request data in reltio mdm, configure engineering change request entity type in reltio console, engineering change request match rules and survivorship configuration, industrial manufacturing velocity pack engineering change request attributes, model engineering change request entity type attributes in reltio, ecr attributes on the engineering change request entity, engineering change request, ecr, eco, entity types, survivorship
 
 
-Learn about the Engineering Change Request entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Engineering Change Request entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Engineering Change Request entity type contains the governed change-control record (ECR/ECO) that tracks approval and impact whenever a Part or BOM changes.
+The Engineering Change Request entity type contains an engineering change request or order (ECR/ECO), a governed record with a multi-stage approval workflow, version control, and BOM and Part impact traceability. Records arrive from PLM, ERP, and quality systems and are deduplicated so that affected Parts and BOMs can reference a stable ID.
 
-This table identifies the properties for the Engineering Change Request entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Engineering Change Request entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **EngineeringChangeRequest**
 - **URI:** configuration/entityTypes/EngineeringChangeRequest
@@ -85654,7 +85615,7 @@ This table identifies the properties for the Engineering Change Request entity t
 
 # Individual entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/individual-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -85662,11 +85623,11 @@ This table identifies the properties for the Engineering Change Request entity t
 **Keywords:** individual entity type in industrial manufacturing, master individual data in reltio mdm, configure individual entity type in reltio console, individual match rules and survivorship configuration, industrial manufacturing velocity pack individual attributes, model individual entity type attributes in reltio, individual, entity types, survivorship
 
 
-Learn about the Individual entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Individual entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Individual entity type contains the person record for customer contacts, account managers, and plant operators. It is matched and governed separately from companies, with contact and production roles modeled as nested sections.
+The Individual entity type contains person master records for customer contacts, account managers, production operators, and other plant personnel. Contact and production roles are stored as nested attributes, and matching and source priority are defined separately from Organization.
 
-This table identifies the properties for the Individual entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Individual entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **Individual**
 - **URI:** configuration/entityTypes/Individual
@@ -85776,19 +85737,19 @@ This table identifies the properties for the Individual entity type specified in
 
 # Location entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/location-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** location entity type in industrial manufacturing, master location data in reltio mdm, configure location entity type in reltio console, location match rules and survivorship configuration, industrial manufacturing velocity pack location attributes, model location entity type attributes in reltio, cass attributes on the location entity, location, cass, dpv, entity types, survivorship
+**Keywords:** location entity type in industrial manufacturing, master location data in reltio mdm, configure location entity type in reltio console, location match rules and survivorship configuration, industrial manufacturing velocity pack location attributes, model location entity type attributes in reltio, isa attributes on the location entity, location, isa, entity types, survivorship
 
 
-Learn about the Location entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Location entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Location entity type contains the facility and address master for plants, warehouses, storage locations, and supplier or customer sites. It is built around a full postal verification and geocoding schema shared by every address on Organization, Supplier, and Individual.
+The Location entity type contains verified addresses and named locations shared by customer organizations, suppliers, individuals, plants, warehouses, and service sites. It extends B2B postal parsing, verification, and geocoding with ISA-95 hierarchy, plant, warehouse, and supplier-site capabilities.
 
-This table identifies the properties for the Location entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Location entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **Location**
 - **URI:** configuration/entityTypes/Location
@@ -85911,19 +85872,19 @@ This table identifies the properties for the Location entity type specified in t
 
 # Maintenance Plan entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/maintenance-plan-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** maintenance plan entity type in industrial manufacturing, master maintenance plan data in reltio mdm, configure maintenance plan entity type in reltio console, maintenance plan match rules and survivorship configuration, industrial manufacturing velocity pack maintenance plan attributes, model maintenance plan entity type attributes in reltio, maintenance plan, entity types, survivorship
+**Keywords:** maintenance plan entity type in industrial manufacturing, master maintenance plan data in reltio mdm, configure maintenance plan entity type in reltio console, maintenance plan match rules and survivorship configuration, industrial manufacturing velocity pack maintenance plan attributes, model maintenance plan entity type attributes in reltio, mplan attributes on the maintenance plan entity, maintenance plan, mplan, mimosa, entity types, survivorship
 
 
-Learn about the Maintenance Plan entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Maintenance Plan entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Maintenance Plan entity type contains the preventive or condition-based maintenance strategy that governs one or more assets.
+The Maintenance Plan entity type contains a preventive or condition-based maintenance plan that governs one or more industrial assets. It defines the maintenance strategy, cycle set, task list references, and counter-based triggers that drive work order generation.
 
-This table identifies the properties for the Maintenance Plan entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Maintenance Plan entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **MaintenancePlan**
 - **URI:** configuration/entityTypes/MaintenancePlan
@@ -85982,19 +85943,19 @@ This table identifies the properties for the Maintenance Plan entity type specif
 
 # Material entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/material-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** material entity type in industrial manufacturing, master material data in reltio mdm, configure material entity type in reltio console, material match rules and survivorship configuration, industrial manufacturing velocity pack material attributes, model material entity type attributes in reltio, erp attributes on the material entity, material, erp, sap, entity types, survivorship
+**Keywords:** material entity type in industrial manufacturing, master material data in reltio mdm, configure material entity type in reltio console, material match rules and survivorship configuration, industrial manufacturing velocity pack material attributes, model material entity type attributes in reltio, erp attributes on the material entity, material, erp, gtin, entity types, survivorship
 
 
-Learn about the Material entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Material entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Material entity type contains the commercial and ERP master for everything sellable or stockable, including raw materials, finished goods, spare parts, and service items. It carries unit-of-measure-specific identifiers and dimensions, SAP classification, and manufacturer part number cross-references.
+The Material entity type contains master records for materials and products from the ERP material master, the GS1 GTIN registry, and ISA-95 material definitions. The material type discriminator identifies the subtype, such as raw material, semi-finished, finished goods, trading goods, spare part, packaging material, or service item.
 
-This table identifies the properties for the Material entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Material entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **Material**
 - **URI:** configuration/entityTypes/Material
@@ -86074,19 +86035,19 @@ This table identifies the properties for the Material entity type specified in t
 
 # Material Lot entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/material-lot-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** material lot entity type in industrial manufacturing, master material lot data in reltio mdm, configure material lot entity type in reltio console, material lot match rules and survivorship configuration, industrial manufacturing velocity pack material lot attributes, model material lot entity type attributes in reltio, material lot, entity types, survivorship
+**Keywords:** material lot entity type in industrial manufacturing, master material lot data in reltio mdm, configure material lot entity type in reltio console, material lot match rules and survivorship configuration, industrial manufacturing velocity pack material lot attributes, model material lot entity type attributes in reltio, erp attributes on the material lot entity, material lot, erp, isa, entity types, survivorship
 
 
-Learn about the Material Lot entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Material Lot entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Material Lot entity type contains a uniquely identified batch of material produced or received together, with quality status, expiry, and certificate-of-analysis references.
+The Material Lot entity type contains a uniquely identified quantity of a material that was produced or received together in a single production or receipt event. It carries quality inspection status, expiry dates, Certificate of Analysis references, and parent-lot traceability to support FEFO inventory management and recall execution.
 
-This table identifies the properties for the Material Lot entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Material Lot entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **MaterialLot**
 - **URI:** configuration/entityTypes/MaterialLot
@@ -86145,19 +86106,19 @@ This table identifies the properties for the Material Lot entity type specified 
 
 # Organization entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/organization-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** organization entity type in industrial manufacturing, master organization data in reltio mdm, configure organization entity type in reltio console, organization match rules and survivorship configuration, industrial manufacturing velocity pack organization attributes, model organization entity type attributes in reltio, duns attributes on the organization entity, organization, duns, lei, entity types, survivorship
+**Keywords:** organization entity type in industrial manufacturing, master organization data in reltio mdm, configure organization entity type in reltio console, organization match rules and survivorship configuration, industrial manufacturing velocity pack organization attributes, model organization entity type attributes in reltio, erp attributes on the organization entity, organization, erp, lei, entity types, survivorship
 
 
-Learn about the Organization entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Organization entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Organization entity type contains the customer and legal-entity master for retailers, OEMs, distributors, and internal company codes. It carries legal identity (DUNS, LEI, GLN, VAT), customer commercial data such as SAP customer number and credit terms, and party enrichment details like trading names, phone, and email.
+The Organization entity type contains customer and legal-entity master records such as retailers, OEMs, distributors, and internal company codes. Customer commercial attributes live here and vendor commercial data lives on Supplier, so a dual-role counterparty has two records that are reconciled by LEI, DUNS, GLN, or source business partner IDs.
 
-This table identifies the properties for the Organization entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Organization entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **Organization**
 - **URI:** configuration/entityTypes/Organization
@@ -86289,19 +86250,19 @@ This table identifies the properties for the Organization entity type specified 
 
 # Part entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/part-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** part entity type in industrial manufacturing, master part data in reltio mdm, configure part entity type in reltio console, part match rules and survivorship configuration, industrial manufacturing velocity pack part attributes, model part entity type attributes in reltio, plm attributes on the part entity, part, plm, entity types, survivorship
+**Keywords:** part entity type in industrial manufacturing, master part data in reltio mdm, configure part entity type in reltio console, part match rules and survivorship configuration, industrial manufacturing velocity pack part attributes, model part entity type attributes in reltio, step attributes on the part entity, part, step, iso, entity types, survivorship
 
 
-Learn about the Part entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Part entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Part entity type contains the engineering and PLM master for a component, identified by part number and revision, before it is released for sale or production.
+The Part entity type contains engineering part and component master records based on STEP AP242 product definitions. Unlike the ERP Material, a Part carries design-intent identity (part number, revision, and configuration), and records from PLM, ERP, and MES systems are deduplicated on part number plus revision.
 
-This table identifies the properties for the Part entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Part entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **Part**
 - **URI:** configuration/entityTypes/Part
@@ -86366,19 +86327,19 @@ This table identifies the properties for the Part entity type specified in the S
 
 # Purchasing Info Record entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/purchasing-info-record-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** purchasing info record entity type in industrial manufacturing, master purchasing info record data in reltio mdm, configure purchasing info record entity type in reltio console, purchasing info record match rules and survivorship configuration, industrial manufacturing velocity pack purchasing info record attributes, model purchasing info record entity type attributes in reltio, purchasing info record, entity types, survivorship
+**Keywords:** purchasing info record entity type in industrial manufacturing, master purchasing info record data in reltio mdm, configure purchasing info record entity type in reltio console, purchasing info record match rules and survivorship configuration, industrial manufacturing velocity pack purchasing info record attributes, model purchasing info record entity type attributes in reltio, pir attributes on the purchasing info record entity, purchasing info record, pir, erp, entity types, survivorship
 
 
-Learn about the Purchasing Info Record entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Purchasing Info Record entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Purchasing Info Record entity type contains the negotiated commercial terms, such as price and lead time, for a specific supplier, material or material group, and plant combination, with pricing broken into its own condition records for base price, freight, and duty.
+The Purchasing Info Record entity type contains the governed link between a material and a supplier at plant level, carrying negotiated price, lead time, and supply terms. Records come mainly from ERP and procurement portals and are deduplicated on the supplier, material, and plant combination.
 
-This table identifies the properties for the Purchasing Info Record entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Purchasing Info Record entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **PurchasingInfoRecord**
 - **URI:** configuration/entityTypes/PurchasingInfoRecord
@@ -86444,19 +86405,19 @@ This table identifies the properties for the Purchasing Info Record entity type 
 
 # Regulatory Authority entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/regulatory-authority-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** regulatory authority entity type in industrial manufacturing, master regulatory authority data in reltio mdm, configure regulatory authority entity type in reltio console, regulatory authority match rules and survivorship configuration, industrial manufacturing velocity pack regulatory authority attributes, model regulatory authority entity type attributes in reltio, echa attributes on the regulatory authority entity, regulatory authority, echa, epa, entity types, survivorship
+**Keywords:** regulatory authority entity type in industrial manufacturing, master regulatory authority data in reltio mdm, configure regulatory authority entity type in reltio console, regulatory authority match rules and survivorship configuration, industrial manufacturing velocity pack regulatory authority attributes, model regulatory authority entity type attributes in reltio, echa attributes on the regulatory authority entity, regulatory authority, echa, osha, entity types, survivorship
 
 
-Learn about the Regulatory Authority entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Regulatory Authority entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Regulatory Authority entity type contains the regulator or issuing body, such as ECHA or EPA, mastered once as a stable reference.
+The Regulatory Authority entity type contains the issuing bodies and regulators that publish and enforce regulatory documents, such as the European Chemicals Agency (ECHA), the European Commission, national notified bodies, OSHA, and EPA. It lets Compliance Obligations and Regulatory Documents cite the authoritative source of each regulatory constraint.
 
-This table identifies the properties for the Regulatory Authority entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Regulatory Authority entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **RegulatoryAuthority**
 - **URI:** configuration/entityTypes/RegulatoryAuthority
@@ -86512,19 +86473,19 @@ This table identifies the properties for the Regulatory Authority entity type sp
 
 # Regulatory Document entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/regulatory-document-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** regulatory document entity type in industrial manufacturing, master regulatory document data in reltio mdm, configure regulatory document entity type in reltio console, regulatory document match rules and survivorship configuration, industrial manufacturing velocity pack regulatory document attributes, model regulatory document entity type attributes in reltio, regulatory document, entity types, survivorship
+**Keywords:** regulatory document entity type in industrial manufacturing, master regulatory document data in reltio mdm, configure regulatory document entity type in reltio console, regulatory document match rules and survivorship configuration, industrial manufacturing velocity pack regulatory document attributes, model regulatory document entity type attributes in reltio, eu attributes on the regulatory document entity, regulatory document, eu, reach, entity types, survivorship
 
 
-Learn about the Regulatory Document entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Regulatory Document entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Regulatory Document entity type contains the specific regulation, directive, or standard that imposes requirements on materials or assets.
+The Regulatory Document entity type contains regulations, directives, and standards that impose compliance obligations on materials, products, or assets, such as EU REACH, RoHS, ATEX, the EU Machinery Regulation, and the Battery Regulation. Each record is anchored to the official journal or registry reference of its issuing authority.
 
-This table identifies the properties for the Regulatory Document entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Regulatory Document entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **RegulatoryDocument**
 - **URI:** configuration/entityTypes/RegulatoryDocument
@@ -86581,19 +86542,19 @@ This table identifies the properties for the Regulatory Document entity type spe
 
 # Serialized Unit entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/serialized-unit-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** serialized unit entity type in industrial manufacturing, master serialized unit data in reltio mdm, configure serialized unit entity type in reltio console, serialized unit match rules and survivorship configuration, industrial manufacturing velocity pack serialized unit attributes, model serialized unit entity type attributes in reltio, serialized unit, entity types, survivorship
+**Keywords:** serialized unit entity type in industrial manufacturing, master serialized unit data in reltio mdm, configure serialized unit entity type in reltio console, serialized unit match rules and survivorship configuration, industrial manufacturing velocity pack serialized unit attributes, model serialized unit entity type attributes in reltio, isa attributes on the serialized unit entity, serialized unit, isa, erp, entity types, survivorship
 
 
-Learn about the Serialized Unit entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Serialized Unit entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Serialized Unit entity type contains a single, individually serialized physical product, with installation history and warranty lifecycle.
+The Serialized Unit entity type contains a uniquely serialized physical product instance, identified by serial number within a material lot. It carries installation history, warranty lifecycle, and field-service traceability for discrete manufacturing, and represents exactly one physical unit rather than a batch.
 
-This table identifies the properties for the Serialized Unit entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Serialized Unit entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **SerializedUnit**
 - **URI:** configuration/entityTypes/SerializedUnit
@@ -86651,7 +86612,7 @@ This table identifies the properties for the Serialized Unit entity type specifi
 
 # Source List entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/source-list-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -86659,11 +86620,11 @@ This table identifies the properties for the Serialized Unit entity type specifi
 **Keywords:** source list entity type in industrial manufacturing, master source list data in reltio mdm, configure source list entity type in reltio console, source list match rules and survivorship configuration, industrial manufacturing velocity pack source list attributes, model source list entity type attributes in reltio, pir attributes on the source list entity, source list, pir, entity types, survivorship
 
 
-Learn about the Source List entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Source List entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Source List entity type contains the time-bounded determination of which supplier is a valid, current source for a material or material group at a specific plant, distinct from Supplier Qualification and the Purchasing Info Record.
+The Source List entity type contains a time-bounded source-of-supply determination for a material or material group at a plant. It is distinct from supplier qualification and from negotiated Purchasing Info Record terms.
 
-This table identifies the properties for the Source List entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Source List entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **SourceList**
 - **URI:** configuration/entityTypes/SourceList
@@ -86708,7 +86669,7 @@ This table identifies the properties for the Source List entity type specified i
 
 # Supplier entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/supplier-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -86716,11 +86677,11 @@ This table identifies the properties for the Source List entity type specified i
 **Keywords:** supplier entity type in industrial manufacturing, master supplier data in reltio mdm, configure supplier entity type in reltio console, supplier match rules and survivorship configuration, industrial manufacturing velocity pack supplier attributes, model supplier entity type attributes in reltio, duns attributes on the supplier entity, supplier, duns, lei, entity types, survivorship
 
 
-Learn about the Supplier entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Supplier entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Supplier entity type contains the vendor and procurement master, parallel to Organization. It carries the same class of legal identity as Organization, along with vendor commercial data such as SAP vendor number, AVL status, and payment terms.
+The Supplier entity type contains vendor and procurement master records, parallel to Organization for customers. It carries legal identity (DUNS, LEI, name, and hierarchy) and ERP vendor commercial data, and a dual-role legal entity has both an Organization and a Supplier record, reconciled by LEI, DUNS, GLN, or source business partner IDs.
 
-This table identifies the properties for the Supplier entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Supplier entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **Supplier**
 - **URI:** configuration/entityTypes/Supplier
@@ -86864,19 +86825,19 @@ This table identifies the properties for the Supplier entity type specified in t
 
 # Supplier Qualification entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/supplier-qualification-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** supplier qualification entity type in industrial manufacturing, master supplier qualification data in reltio mdm, configure supplier qualification entity type in reltio console, supplier qualification match rules and survivorship configuration, industrial manufacturing velocity pack supplier qualification attributes, model supplier qualification entity type attributes in reltio, supplier qualification, entity types, survivorship
+**Keywords:** supplier qualification entity type in industrial manufacturing, master supplier qualification data in reltio mdm, configure supplier qualification entity type in reltio console, supplier qualification match rules and survivorship configuration, industrial manufacturing velocity pack supplier qualification attributes, model supplier qualification entity type attributes in reltio, avl attributes on the supplier qualification entity, supplier qualification, avl, etq, entity types, survivorship
 
 
-Learn about the Supplier Qualification entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Supplier Qualification entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Supplier Qualification entity type contains the audit or certification outcome that determines whether a supplier is approved to sell a specific material or category.
+The Supplier Qualification entity type contains the governed outcome of an audit, certification, or approval process that determines a supplier's status on the Approved Vendor List for specific materials or commodity categories. Each record is scoped to a supplier or supplier site and to a qualified material, material group, or commodity category, so it is never a blanket approval.
 
-This table identifies the properties for the Supplier Qualification entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Supplier Qualification entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **SupplierQualification**
 - **URI:** configuration/entityTypes/SupplierQualification
@@ -86933,19 +86894,19 @@ This table identifies the properties for the Supplier Qualification entity type 
 
 # Trade Compliance Screening entity type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Entity types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/entity-types-for-the-industrial-manufacturing-velocity-pack/trade-compliance-screening-entity-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
 
-**Keywords:** trade compliance screening entity type in industrial manufacturing, master trade compliance screening data in reltio mdm, configure trade compliance screening entity type in reltio console, trade compliance screening match rules and survivorship configuration, industrial manufacturing velocity pack trade compliance screening attributes, model trade compliance screening entity type attributes in reltio, trade compliance screening, entity types, survivorship
+**Keywords:** trade compliance screening entity type in industrial manufacturing, master trade compliance screening data in reltio mdm, configure trade compliance screening entity type in reltio console, trade compliance screening match rules and survivorship configuration, industrial manufacturing velocity pack trade compliance screening attributes, model trade compliance screening entity type attributes in reltio, ofac attributes on the trade compliance screening entity, trade compliance screening, ofac, sdn, entity types, survivorship
 
 
-Learn about the Trade Compliance Screening entity type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing data model.
+Learn about the Trade Compliance Screening entity type preconfigured in the Industrial Manufacturing velocity pack data model.
 
-The Trade Compliance Screening entity type contains the golden-record disposition of a denied-party, sanctions, or export-control classification check on a counterparty or a controlled part or material, run before procurement, sales, or technology transfer.
+The Trade Compliance Screening entity type contains denied-party and sanctions screening results for trading counterparties, and export-control dispositions for controlled parts and materials. It holds the current disposition, including screening status and sanctions-list match evidence, while operational history stays on interactions.
 
-This table identifies the properties for the Trade Compliance Screening entity type specified in the SAP Reltio's velocity pack for Industrial Manufacturing configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
+This table identifies the properties for the Trade Compliance Screening entity type specified in the Industrial Manufacturing velocity pack configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
 **TradeComplianceScreening**
 - **URI:** configuration/entityTypes/TradeComplianceScreening
@@ -86997,7 +86958,7 @@ This table identifies the properties for the Trade Compliance Screening entity t
 
 # Asset Governed By Maintenance Plan relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/asset-governed-by-maintenance-plan-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87005,11 +86966,11 @@ This table identifies the properties for the Trade Compliance Screening entity t
 **Keywords:** asset governed by maintenance plan relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure asset governed by maintenance plan relationship in reltio console, model asset governed by maintenance plan relationship type attributes in reltio, connect asset and maintenance plan in reltio, asset governed by maintenance plan, relationship types, asset, maintenance plan
 
 
-Learn about the Asset Governed By Maintenance Plan relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Asset Governed By Maintenance Plan relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Asset Governed By Maintenance Plan relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Asset and MaintenancePlan entity types.
+This table identifies the preconfigured Asset Governed By Maintenance Plan relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Asset and Maintenance Plan entity types.
 
 **AssetGovernedByMaintenancePlan**
 - **URI:** configuration/relationTypes/AssetGovernedByMaintenancePlan
@@ -87031,7 +86992,7 @@ This table identifies the preconfigured Asset Governed By Maintenance Plan relat
 
 # Asset Hierarchy relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/asset-hierarchy-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87039,11 +87000,11 @@ This table identifies the preconfigured Asset Governed By Maintenance Plan relat
 **Keywords:** asset hierarchy relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure asset hierarchy relationship in reltio console, model asset hierarchy relationship type attributes in reltio, connect two asset entities in reltio, asset hierarchy, relationship types, asset
 
 
-Learn about the Asset Hierarchy relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Asset Hierarchy relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Asset Hierarchy relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between two Asset entity types.
+This table identifies the preconfigured Asset Hierarchy relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Asset entity types.
 
 **AssetHierarchy**
 - **URI:** configuration/relationTypes/AssetHierarchy
@@ -87065,7 +87026,7 @@ This table identifies the preconfigured Asset Hierarchy relationship type that c
 
 # Asset Installed At Location relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/asset-installed-at-location-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87073,11 +87034,11 @@ This table identifies the preconfigured Asset Hierarchy relationship type that c
 **Keywords:** asset installed at location relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure asset installed at location relationship in reltio console, model asset installed at location relationship type attributes in reltio, connect asset and location in reltio, asset installed at location, relationship types, asset, location
 
 
-Learn about the Asset Installed At Location relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Asset Installed At Location relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Asset Installed At Location relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Asset and Location entity types.
+This table identifies the preconfigured Asset Installed At Location relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Asset and Location entity types.
 
 **AssetInstalledAtLocation**
 - **URI:** configuration/relationTypes/AssetInstalledAtLocation
@@ -87105,7 +87066,7 @@ This table identifies the preconfigured Asset Installed At Location relationship
 
 # Bank Account Held By Individual relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/bank-account-held-by-individual-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87113,11 +87074,11 @@ This table identifies the preconfigured Asset Installed At Location relationship
 **Keywords:** bank account held by individual relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure bank account held by individual relationship in reltio console, model bank account held by individual relationship type attributes in reltio, connect bank account and individual in reltio, bank account held by individual, relationship types, bank account, individual
 
 
-Learn about the Bank Account Held By Individual relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Bank Account Held By Individual relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Bank Account Held By Individual relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between BankAccount and Individual entity types.
+This table identifies the preconfigured Bank Account Held By Individual relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Bank Account and Individual entity types.
 
 **BankAccountHeldByIndividual**
 - **URI:** configuration/relationTypes/BankAccountHeldByIndividual
@@ -87147,7 +87108,7 @@ This table identifies the preconfigured Bank Account Held By Individual relation
 
 # Bank Account Held By Organization relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/bank-account-held-by-organization-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87155,11 +87116,11 @@ This table identifies the preconfigured Bank Account Held By Individual relation
 **Keywords:** bank account held by organization relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure bank account held by organization relationship in reltio console, model bank account held by organization relationship type attributes in reltio, connect bank account and organization in reltio, bank account held by organization, relationship types, bank account, organization
 
 
-Learn about the Bank Account Held By Organization relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Bank Account Held By Organization relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Bank Account Held By Organization relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between BankAccount and Organization entity types.
+This table identifies the preconfigured Bank Account Held By Organization relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Bank Account and Organization entity types.
 
 **BankAccountHeldByOrganization**
 - **URI:** configuration/relationTypes/BankAccountHeldByOrganization
@@ -87189,7 +87150,7 @@ This table identifies the preconfigured Bank Account Held By Organization relati
 
 # Bank Account Held By Supplier relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/bank-account-held-by-supplier-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87197,11 +87158,11 @@ This table identifies the preconfigured Bank Account Held By Organization relati
 **Keywords:** bank account held by supplier relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure bank account held by supplier relationship in reltio console, model bank account held by supplier relationship type attributes in reltio, connect bank account and supplier in reltio, bank account held by supplier, relationship types, bank account, supplier
 
 
-Learn about the Bank Account Held By Supplier relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Bank Account Held By Supplier relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Bank Account Held By Supplier relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between BankAccount and Supplier entity types.
+This table identifies the preconfigured Bank Account Held By Supplier relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Bank Account and Supplier entity types.
 
 **BankAccountHeldBySupplier**
 - **URI:** configuration/relationTypes/BankAccountHeldBySupplier
@@ -87231,7 +87192,7 @@ This table identifies the preconfigured Bank Account Held By Supplier relationsh
 
 # BOM Defined For Material relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/bom-defined-for-material-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87239,11 +87200,11 @@ This table identifies the preconfigured Bank Account Held By Supplier relationsh
 **Keywords:** b o m defined for material relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure b o m defined for material relationship in reltio console, model b o m defined for material relationship type attributes in reltio, connect bill of materials and material in reltio, b o m defined for material, relationship types, bill of materials, material
 
 
-Learn about the BOM Defined For Material relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the BOM Defined For Material relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured BOM Defined For Material relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between BillOfMaterials and Material entity types.
+This table identifies the preconfigured BOM Defined For Material relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Bill Of Materials and Material entity types.
 
 **BOMDefinedForMaterial**
 - **URI:** configuration/relationTypes/BOMDefinedForMaterial
@@ -87265,7 +87226,7 @@ This table identifies the preconfigured BOM Defined For Material relationship ty
 
 # BOM Defined For Part relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/bom-defined-for-part-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87273,11 +87234,11 @@ This table identifies the preconfigured BOM Defined For Material relationship ty
 **Keywords:** b o m defined for part relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure b o m defined for part relationship in reltio console, model b o m defined for part relationship type attributes in reltio, connect bill of materials and part in reltio, b o m defined for part, relationship types, bill of materials, part
 
 
-Learn about the BOM Defined For Part relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the BOM Defined For Part relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured BOM Defined For Part relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between BillOfMaterials and Part entity types.
+This table identifies the preconfigured BOM Defined For Part relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Bill Of Materials and Part entity types.
 
 **BOMDefinedForPart**
 - **URI:** configuration/relationTypes/BOMDefinedForPart
@@ -87299,7 +87260,7 @@ This table identifies the preconfigured BOM Defined For Part relationship type t
 
 # BOM Defined At Plant relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/bom-defined-at-plant-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87307,11 +87268,11 @@ This table identifies the preconfigured BOM Defined For Part relationship type t
 **Keywords:** b o m defined at plant relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure b o m defined at plant relationship in reltio console, model b o m defined at plant relationship type attributes in reltio, connect bill of materials and location in reltio, b o m defined at plant, relationship types, bill of materials, location
 
 
-Learn about the BOM Defined At Plant relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the BOM Defined At Plant relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured BOM Defined At Plant relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between BillOfMaterials and Location entity types.
+This table identifies the preconfigured BOM Defined At Plant relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Bill Of Materials and Location entity types.
 
 **BOMDefinedAtPlant**
 - **URI:** configuration/relationTypes/BOMDefinedAtPlant
@@ -87340,7 +87301,7 @@ This table identifies the preconfigured BOM Defined At Plant relationship type t
 
 # BOM Governed By Configuration Item relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/bom-governed-by-configuration-item-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87348,11 +87309,11 @@ This table identifies the preconfigured BOM Defined At Plant relationship type t
 **Keywords:** b o m governed by configuration item relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure b o m governed by configuration item relationship in reltio console, model b o m governed by configuration item relationship type attributes in reltio, connect bill of materials and configuration item in reltio, b o m governed by configuration item, relationship types, bill of materials, configuration item
 
 
-Learn about the BOM Governed By Configuration Item relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the BOM Governed By Configuration Item relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured BOM Governed By Configuration Item relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between BillOfMaterials and ConfigurationItem entity types.
+This table identifies the preconfigured BOM Governed By Configuration Item relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Bill Of Materials and Configuration Item entity types.
 
 **BOMGovernedByConfigurationItem**
 - **URI:** configuration/relationTypes/BOMGovernedByConfigurationItem
@@ -87374,7 +87335,7 @@ This table identifies the preconfigured BOM Governed By Configuration Item relat
 
 # Change Request Affects BOM relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/change-request-affects-bom-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87382,11 +87343,11 @@ This table identifies the preconfigured BOM Governed By Configuration Item relat
 **Keywords:** change request affects b o m relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure change request affects b o m relationship in reltio console, model change request affects b o m relationship type attributes in reltio, connect engineering change request and bill of materials in reltio, change request affects b o m, relationship types, engineering change request, bill of materials
 
 
-Learn about the Change Request Affects BOM relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Change Request Affects BOM relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Change Request Affects BOM relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between EngineeringChangeRequest and BillOfMaterials entity types.
+This table identifies the preconfigured Change Request Affects BOM relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Engineering Change Request and Bill Of Materials entity types.
 
 **ChangeRequestAffectsBOM**
 - **URI:** configuration/relationTypes/ChangeRequestAffectsBOM
@@ -87415,7 +87376,7 @@ This table identifies the preconfigured Change Request Affects BOM relationship 
 
 # Change Request Affects Part relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/change-request-affects-part-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87423,11 +87384,11 @@ This table identifies the preconfigured Change Request Affects BOM relationship 
 **Keywords:** change request affects part relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure change request affects part relationship in reltio console, model change request affects part relationship type attributes in reltio, connect engineering change request and part in reltio, change request affects part, relationship types, engineering change request, part
 
 
-Learn about the Change Request Affects Part relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Change Request Affects Part relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Change Request Affects Part relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between EngineeringChangeRequest and Part entity types.
+This table identifies the preconfigured Change Request Affects Part relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Engineering Change Request and Part entity types.
 
 **ChangeRequestAffectsPart**
 - **URI:** configuration/relationTypes/ChangeRequestAffectsPart
@@ -87456,7 +87417,7 @@ This table identifies the preconfigured Change Request Affects Part relationship
 
 # Change Request Initiated By Individual relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/change-request-initiated-by-individual-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87464,11 +87425,11 @@ This table identifies the preconfigured Change Request Affects Part relationship
 **Keywords:** change request initiated by individual relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure change request initiated by individual relationship in reltio console, model change request initiated by individual relationship type attributes in reltio, connect engineering change request and individual in reltio, change request initiated by individual, relationship types, engineering change request, individual
 
 
-Learn about the Change Request Initiated By Individual relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Change Request Initiated By Individual relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Change Request Initiated By Individual relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between EngineeringChangeRequest and Individual entity types.
+This table identifies the preconfigured Change Request Initiated By Individual relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Engineering Change Request and Individual entity types.
 
 **ChangeRequestInitiatedByIndividual**
 - **URI:** configuration/relationTypes/ChangeRequestInitiatedByIndividual
@@ -87490,7 +87451,7 @@ This table identifies the preconfigured Change Request Initiated By Individual r
 
 # Change Request Linked To Configuration Item relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/change-request-linked-to-configuration-item-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87498,11 +87459,11 @@ This table identifies the preconfigured Change Request Initiated By Individual r
 **Keywords:** change request linked to configuration item relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure change request linked to configuration item relationship in reltio console, model change request linked to configuration item relationship type attributes in reltio, connect engineering change request and configuration item in reltio, change request linked to configuration item, relationship types, engineering change request, configuration item
 
 
-Learn about the Change Request Linked To Configuration Item relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Change Request Linked To Configuration Item relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Change Request Linked To Configuration Item relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between EngineeringChangeRequest and ConfigurationItem entity types.
+This table identifies the preconfigured Change Request Linked To Configuration Item relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Engineering Change Request and Configuration Item entity types.
 
 **ChangeRequestLinkedToConfigurationItem**
 - **URI:** configuration/relationTypes/ChangeRequestLinkedToConfigurationItem
@@ -87524,7 +87485,7 @@ This table identifies the preconfigured Change Request Linked To Configuration I
 
 # Configuration Item Governs BOM relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/configuration-item-governs-bom-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87532,11 +87493,11 @@ This table identifies the preconfigured Change Request Linked To Configuration I
 **Keywords:** configuration item governs b o m relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure configuration item governs b o m relationship in reltio console, model configuration item governs b o m relationship type attributes in reltio, connect configuration item and bill of materials in reltio, configuration item governs b o m, relationship types, configuration item, bill of materials
 
 
-Learn about the Configuration Item Governs BOM relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Configuration Item Governs BOM relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Configuration Item Governs BOM relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between ConfigurationItem and BillOfMaterials entity types.
+This table identifies the preconfigured Configuration Item Governs BOM relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Configuration Item and Bill Of Materials entity types.
 
 **ConfigurationItemGovernsBOM**
 - **URI:** configuration/relationTypes/ConfigurationItemGovernsBOM
@@ -87558,7 +87519,7 @@ This table identifies the preconfigured Configuration Item Governs BOM relations
 
 # Configuration Item Linked To Change Request relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/configuration-item-linked-to-change-request-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87566,11 +87527,11 @@ This table identifies the preconfigured Configuration Item Governs BOM relations
 **Keywords:** configuration item linked to change request relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure configuration item linked to change request relationship in reltio console, model configuration item linked to change request relationship type attributes in reltio, connect configuration item and engineering change request in reltio, configuration item linked to change request, relationship types, configuration item, engineering change request
 
 
-Learn about the Configuration Item Linked To Change Request relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Configuration Item Linked To Change Request relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Configuration Item Linked To Change Request relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between ConfigurationItem and EngineeringChangeRequest entity types.
+This table identifies the preconfigured Configuration Item Linked To Change Request relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Configuration Item and Engineering Change Request entity types.
 
 **ConfigurationItemLinkedToChangeRequest**
 - **URI:** configuration/relationTypes/ConfigurationItemLinkedToChangeRequest
@@ -87592,7 +87553,7 @@ This table identifies the preconfigured Configuration Item Linked To Change Requ
 
 # Configuration Item References Part relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/configuration-item-references-part-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87600,11 +87561,11 @@ This table identifies the preconfigured Configuration Item Linked To Change Requ
 **Keywords:** configuration item references part relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure configuration item references part relationship in reltio console, model configuration item references part relationship type attributes in reltio, connect configuration item and part in reltio, configuration item references part, relationship types, configuration item, part
 
 
-Learn about the Configuration Item References Part relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Configuration Item References Part relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Configuration Item References Part relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between ConfigurationItem and Part entity types.
+This table identifies the preconfigured Configuration Item References Part relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Configuration Item and Part entity types.
 
 **ConfigurationItemReferencesPart**
 - **URI:** configuration/relationTypes/ConfigurationItemReferencesPart
@@ -87624,9 +87585,77 @@ This table identifies the preconfigured Configuration Item References Part relat
 
 ---
 
+# D&B Hierarchy relationship type for the Industrial Manufacturing velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/db-hierarchy-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** d& b hierarchy relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure d& b hierarchy relationship in reltio console, model d& b hierarchy relationship type attributes in reltio, connect two organization entities in reltio, d& b hierarchy, relationship types, organization
+
+
+Learn about the D&B Hierarchy relationship type preconfigured in the Industrial Manufacturing velocity pack.
+
+Relationship types contain metadata properties and attributes that define the connection between two specific entities.
+
+This table identifies the preconfigured D&B Hierarchy relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Organization entity types.
+
+**DnBHierarchy**
+- **URI:** configuration/relationTypes/DnBHierarchy
+- **Label:** D&B Hierarchy
+- **Description:** D&B Hierarchy
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/Organization
+- **Start Label:** is parent of
+- **End Object:** configuration/entityTypes/Organization
+- **End Label:** is subsidiary of
+
+> **Note:** On the table above, the top level attributes are represented in bold.
+
+
+
+---
+
+# D&B Hierarchy Supplier relationship type for the Industrial Manufacturing velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/db-hierarchy-supplier-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** d& b hierarchy supplier relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure d& b hierarchy supplier relationship in reltio console, model d& b hierarchy supplier relationship type attributes in reltio, connect two supplier entities in reltio, d& b hierarchy supplier, relationship types, supplier
+
+
+Learn about the D&B Hierarchy Supplier relationship type preconfigured in the Industrial Manufacturing velocity pack.
+
+Relationship types contain metadata properties and attributes that define the connection between two specific entities.
+
+This table identifies the preconfigured D&B Hierarchy Supplier relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Supplier entity types.
+
+**DnBHierarchySupplier**
+- **URI:** configuration/relationTypes/DnBHierarchySupplier
+- **Label:** D&B Hierarchy Supplier
+- **Description:** D&B Hierarchy
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/Supplier
+- **Start Label:** is parent of
+- **End Object:** configuration/entityTypes/Supplier
+- **End Label:** is subsidiary of
+
+> **Note:** On the table above, the top level attributes are represented in bold.
+
+
+
+---
+
 # Document Issued By Authority relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/document-issued-by-authority-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87634,11 +87663,11 @@ This table identifies the preconfigured Configuration Item References Part relat
 **Keywords:** document issued by authority relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure document issued by authority relationship in reltio console, model document issued by authority relationship type attributes in reltio, connect regulatory document and regulatory authority in reltio, document issued by authority, relationship types, regulatory document, regulatory authority
 
 
-Learn about the Document Issued By Authority relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Document Issued By Authority relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Document Issued By Authority relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between RegulatoryDocument and RegulatoryAuthority entity types.
+This table identifies the preconfigured Document Issued By Authority relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Regulatory Document and Regulatory Authority entity types.
 
 **DocumentIssuedByAuthority**
 - **URI:** configuration/relationTypes/DocumentIssuedByAuthority
@@ -87660,7 +87689,7 @@ This table identifies the preconfigured Document Issued By Authority relationshi
 
 # Individual Has Address relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/individual-has-address-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87668,11 +87697,11 @@ This table identifies the preconfigured Document Issued By Authority relationshi
 **Keywords:** individual has address relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure individual has address relationship in reltio console, model individual has address relationship type attributes in reltio, connect individual and location in reltio, individual has address, relationship types, individual, location
 
 
-Learn about the Individual Has Address relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Individual Has Address relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Individual Has Address relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Individual and Location entity types.
+This table identifies the preconfigured Individual Has Address relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Individual and Location entity types.
 
 **IndividualHasAddress**
 - **URI:** configuration/relationTypes/IndividualHasAddress
@@ -87705,9 +87734,49 @@ This table identifies the preconfigured Individual Has Address relationship type
 
 ---
 
+# Individual Employer relationship type for the Industrial Manufacturing velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/individual-employer-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** individual employer relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure individual employer relationship in reltio console, model individual employer relationship type attributes in reltio, connect organization and individual in reltio, individual employer, relationship types, organization, individual
+
+
+Learn about the Individual Employer relationship type preconfigured in the Industrial Manufacturing velocity pack.
+
+Relationship types contain metadata properties and attributes that define the connection between two specific entities.
+
+This table identifies the preconfigured Individual Employer relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Organization and Individual entity types.
+
+**IndividualEmployer**
+- **URI:** configuration/relationTypes/IndividualEmployer
+- **Label:** Individual Employer
+- **Description:** Defines an employment relationship between an organization and an individual
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/Organization
+- **Start Label:** employs
+- **End Object:** configuration/entityTypes/Individual
+- **End Label:** is employed by
+
+
+| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **HireDate** | Hire Date | Date | Date on which the individual was hired | LUD | false | false | false | true | false |  | configuration/relationTypes/IndividualEmployer/attributes/HireDate |
+| **SeparationDate** | Separation Date | Date | Date on which the individual's employment with the organization ended | LUD | false | false | false | true | false |  | configuration/relationTypes/IndividualEmployer/attributes/SeparationDate |
+
+> **Note:** On the table above, the top level attributes are represented in bold.
+
+
+
+---
+
 # Individual Linked To Organization relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/individual-linked-to-organization-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87715,11 +87784,11 @@ This table identifies the preconfigured Individual Has Address relationship type
 **Keywords:** individual linked to organization relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure individual linked to organization relationship in reltio console, model individual linked to organization relationship type attributes in reltio, connect individual and organization in reltio, individual linked to organization, relationship types, individual, organization
 
 
-Learn about the Individual Linked To Organization relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Individual Linked To Organization relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Individual Linked To Organization relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Individual and Organization entity types.
+This table identifies the preconfigured Individual Linked To Organization relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Individual and Organization entity types.
 
 **IndividualLinkedToOrganization**
 - **URI:** configuration/relationTypes/IndividualLinkedToOrganization
@@ -87748,7 +87817,7 @@ This table identifies the preconfigured Individual Linked To Organization relati
 
 # Individual Managed By Individual relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/individual-managed-by-individual-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87756,11 +87825,11 @@ This table identifies the preconfigured Individual Linked To Organization relati
 **Keywords:** individual managed by individual relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure individual managed by individual relationship in reltio console, model individual managed by individual relationship type attributes in reltio, connect two individual entities in reltio, individual managed by individual, relationship types, individual
 
 
-Learn about the Individual Managed By Individual relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Individual Managed By Individual relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Individual Managed By Individual relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between two Individual entity types.
+This table identifies the preconfigured Individual Managed By Individual relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Individual entity types.
 
 **IndividualManagedByIndividual**
 - **URI:** configuration/relationTypes/IndividualManagedByIndividual
@@ -87782,7 +87851,7 @@ This table identifies the preconfigured Individual Managed By Individual relatio
 
 # Individual Reports To Individual relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/individual-reports-to-individual-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87790,11 +87859,11 @@ This table identifies the preconfigured Individual Managed By Individual relatio
 **Keywords:** individual reports to individual relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure individual reports to individual relationship in reltio console, model individual reports to individual relationship type attributes in reltio, connect two individual entities in reltio, individual reports to individual, relationship types, individual
 
 
-Learn about the Individual Reports To Individual relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Individual Reports To Individual relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Individual Reports To Individual relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between two Individual entity types.
+This table identifies the preconfigured Individual Reports To Individual relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Individual entity types.
 
 **IndividualReportsToIndividual**
 - **URI:** configuration/relationTypes/IndividualReportsToIndividual
@@ -87816,7 +87885,7 @@ This table identifies the preconfigured Individual Reports To Individual relatio
 
 # Info Record For Material relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/info-record-for-material-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87824,11 +87893,11 @@ This table identifies the preconfigured Individual Reports To Individual relatio
 **Keywords:** info record for material relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure info record for material relationship in reltio console, model info record for material relationship type attributes in reltio, connect purchasing info record and material in reltio, info record for material, relationship types, purchasing info record, material
 
 
-Learn about the Info Record For Material relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Info Record For Material relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Info Record For Material relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between PurchasingInfoRecord and Material entity types.
+This table identifies the preconfigured Info Record For Material relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Purchasing Info Record and Material entity types.
 
 **InfoRecordForMaterial**
 - **URI:** configuration/relationTypes/InfoRecordForMaterial
@@ -87850,7 +87919,7 @@ This table identifies the preconfigured Info Record For Material relationship ty
 
 # Info Record At Plant relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/info-record-at-plant-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87858,11 +87927,11 @@ This table identifies the preconfigured Info Record For Material relationship ty
 **Keywords:** info record at plant relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure info record at plant relationship in reltio console, model info record at plant relationship type attributes in reltio, connect purchasing info record and location in reltio, info record at plant, relationship types, purchasing info record, location
 
 
-Learn about the Info Record At Plant relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Info Record At Plant relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Info Record At Plant relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between PurchasingInfoRecord and Location entity types.
+This table identifies the preconfigured Info Record At Plant relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Purchasing Info Record and Location entity types.
 
 **InfoRecordAtPlant**
 - **URI:** configuration/relationTypes/InfoRecordAtPlant
@@ -87889,43 +87958,9 @@ This table identifies the preconfigured Info Record At Plant relationship type t
 
 ---
 
-# Info Record For Subcontracting Material relationship type for the Industrial Manufacturing velocity pack
-
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
-
-
-**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/info-record-for-subcontracting-material-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
-
-**Keywords:** info record for subcontracting material relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure info record for subcontracting material relationship in reltio console, model info record for subcontracting material relationship type attributes in reltio, connect purchasing info record and material in reltio, info record for subcontracting material, relationship types, purchasing info record, material
-
-
-Learn about the Info Record For Subcontracting Material relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
-
-Relationship types contain metadata properties and attributes that define the connection between two specific entities.
-
-This table identifies the preconfigured Info Record For Subcontracting Material relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between PurchasingInfoRecord and Material entity types.
-
-**InfoRecordSubcontractingMaterial**
-- **URI:** configuration/relationTypes/InfoRecordSubcontractingMaterial
-- **Label:** Info Record For Subcontracting Material
-- **Description:** Links a PurchasingInfoRecord to the component Material supplied under a subcontracting arrangement, used by the subcontractingMaterialRef reference. Distinguishes the subcontracted component from the primary ordered material.
-- **Type:** 
-- **Direction:** directed
-- **Implicit:** false
-- **Start Object:** configuration/entityTypes/PurchasingInfoRecord
-- **Start Label:** Purchasing Info Record
-- **End Object:** configuration/entityTypes/Material
-- **End Label:** Material
-
-> **Note:** On the table above, the top level attributes are represented in bold.
-
-
-
----
-
 # Info Record With Supplier relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/info-record-with-supplier-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87933,11 +87968,11 @@ This table identifies the preconfigured Info Record For Subcontracting Material 
 **Keywords:** info record with supplier relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure info record with supplier relationship in reltio console, model info record with supplier relationship type attributes in reltio, connect purchasing info record and supplier in reltio, info record with supplier, relationship types, purchasing info record, supplier
 
 
-Learn about the Info Record With Supplier relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Info Record With Supplier relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Info Record With Supplier relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between PurchasingInfoRecord and Supplier entity types.
+This table identifies the preconfigured Info Record With Supplier relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Purchasing Info Record and Supplier entity types.
 
 **InfoRecordWithSupplier**
 - **URI:** configuration/relationTypes/InfoRecordWithSupplier
@@ -87964,9 +87999,43 @@ This table identifies the preconfigured Info Record With Supplier relationship t
 
 ---
 
+# Info Record For Subcontracting Material relationship type for the Industrial Manufacturing velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/info-record-for-subcontracting-material-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** info record for subcontracting material relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure info record for subcontracting material relationship in reltio console, model info record for subcontracting material relationship type attributes in reltio, connect purchasing info record and material in reltio, info record for subcontracting material, relationship types, purchasing info record, material
+
+
+Learn about the Info Record For Subcontracting Material relationship type preconfigured in the Industrial Manufacturing velocity pack.
+
+Relationship types contain metadata properties and attributes that define the connection between two specific entities.
+
+This table identifies the preconfigured Info Record For Subcontracting Material relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Purchasing Info Record and Material entity types.
+
+**InfoRecordSubcontractingMaterial**
+- **URI:** configuration/relationTypes/InfoRecordSubcontractingMaterial
+- **Label:** Info Record For Subcontracting Material
+- **Description:** Links a PurchasingInfoRecord to the component Material supplied under a subcontracting arrangement, used by the subcontractingMaterialRef reference. Distinguishes the subcontracted component from the primary ordered material.
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/PurchasingInfoRecord
+- **Start Label:** Purchasing Info Record
+- **End Object:** configuration/entityTypes/Material
+- **End Label:** Material
+
+> **Note:** On the table above, the top level attributes are represented in bold.
+
+
+
+---
+
 # Location Hierarchy relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/location-hierarchy-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -87974,11 +88043,11 @@ This table identifies the preconfigured Info Record With Supplier relationship t
 **Keywords:** location hierarchy relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure location hierarchy relationship in reltio console, model location hierarchy relationship type attributes in reltio, connect two location entities in reltio, location hierarchy, relationship types, location
 
 
-Learn about the Location Hierarchy relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Location Hierarchy relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Location Hierarchy relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between two Location entity types.
+This table identifies the preconfigured Location Hierarchy relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Location entity types.
 
 **LocationHierarchy**
 - **URI:** configuration/relationTypes/LocationHierarchy
@@ -88000,7 +88069,7 @@ This table identifies the preconfigured Location Hierarchy relationship type tha
 
 # Lot Of Material relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/lot-of-material-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88008,11 +88077,11 @@ This table identifies the preconfigured Location Hierarchy relationship type tha
 **Keywords:** lot of material relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure lot of material relationship in reltio console, model lot of material relationship type attributes in reltio, connect material lot and material in reltio, lot of material, relationship types, material lot, material
 
 
-Learn about the Lot Of Material relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Lot Of Material relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Lot Of Material relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between MaterialLot and Material entity types.
+This table identifies the preconfigured Lot Of Material relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Material Lot and Material entity types.
 
 **LotOfMaterial**
 - **URI:** configuration/relationTypes/LotOfMaterial
@@ -88034,7 +88103,7 @@ This table identifies the preconfigured Lot Of Material relationship type that c
 
 # Lot Hierarchy relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/lot-hierarchy-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88042,11 +88111,11 @@ This table identifies the preconfigured Lot Of Material relationship type that c
 **Keywords:** lot hierarchy relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure lot hierarchy relationship in reltio console, model lot hierarchy relationship type attributes in reltio, connect two material lot entities in reltio, lot hierarchy, relationship types, material lot
 
 
-Learn about the Lot Hierarchy relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Lot Hierarchy relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Lot Hierarchy relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between two MaterialLot entity types.
+This table identifies the preconfigured Lot Hierarchy relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Material Lot entity types.
 
 **LotHierarchy**
 - **URI:** configuration/relationTypes/LotHierarchy
@@ -88068,7 +88137,7 @@ This table identifies the preconfigured Lot Hierarchy relationship type that com
 
 # Lot Received From Supplier relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/lot-received-from-supplier-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88076,11 +88145,11 @@ This table identifies the preconfigured Lot Hierarchy relationship type that com
 **Keywords:** lot received from supplier relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure lot received from supplier relationship in reltio console, model lot received from supplier relationship type attributes in reltio, connect material lot and supplier in reltio, lot received from supplier, relationship types, material lot, supplier
 
 
-Learn about the Lot Received From Supplier relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Lot Received From Supplier relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Lot Received From Supplier relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between MaterialLot and Supplier entity types.
+This table identifies the preconfigured Lot Received From Supplier relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Material Lot and Supplier entity types.
 
 **LotReceivedFromSupplier**
 - **URI:** configuration/relationTypes/LotReceivedFromSupplier
@@ -88102,7 +88171,7 @@ This table identifies the preconfigured Lot Received From Supplier relationship 
 
 # Lot Stored At Location relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/lot-stored-at-location-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88110,11 +88179,11 @@ This table identifies the preconfigured Lot Received From Supplier relationship 
 **Keywords:** lot stored at location relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure lot stored at location relationship in reltio console, model lot stored at location relationship type attributes in reltio, connect material lot and location in reltio, lot stored at location, relationship types, material lot, location
 
 
-Learn about the Lot Stored At Location relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Lot Stored At Location relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Lot Stored At Location relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between MaterialLot and Location entity types.
+This table identifies the preconfigured Lot Stored At Location relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Material Lot and Location entity types.
 
 **LotStoredAtLocation**
 - **URI:** configuration/relationTypes/LotStoredAtLocation
@@ -88144,7 +88213,7 @@ This table identifies the preconfigured Lot Stored At Location relationship type
 
 # Maintenance Plan Covers Asset relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/maintenance-plan-covers-asset-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88152,11 +88221,11 @@ This table identifies the preconfigured Lot Stored At Location relationship type
 **Keywords:** maintenance plan covers asset relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure maintenance plan covers asset relationship in reltio console, model maintenance plan covers asset relationship type attributes in reltio, connect maintenance plan and asset in reltio, maintenance plan covers asset, relationship types, maintenance plan, asset
 
 
-Learn about the Maintenance Plan Covers Asset relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Maintenance Plan Covers Asset relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Maintenance Plan Covers Asset relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between MaintenancePlan and Asset entity types.
+This table identifies the preconfigured Maintenance Plan Covers Asset relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Maintenance Plan and Asset entity types.
 
 **MaintenancePlanCoversAsset**
 - **URI:** configuration/relationTypes/MaintenancePlanCoversAsset
@@ -88185,7 +88254,7 @@ This table identifies the preconfigured Maintenance Plan Covers Asset relationsh
 
 # Material Has Primary Supplier relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/material-has-primary-supplier-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88193,11 +88262,11 @@ This table identifies the preconfigured Maintenance Plan Covers Asset relationsh
 **Keywords:** material has primary supplier relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure material has primary supplier relationship in reltio console, model material has primary supplier relationship type attributes in reltio, connect material and supplier in reltio, material has primary supplier, relationship types, material, supplier
 
 
-Learn about the Material Has Primary Supplier relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Material Has Primary Supplier relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Material Has Primary Supplier relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Material and Supplier entity types.
+This table identifies the preconfigured Material Has Primary Supplier relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Material and Supplier entity types.
 
 **MaterialHasPrimarySupplier**
 - **URI:** configuration/relationTypes/MaterialHasPrimarySupplier
@@ -88227,7 +88296,7 @@ This table identifies the preconfigured Material Has Primary Supplier relationsh
 
 # Material Corresponds To Engineering Part relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/material-corresponds-to-engineering-part-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88235,11 +88304,11 @@ This table identifies the preconfigured Material Has Primary Supplier relationsh
 **Keywords:** material corresponds to engineering part relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure material corresponds to engineering part relationship in reltio console, model material corresponds to engineering part relationship type attributes in reltio, connect material and part in reltio, material corresponds to engineering part, relationship types, material, part
 
 
-Learn about the Material Corresponds To Engineering Part relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Material Corresponds To Engineering Part relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Material Corresponds To Engineering Part relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Material and Part entity types.
+This table identifies the preconfigured Material Corresponds To Engineering Part relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Material and Part entity types.
 
 **MaterialCorrespondsToEngineeringPart**
 - **URI:** configuration/relationTypes/MaterialCorrespondsToEngineeringPart
@@ -88261,7 +88330,7 @@ This table identifies the preconfigured Material Corresponds To Engineering Part
 
 # Material Stored At Location relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/material-stored-at-location-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88269,11 +88338,11 @@ This table identifies the preconfigured Material Corresponds To Engineering Part
 **Keywords:** material stored at location relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure material stored at location relationship in reltio console, model material stored at location relationship type attributes in reltio, connect material and location in reltio, material stored at location, relationship types, material, location
 
 
-Learn about the Material Stored At Location relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Material Stored At Location relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Material Stored At Location relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Material and Location entity types.
+This table identifies the preconfigured Material Stored At Location relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Material and Location entity types.
 
 **MaterialStoredAtLocation**
 - **URI:** configuration/relationTypes/MaterialStoredAtLocation
@@ -88303,7 +88372,7 @@ This table identifies the preconfigured Material Stored At Location relationship
 
 # Material Supplied By Supplier relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/material-supplied-by-supplier-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88311,11 +88380,11 @@ This table identifies the preconfigured Material Stored At Location relationship
 **Keywords:** material supplied by supplier relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure material supplied by supplier relationship in reltio console, model material supplied by supplier relationship type attributes in reltio, connect supplier and material in reltio, material supplied by supplier, relationship types, supplier, material
 
 
-Learn about the Material Supplied By Supplier relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Material Supplied By Supplier relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Material Supplied By Supplier relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Supplier and Material entity types.
+This table identifies the preconfigured Material Supplied By Supplier relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Supplier and Material entity types.
 
 **MaterialSuppliedBySupplier**
 - **URI:** configuration/relationTypes/MaterialSuppliedBySupplier
@@ -88351,7 +88420,7 @@ This table identifies the preconfigured Material Supplied By Supplier relationsh
 
 # Obligation Applies To Asset relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/obligation-applies-to-asset-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88359,11 +88428,11 @@ This table identifies the preconfigured Material Supplied By Supplier relationsh
 **Keywords:** obligation applies to asset relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure obligation applies to asset relationship in reltio console, model obligation applies to asset relationship type attributes in reltio, connect compliance obligation and asset in reltio, obligation applies to asset, relationship types, compliance obligation, asset
 
 
-Learn about the Obligation Applies To Asset relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Obligation Applies To Asset relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Obligation Applies To Asset relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between ComplianceObligation and Asset entity types.
+This table identifies the preconfigured Obligation Applies To Asset relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Compliance Obligation and Asset entity types.
 
 **ObligationAppliesToAsset**
 - **URI:** configuration/relationTypes/ObligationAppliesToAsset
@@ -88392,7 +88461,7 @@ This table identifies the preconfigured Obligation Applies To Asset relationship
 
 # Obligation Applies To Material relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/obligation-applies-to-material-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88400,11 +88469,11 @@ This table identifies the preconfigured Obligation Applies To Asset relationship
 **Keywords:** obligation applies to material relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure obligation applies to material relationship in reltio console, model obligation applies to material relationship type attributes in reltio, connect compliance obligation and material in reltio, obligation applies to material, relationship types, compliance obligation, material
 
 
-Learn about the Obligation Applies To Material relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Obligation Applies To Material relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Obligation Applies To Material relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between ComplianceObligation and Material entity types.
+This table identifies the preconfigured Obligation Applies To Material relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Compliance Obligation and Material entity types.
 
 **ObligationAppliesToMaterial**
 - **URI:** configuration/relationTypes/ObligationAppliesToMaterial
@@ -88433,7 +88502,7 @@ This table identifies the preconfigured Obligation Applies To Material relations
 
 # Obligation Derived From Document relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/obligation-derived-from-document-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88441,11 +88510,11 @@ This table identifies the preconfigured Obligation Applies To Material relations
 **Keywords:** obligation derived from document relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure obligation derived from document relationship in reltio console, model obligation derived from document relationship type attributes in reltio, connect compliance obligation and regulatory document in reltio, obligation derived from document, relationship types, compliance obligation, regulatory document
 
 
-Learn about the Obligation Derived From Document relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Obligation Derived From Document relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Obligation Derived From Document relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between ComplianceObligation and RegulatoryDocument entity types.
+This table identifies the preconfigured Obligation Derived From Document relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Compliance Obligation and Regulatory Document entity types.
 
 **ObligationDerivedFromDocument**
 - **URI:** configuration/relationTypes/ObligationDerivedFromDocument
@@ -88467,7 +88536,7 @@ This table identifies the preconfigured Obligation Derived From Document relatio
 
 # Organization Has Address relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/organization-has-address-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88475,11 +88544,11 @@ This table identifies the preconfigured Obligation Derived From Document relatio
 **Keywords:** organization has address relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure organization has address relationship in reltio console, model organization has address relationship type attributes in reltio, connect organization and location in reltio, organization has address, relationship types, organization, location
 
 
-Learn about the Organization Has Address relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Organization Has Address relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Organization Has Address relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Organization and Location entity types.
+This table identifies the preconfigured Organization Has Address relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Organization and Location entity types.
 
 **OrganizationHasAddress**
 - **URI:** configuration/relationTypes/OrganizationHasAddress
@@ -88514,7 +88583,7 @@ This table identifies the preconfigured Organization Has Address relationship ty
 
 # Organization Has Customer Contact relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/organization-has-customer-contact-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88522,11 +88591,11 @@ This table identifies the preconfigured Organization Has Address relationship ty
 **Keywords:** organization has customer contact relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure organization has customer contact relationship in reltio console, model organization has customer contact relationship type attributes in reltio, connect organization and individual in reltio, organization has customer contact, relationship types, organization, individual
 
 
-Learn about the Organization Has Customer Contact relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Organization Has Customer Contact relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Organization Has Customer Contact relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Organization and Individual entity types.
+This table identifies the preconfigured Organization Has Customer Contact relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Organization and Individual entity types.
 
 **OrganizationHasCustomerContact**
 - **URI:** configuration/relationTypes/OrganizationHasCustomerContact
@@ -88556,9 +88625,50 @@ This table identifies the preconfigured Organization Has Customer Contact relati
 
 ---
 
+# Organization Affiliation relationship type for the Industrial Manufacturing velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/organization-affiliation-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** organization affiliation relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure organization affiliation relationship in reltio console, model organization affiliation relationship type attributes in reltio, connect two organization entities in reltio, organization affiliation, relationship types, organization
+
+
+Learn about the Organization Affiliation relationship type preconfigured in the Industrial Manufacturing velocity pack.
+
+Relationship types contain metadata properties and attributes that define the connection between two specific entities.
+
+This table identifies the preconfigured Organization Affiliation relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Organization entity types.
+
+**OrganizationAffiliation**
+- **URI:** configuration/relationTypes/OrganizationAffiliation
+- **Label:** Organization Affiliation
+- **Description:** Defines an organization-to-organization relationship of the type specified
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/Organization
+- **Start Label:** relates to
+- **End Object:** configuration/entityTypes/Organization
+- **End Label:** is related to
+
+
+| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Type** | Affiliation Type | String | Description of the nature of the affiliation between the two related organizations | Aggregation | false | false | false | true | false |  | configuration/relationTypes/OrganizationAffiliation/attributes/Type |
+| **StartDate** | Start Date | Date |  | LUD | false | false | false | true | false |  | configuration/relationTypes/OrganizationAffiliation/attributes/StartDate |
+| **EndDate** | End Date | Date |  | LUD | false | false | false | true | false |  | configuration/relationTypes/OrganizationAffiliation/attributes/EndDate |
+
+> **Note:** On the table above, the top level attributes are represented in bold.
+
+
+
+---
+
 # Organization Hierarchy relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/organization-hierarchy-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88566,11 +88676,11 @@ This table identifies the preconfigured Organization Has Customer Contact relati
 **Keywords:** organization hierarchy relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure organization hierarchy relationship in reltio console, model organization hierarchy relationship type attributes in reltio, connect two organization entities in reltio, organization hierarchy, relationship types, organization
 
 
-Learn about the Organization Hierarchy relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Organization Hierarchy relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Organization Hierarchy relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between two Organization entity types.
+This table identifies the preconfigured Organization Hierarchy relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Organization entity types.
 
 **OrganizationHierarchy**
 - **URI:** configuration/relationTypes/OrganizationHierarchy
@@ -88597,9 +88707,49 @@ This table identifies the preconfigured Organization Hierarchy relationship type
 
 ---
 
+# Organization Contact relationship type for the Industrial Manufacturing velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/organization-contact-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** organization contact relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure organization contact relationship in reltio console, model organization contact relationship type attributes in reltio, connect organization and individual in reltio, organization contact, relationship types, organization, individual
+
+
+Learn about the Organization Contact relationship type preconfigured in the Industrial Manufacturing velocity pack.
+
+Relationship types contain metadata properties and attributes that define the connection between two specific entities.
+
+This table identifies the preconfigured Organization Contact relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Organization and Individual entity types.
+
+**OrganizationIndividual**
+- **URI:** configuration/relationTypes/OrganizationIndividual
+- **Label:** Organization Contact
+- **Description:** Organization Contact
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/Organization
+- **Start Label:** Employer
+- **End Object:** configuration/entityTypes/Individual
+- **End Label:** Contact
+
+
+| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Role** | Role | String | Role |  | false | false | false | false | false |  | configuration/relationTypes/OrganizationIndividual/attributes/Role |
+| **PrimaryIndicator** | Primary Indicator | String | Primary Indicator |  | false | false | false | false | false |  | configuration/relationTypes/OrganizationIndividual/attributes/PrimaryIndicator |
+
+> **Note:** On the table above, the top level attributes are represented in bold.
+
+
+
+---
+
 # Part Governed By Change Request relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/part-governed-by-change-request-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88607,11 +88757,11 @@ This table identifies the preconfigured Organization Hierarchy relationship type
 **Keywords:** part governed by change request relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure part governed by change request relationship in reltio console, model part governed by change request relationship type attributes in reltio, connect part and engineering change request in reltio, part governed by change request, relationship types, part, engineering change request
 
 
-Learn about the Part Governed By Change Request relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Part Governed By Change Request relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Part Governed By Change Request relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Part and EngineeringChangeRequest entity types.
+This table identifies the preconfigured Part Governed By Change Request relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Part and Engineering Change Request entity types.
 
 **PartGovernedByChangeRequest**
 - **URI:** configuration/relationTypes/PartGovernedByChangeRequest
@@ -88633,7 +88783,7 @@ This table identifies the preconfigured Part Governed By Change Request relation
 
 # Part Released As Material relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/part-released-as-material-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88641,11 +88791,11 @@ This table identifies the preconfigured Part Governed By Change Request relation
 **Keywords:** part released as material relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure part released as material relationship in reltio console, model part released as material relationship type attributes in reltio, connect part and material in reltio, part released as material, relationship types, part, material
 
 
-Learn about the Part Released As Material relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Part Released As Material relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Part Released As Material relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Part and Material entity types.
+This table identifies the preconfigured Part Released As Material relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Part and Material entity types.
 
 **PartReleasedAsMaterial**
 - **URI:** configuration/relationTypes/PartReleasedAsMaterial
@@ -88667,7 +88817,7 @@ This table identifies the preconfigured Part Released As Material relationship t
 
 # Qualification For Supplier relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/qualification-for-supplier-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88675,11 +88825,11 @@ This table identifies the preconfigured Part Released As Material relationship t
 **Keywords:** qualification for supplier relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure qualification for supplier relationship in reltio console, model qualification for supplier relationship type attributes in reltio, connect supplier qualification and supplier in reltio, qualification for supplier, relationship types, supplier qualification, supplier
 
 
-Learn about the Qualification For Supplier relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Qualification For Supplier relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Qualification For Supplier relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SupplierQualification and Supplier entity types.
+This table identifies the preconfigured Qualification For Supplier relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Supplier Qualification and Supplier entity types.
 
 **QualificationForSupplier**
 - **URI:** configuration/relationTypes/QualificationForSupplier
@@ -88701,7 +88851,7 @@ This table identifies the preconfigured Qualification For Supplier relationship 
 
 # Qualification Covers Location relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/qualification-covers-location-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88709,11 +88859,11 @@ This table identifies the preconfigured Qualification For Supplier relationship 
 **Keywords:** qualification covers location relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure qualification covers location relationship in reltio console, model qualification covers location relationship type attributes in reltio, connect supplier qualification and location in reltio, qualification covers location, relationship types, supplier qualification, location
 
 
-Learn about the Qualification Covers Location relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Qualification Covers Location relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Qualification Covers Location relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SupplierQualification and Location entity types.
+This table identifies the preconfigured Qualification Covers Location relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Supplier Qualification and Location entity types.
 
 **QualificationCoversLocation**
 - **URI:** configuration/relationTypes/QualificationCoversLocation
@@ -88743,7 +88893,7 @@ This table identifies the preconfigured Qualification Covers Location relationsh
 
 # Qualification Covers Material relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/qualification-covers-material-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88751,11 +88901,11 @@ This table identifies the preconfigured Qualification Covers Location relationsh
 **Keywords:** qualification covers material relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure qualification covers material relationship in reltio console, model qualification covers material relationship type attributes in reltio, connect supplier qualification and material in reltio, qualification covers material, relationship types, supplier qualification, material
 
 
-Learn about the Qualification Covers Material relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Qualification Covers Material relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Qualification Covers Material relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SupplierQualification and Material entity types.
+This table identifies the preconfigured Qualification Covers Material relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Supplier Qualification and Material entity types.
 
 **QualificationCoversMaterial**
 - **URI:** configuration/relationTypes/QualificationCoversMaterial
@@ -88785,7 +88935,7 @@ This table identifies the preconfigured Qualification Covers Material relationsh
 
 # Regulatory Authority Hierarchy relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/regulatory-authority-hierarchy-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88793,11 +88943,11 @@ This table identifies the preconfigured Qualification Covers Material relationsh
 **Keywords:** regulatory authority hierarchy relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure regulatory authority hierarchy relationship in reltio console, model regulatory authority hierarchy relationship type attributes in reltio, connect two regulatory authority entities in reltio, regulatory authority hierarchy, relationship types, regulatory authority
 
 
-Learn about the Regulatory Authority Hierarchy relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Regulatory Authority Hierarchy relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Regulatory Authority Hierarchy relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between two RegulatoryAuthority entity types.
+This table identifies the preconfigured Regulatory Authority Hierarchy relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Regulatory Authority entity types.
 
 **RegulatoryAuthorityHierarchy**
 - **URI:** configuration/relationTypes/RegulatoryAuthorityHierarchy
@@ -88819,7 +88969,7 @@ This table identifies the preconfigured Regulatory Authority Hierarchy relations
 
 # Regulatory Authority Superseded By relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/regulatory-authority-superseded-by-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88827,11 +88977,11 @@ This table identifies the preconfigured Regulatory Authority Hierarchy relations
 **Keywords:** regulatory authority superseded by relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure regulatory authority superseded by relationship in reltio console, model regulatory authority superseded by relationship type attributes in reltio, connect two regulatory authority entities in reltio, regulatory authority superseded by, relationship types, regulatory authority
 
 
-Learn about the Regulatory Authority Superseded By relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Regulatory Authority Superseded By relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Regulatory Authority Superseded By relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between two RegulatoryAuthority entity types.
+This table identifies the preconfigured Regulatory Authority Superseded By relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Regulatory Authority entity types.
 
 **RegulatoryAuthoritySupersededBy**
 - **URI:** configuration/relationTypes/RegulatoryAuthoritySupersededBy
@@ -88853,7 +89003,7 @@ This table identifies the preconfigured Regulatory Authority Superseded By relat
 
 # Regulatory Document Supersedes relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/regulatory-document-supersedes-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88861,11 +89011,11 @@ This table identifies the preconfigured Regulatory Authority Superseded By relat
 **Keywords:** regulatory document supersedes relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure regulatory document supersedes relationship in reltio console, model regulatory document supersedes relationship type attributes in reltio, connect two regulatory document entities in reltio, regulatory document supersedes, relationship types, regulatory document
 
 
-Learn about the Regulatory Document Supersedes relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Regulatory Document Supersedes relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Regulatory Document Supersedes relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between two RegulatoryDocument entity types.
+This table identifies the preconfigured Regulatory Document Supersedes relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Regulatory Document entity types.
 
 **RegulatoryDocumentSupersedes**
 - **URI:** configuration/relationTypes/RegulatoryDocumentSupersedes
@@ -88887,7 +89037,7 @@ This table identifies the preconfigured Regulatory Document Supersedes relations
 
 # Screening Of Individual relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/screening-of-individual-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88895,11 +89045,11 @@ This table identifies the preconfigured Regulatory Document Supersedes relations
 **Keywords:** screening of individual relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure screening of individual relationship in reltio console, model screening of individual relationship type attributes in reltio, connect trade compliance screening and individual in reltio, screening of individual, relationship types, trade compliance screening, individual
 
 
-Learn about the Screening Of Individual relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Screening Of Individual relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Screening Of Individual relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between TradeComplianceScreening and Individual entity types.
+This table identifies the preconfigured Screening Of Individual relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Trade Compliance Screening and Individual entity types.
 
 **ScreeningOfIndividual**
 - **URI:** configuration/relationTypes/ScreeningOfIndividual
@@ -88921,7 +89071,7 @@ This table identifies the preconfigured Screening Of Individual relationship typ
 
 # Screening Of Material relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/screening-of-material-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88929,11 +89079,11 @@ This table identifies the preconfigured Screening Of Individual relationship typ
 **Keywords:** screening of material relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure screening of material relationship in reltio console, model screening of material relationship type attributes in reltio, connect trade compliance screening and material in reltio, screening of material, relationship types, trade compliance screening, material
 
 
-Learn about the Screening Of Material relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Screening Of Material relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Screening Of Material relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between TradeComplianceScreening and Material entity types.
+This table identifies the preconfigured Screening Of Material relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Trade Compliance Screening and Material entity types.
 
 **ScreeningOfMaterial**
 - **URI:** configuration/relationTypes/ScreeningOfMaterial
@@ -88955,7 +89105,7 @@ This table identifies the preconfigured Screening Of Material relationship type 
 
 # Screening Of Organization relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/screening-of-organization-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88963,11 +89113,11 @@ This table identifies the preconfigured Screening Of Material relationship type 
 **Keywords:** screening of organization relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure screening of organization relationship in reltio console, model screening of organization relationship type attributes in reltio, connect trade compliance screening and organization in reltio, screening of organization, relationship types, trade compliance screening, organization
 
 
-Learn about the Screening Of Organization relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Screening Of Organization relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Screening Of Organization relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between TradeComplianceScreening and Organization entity types.
+This table identifies the preconfigured Screening Of Organization relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Trade Compliance Screening and Organization entity types.
 
 **ScreeningOfOrganization**
 - **URI:** configuration/relationTypes/ScreeningOfOrganization
@@ -88989,7 +89139,7 @@ This table identifies the preconfigured Screening Of Organization relationship t
 
 # Screening Of Part relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/screening-of-part-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -88997,11 +89147,11 @@ This table identifies the preconfigured Screening Of Organization relationship t
 **Keywords:** screening of part relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure screening of part relationship in reltio console, model screening of part relationship type attributes in reltio, connect trade compliance screening and part in reltio, screening of part, relationship types, trade compliance screening, part
 
 
-Learn about the Screening Of Part relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Screening Of Part relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Screening Of Part relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between TradeComplianceScreening and Part entity types.
+This table identifies the preconfigured Screening Of Part relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Trade Compliance Screening and Part entity types.
 
 **ScreeningOfPart**
 - **URI:** configuration/relationTypes/ScreeningOfPart
@@ -89023,7 +89173,7 @@ This table identifies the preconfigured Screening Of Part relationship type that
 
 # Screening Of Supplier relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/screening-of-supplier-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89031,11 +89181,11 @@ This table identifies the preconfigured Screening Of Part relationship type that
 **Keywords:** screening of supplier relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure screening of supplier relationship in reltio console, model screening of supplier relationship type attributes in reltio, connect trade compliance screening and supplier in reltio, screening of supplier, relationship types, trade compliance screening, supplier
 
 
-Learn about the Screening Of Supplier relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Screening Of Supplier relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Screening Of Supplier relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between TradeComplianceScreening and Supplier entity types.
+This table identifies the preconfigured Screening Of Supplier relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Trade Compliance Screening and Supplier entity types.
 
 **ScreeningOfSupplier**
 - **URI:** configuration/relationTypes/ScreeningOfSupplier
@@ -89057,7 +89207,7 @@ This table identifies the preconfigured Screening Of Supplier relationship type 
 
 # Serialized Unit Has Configuration Item relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/serialized-unit-has-configuration-item-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89065,11 +89215,11 @@ This table identifies the preconfigured Screening Of Supplier relationship type 
 **Keywords:** serialized unit has configuration item relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure serialized unit has configuration item relationship in reltio console, model serialized unit has configuration item relationship type attributes in reltio, connect serialized unit and configuration item in reltio, serialized unit has configuration item, relationship types, serialized unit, configuration item
 
 
-Learn about the Serialized Unit Has Configuration Item relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Serialized Unit Has Configuration Item relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Serialized Unit Has Configuration Item relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SerializedUnit and ConfigurationItem entity types.
+This table identifies the preconfigured Serialized Unit Has Configuration Item relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Serialized Unit and Configuration Item entity types.
 
 **SerializedUnitHasConfigurationItem**
 - **URI:** configuration/relationTypes/SerializedUnitHasConfigurationItem
@@ -89091,7 +89241,7 @@ This table identifies the preconfigured Serialized Unit Has Configuration Item r
 
 # Serialized Unit From Lot relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/serialized-unit-from-lot-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89099,11 +89249,11 @@ This table identifies the preconfigured Serialized Unit Has Configuration Item r
 **Keywords:** serialized unit from lot relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure serialized unit from lot relationship in reltio console, model serialized unit from lot relationship type attributes in reltio, connect serialized unit and material lot in reltio, serialized unit from lot, relationship types, serialized unit, material lot
 
 
-Learn about the Serialized Unit From Lot relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Serialized Unit From Lot relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Serialized Unit From Lot relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SerializedUnit and MaterialLot entity types.
+This table identifies the preconfigured Serialized Unit From Lot relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Serialized Unit and Material Lot entity types.
 
 **SerializedUnitFromLot**
 - **URI:** configuration/relationTypes/SerializedUnitFromLot
@@ -89125,7 +89275,7 @@ This table identifies the preconfigured Serialized Unit From Lot relationship ty
 
 # Serialized Unit Of Material relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/serialized-unit-of-material-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89133,11 +89283,11 @@ This table identifies the preconfigured Serialized Unit From Lot relationship ty
 **Keywords:** serialized unit of material relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure serialized unit of material relationship in reltio console, model serialized unit of material relationship type attributes in reltio, connect serialized unit and material in reltio, serialized unit of material, relationship types, serialized unit, material
 
 
-Learn about the Serialized Unit Of Material relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Serialized Unit Of Material relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Serialized Unit Of Material relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SerializedUnit and Material entity types.
+This table identifies the preconfigured Serialized Unit Of Material relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Serialized Unit and Material entity types.
 
 **SerializedUnitOfMaterial**
 - **URI:** configuration/relationTypes/SerializedUnitOfMaterial
@@ -89159,7 +89309,7 @@ This table identifies the preconfigured Serialized Unit Of Material relationship
 
 # Serialized Unit Installed At Location relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/serialized-unit-installed-at-location-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89167,11 +89317,11 @@ This table identifies the preconfigured Serialized Unit Of Material relationship
 **Keywords:** serialized unit installed at location relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure serialized unit installed at location relationship in reltio console, model serialized unit installed at location relationship type attributes in reltio, connect serialized unit and location in reltio, serialized unit installed at location, relationship types, serialized unit, location
 
 
-Learn about the Serialized Unit Installed At Location relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Serialized Unit Installed At Location relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Serialized Unit Installed At Location relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SerializedUnit and Location entity types.
+This table identifies the preconfigured Serialized Unit Installed At Location relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Serialized Unit and Location entity types.
 
 **SerializedUnitInstalledAtLocation**
 - **URI:** configuration/relationTypes/SerializedUnitInstalledAtLocation
@@ -89199,7 +89349,7 @@ This table identifies the preconfigured Serialized Unit Installed At Location re
 
 # Serialized Unit Owned By Customer relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/serialized-unit-owned-by-customer-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89207,11 +89357,11 @@ This table identifies the preconfigured Serialized Unit Installed At Location re
 **Keywords:** serialized unit owned by customer relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure serialized unit owned by customer relationship in reltio console, model serialized unit owned by customer relationship type attributes in reltio, connect serialized unit and organization in reltio, serialized unit owned by customer, relationship types, serialized unit, organization
 
 
-Learn about the Serialized Unit Owned By Customer relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Serialized Unit Owned By Customer relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Serialized Unit Owned By Customer relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SerializedUnit and Organization entity types.
+This table identifies the preconfigured Serialized Unit Owned By Customer relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Serialized Unit and Organization entity types.
 
 **SerializedUnitOwnedByCustomer**
 - **URI:** configuration/relationTypes/SerializedUnitOwnedByCustomer
@@ -89240,7 +89390,7 @@ This table identifies the preconfigured Serialized Unit Owned By Customer relati
 
 # Source List For Material relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/source-list-for-material-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89248,11 +89398,11 @@ This table identifies the preconfigured Serialized Unit Owned By Customer relati
 **Keywords:** source list for material relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure source list for material relationship in reltio console, model source list for material relationship type attributes in reltio, connect source list and material in reltio, source list for material, relationship types, source list, material
 
 
-Learn about the Source List For Material relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Source List For Material relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Source List For Material relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SourceList and Material entity types.
+This table identifies the preconfigured Source List For Material relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Source List and Material entity types.
 
 **SourceListForMaterial**
 - **URI:** configuration/relationTypes/SourceListForMaterial
@@ -89274,7 +89424,7 @@ This table identifies the preconfigured Source List For Material relationship ty
 
 # Source List At Plant relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/source-list-at-plant-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89282,11 +89432,11 @@ This table identifies the preconfigured Source List For Material relationship ty
 **Keywords:** source list at plant relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure source list at plant relationship in reltio console, model source list at plant relationship type attributes in reltio, connect source list and location in reltio, source list at plant, relationship types, source list, location
 
 
-Learn about the Source List At Plant relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Source List At Plant relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Source List At Plant relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SourceList and Location entity types.
+This table identifies the preconfigured Source List At Plant relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Source List and Location entity types.
 
 **SourceListAtPlant**
 - **URI:** configuration/relationTypes/SourceListAtPlant
@@ -89308,7 +89458,7 @@ This table identifies the preconfigured Source List At Plant relationship type t
 
 # Source List With Supplier relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/source-list-with-supplier-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89316,11 +89466,11 @@ This table identifies the preconfigured Source List At Plant relationship type t
 **Keywords:** source list with supplier relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure source list with supplier relationship in reltio console, model source list with supplier relationship type attributes in reltio, connect source list and supplier in reltio, source list with supplier, relationship types, source list, supplier
 
 
-Learn about the Source List With Supplier relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Source List With Supplier relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Source List With Supplier relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SourceList and Supplier entity types.
+This table identifies the preconfigured Source List With Supplier relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Source List and Supplier entity types.
 
 **SourceListWithSupplier**
 - **URI:** configuration/relationTypes/SourceListWithSupplier
@@ -89342,7 +89492,7 @@ This table identifies the preconfigured Source List With Supplier relationship t
 
 # Source List Uses Info Record relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/source-list-uses-info-record-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89350,11 +89500,11 @@ This table identifies the preconfigured Source List With Supplier relationship t
 **Keywords:** source list uses info record relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure source list uses info record relationship in reltio console, model source list uses info record relationship type attributes in reltio, connect source list and purchasing info record in reltio, source list uses info record, relationship types, source list, purchasing info record
 
 
-Learn about the Source List Uses Info Record relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Source List Uses Info Record relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Source List Uses Info Record relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between SourceList and PurchasingInfoRecord entity types.
+This table identifies the preconfigured Source List Uses Info Record relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Source List and Purchasing Info Record entity types.
 
 **SourceListUsesInfoRecord**
 - **URI:** configuration/relationTypes/SourceListUsesInfoRecord
@@ -89376,7 +89526,7 @@ This table identifies the preconfigured Source List Uses Info Record relationshi
 
 # Supplier Has Address relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/supplier-has-address-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89384,11 +89534,11 @@ This table identifies the preconfigured Source List Uses Info Record relationshi
 **Keywords:** supplier has address relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure supplier has address relationship in reltio console, model supplier has address relationship type attributes in reltio, connect supplier and location in reltio, supplier has address, relationship types, supplier, location
 
 
-Learn about the Supplier Has Address relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Supplier Has Address relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Supplier Has Address relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Supplier and Location entity types.
+This table identifies the preconfigured Supplier Has Address relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Supplier and Location entity types.
 
 **SupplierHasAddress**
 - **URI:** configuration/relationTypes/SupplierHasAddress
@@ -89423,7 +89573,7 @@ This table identifies the preconfigured Supplier Has Address relationship type t
 
 # Supplier Has Contact relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/supplier-has-contact-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89431,11 +89581,11 @@ This table identifies the preconfigured Supplier Has Address relationship type t
 **Keywords:** supplier has contact relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure supplier has contact relationship in reltio console, model supplier has contact relationship type attributes in reltio, connect supplier and individual in reltio, supplier has contact, relationship types, supplier, individual
 
 
-Learn about the Supplier Has Contact relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Supplier Has Contact relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Supplier Has Contact relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Supplier and Individual entity types.
+This table identifies the preconfigured Supplier Has Contact relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Supplier and Individual entity types.
 
 **SupplierHasContact**
 - **URI:** configuration/relationTypes/SupplierHasContact
@@ -89467,7 +89617,7 @@ This table identifies the preconfigured Supplier Has Contact relationship type t
 
 # Supplier Has Qualification relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/supplier-has-qualification-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89475,11 +89625,11 @@ This table identifies the preconfigured Supplier Has Contact relationship type t
 **Keywords:** supplier has qualification relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure supplier has qualification relationship in reltio console, model supplier has qualification relationship type attributes in reltio, connect supplier and supplier qualification in reltio, supplier has qualification, relationship types, supplier, supplier qualification
 
 
-Learn about the Supplier Has Qualification relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Supplier Has Qualification relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Supplier Has Qualification relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Supplier and SupplierQualification entity types.
+This table identifies the preconfigured Supplier Has Qualification relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Supplier and Supplier Qualification entity types.
 
 **SupplierHasQualification**
 - **URI:** configuration/relationTypes/SupplierHasQualification
@@ -89508,7 +89658,7 @@ This table identifies the preconfigured Supplier Has Qualification relationship 
 
 # Supplier Assigned To Location relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/supplier-assigned-to-location-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89516,11 +89666,11 @@ This table identifies the preconfigured Supplier Has Qualification relationship 
 **Keywords:** supplier assigned to location relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure supplier assigned to location relationship in reltio console, model supplier assigned to location relationship type attributes in reltio, connect supplier and location in reltio, supplier assigned to location, relationship types, supplier, location
 
 
-Learn about the Supplier Assigned To Location relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Supplier Assigned To Location relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Supplier Assigned To Location relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between Supplier and Location entity types.
+This table identifies the preconfigured Supplier Assigned To Location relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between Supplier and Location entity types.
 
 **SupplierAssignedToLocation**
 - **URI:** configuration/relationTypes/SupplierAssignedToLocation
@@ -89550,7 +89700,7 @@ This table identifies the preconfigured Supplier Assigned To Location relationsh
 
 # Supplier Hierarchy relationship type for the Industrial Manufacturing velocity pack
 
-> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data Model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Data model for the Industrial Manufacturing velocity pack > Relationship types for the Industrial Manufacturing velocity pack
 
 
 **Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/data-model-for-the-industrial-manufacturing-velocity-pack/relationship-types-for-the-industrial-manufacturing-velocity-pack/supplier-hierarchy-relationship-type-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
@@ -89558,11 +89708,11 @@ This table identifies the preconfigured Supplier Assigned To Location relationsh
 **Keywords:** supplier hierarchy relationship type in industrial manufacturing, industrial manufacturing velocity pack relationship types, configure supplier hierarchy relationship in reltio console, model supplier hierarchy relationship type attributes in reltio, connect two supplier entities in reltio, supplier hierarchy, relationship types, supplier
 
 
-Learn about the Supplier Hierarchy relationship type preconfigured in SAP Reltio's velocity pack for Industrial Manufacturing.
+Learn about the Supplier Hierarchy relationship type preconfigured in the Industrial Manufacturing velocity pack.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities.
 
-This table identifies the preconfigured Supplier Hierarchy relationship type that comes with SAP Reltio's velocity pack for Industrial Manufacturing. Use this relationship type when you want to identify connections between two Supplier entity types.
+This table identifies the preconfigured Supplier Hierarchy relationship type that comes with the Industrial Manufacturing velocity pack. Use this relationship type when you want to identify connections between two Supplier entity types.
 
 **SupplierHierarchy**
 - **URI:** configuration/relationTypes/SupplierHierarchy
@@ -89592,6 +89742,38 @@ This table identifies the preconfigured Supplier Hierarchy relationship type tha
 
 ---
 
+# Cleansers for the Industrial Manufacturing velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Configurations for the Industrial Manufacturing velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/configurations-for-the-industrial-manufacturing-velocity-pack/cleansers-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** how to configure cleansers in reltio, prebuilt cleansers for industrial manufacturing velocity pack, standardize address and phone data in reltio, clean and deduplicate industrial manufacturing data with reltio, reltio cleanser functions for entity types, cleansers, phone cleanser, email cleanser, address cleanser
+
+
+Learn about the Industrial Manufacturing velocity pack included prebuilt cleansers.
+
+The data model for the Industrial Manufacturing velocity pack includes cleansers for some entity types. Use cleansers to remove duplicate and irrelevant data, identify and resolve structural issues, and flag missing or incomplete data within a dataset.
+
+Take a look at the cleansers defined for a specific entity in **Console > Data Modeler > Entity Types > entity > Cleanse**.
+
+The Industrial Manufacturing velocity pack solution includes the following prebuilt cleansers:
+
+**Cleansers for the Industrial Manufacturing velocity pack**
+
+| Cleanser | Function |
+| --- | --- |
+| EmailCleanserFn | Email cleanser that validates and standardizes contact email addresses. Used on the following entity types: Individual, Organization, Regulatory Authority, Supplier. |
+| FullNameBuilder | Builds a single full-name value from separate name-part attributes. Used on the following entity types: Individual. |
+| Loqate | Address cleanser that standardizes and formats street addresses. Used on the following entity types: Location. |
+| PhoneCleanserFn | Phone cleanser that validates and standardizes phone numbers. Used on the following entity types: Individual, Organization, Supplier. |
+| StringFunctionCleanser | Name cleanser that standardizes free-text name attributes. Used on the following entity types: Individual, Organization, Supplier. |
+
+
+
+---
+
 # Match rules for the Industrial Manufacturing velocity pack
 
 > **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Configurations for the Industrial Manufacturing velocity pack
@@ -89612,263 +89794,877 @@ For general information on match rules, see [Reltio match and merge](https://doc
 
 ## Organization entity type match rules
 
-This table identifies the match rules used to master data for the Organization entity type. Use these match rules to create a record for the customer / legal-entity master — retailers, OEMs, distributors, internal company codes. Carries legal identity (DUNS, LEI, GLN, VAT) and customer commercial data (SAP customer number, sales area, credit) together on one record, now enriched with DBA/tradestyle names, phone, email, website, and legal entity type/status.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Organization entity type. Use these match rules to create a record for a customer / legal-entity master record (retailers, OEMs, distributors, internal company codes). Customer commercial attributes (ERP customer number, sales area, credit) live here. Vendor commercial data lives on the parallel Supplier entity. Dual-role counterparties are two records reconciled by LEI, DUNS, GLN, or source BP ids.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (Lei) | Automatically merges records | `( Exact on Lei )` |
-| Exact (DunsNumber) | Automatically merges records | `( Exact on DunsNumber )` |
-| Exact (Gln) | Automatically merges records | `( Exact on Gln )` |
-| Exact (VatRegistrationNumber and CountryOfRegistration) | Automatically merges records | `( Exact on VatRegistrationNumber and CountryOfRegistration )` |
-| Exact (TaxNumber and CountryOfRegistration) | Automatically merges records | `( Exact on TaxNumber and CountryOfRegistration )` |
-| Exact (SapCustomerNumber) | Automatically merges records | `( Exact on SapCustomerNumber )` |
-| Exact (CrmCustomerId) | Automatically merges records | `( Exact on CrmCustomerId )` |
-| Exact (InternalCustomerRef) | Automatically merges records | `( Exact on InternalCustomerRef )` |
-| Exact (CountryOfRegistration); Fuzzy (LegalName) | Creates a potential match | `( Exact on CountryOfRegistration ) and Fuzzy on LegalName` |
-| Exact (TaxNumber); Fuzzy (Name) | Creates a potential match | `( Exact on TaxNumber ) and Fuzzy on Name` |
-| Exact (SalesOrg and CustomerAccountGroup); Fuzzy (Name) | Creates a potential match | `( Exact on SalesOrg and CustomerAccountGroup ) and Fuzzy on Name` |
+| Exact (DUNSNumber) | Creates a potential match | `( Exact on DUNSNumber )` |
+| Exact (Address1, Zip5, and TaxID); Exact or Null (Phone); Exact or All Null (Identifier); Fuzzy (Name) | Creates a potential match | `( Exact on Address1 and Zip5 and TaxID ) and Exact or Null on Phone and Exact or All Null on Identifier and Fuzzy on Name` |
+| Exact (Name and Identifier) | Creates a potential match | `( Exact on Name and Identifier )` |
+| Exact (TaxID); Fuzzy (Name) | Creates a potential match | `( Exact on TaxID ) and Fuzzy on Name` |
+| Exact (Address1 and City or Zip5); Fuzzy (Name) | Creates a potential match | `( Exact on Address1 and City or Zip5 ) and Fuzzy on Name` |
+| Exact (Address1 and City or PostalCode); Fuzzy (Name Metaphone) | Creates a potential match | `( Exact on Address1 and City or PostalCode ) and Fuzzy on Name Metaphone` |
+| Exact (Name, Address, and Phone) | Automatically merges records | `( Exact on Name and Address and Phone )` |
+| Exact (Address1 and PostalCode); Fuzzy (Name) | Creates a potential match | `( Exact on Address1 and PostalCode ) and Fuzzy on Name` |
+| Exact (Address1 and State); Fuzzy (Name) | Creates a potential match | `( Exact on Address1 and State ) and Fuzzy on Name` |
+| Exact (EntityURI) | Creates a potential match | `( Exact on EntityURI )` |
+| Exact (Country Of Registration); Fuzzy (Legal Name) | Creates a potential match | `( Exact on Country Of Registration ) and Fuzzy on Legal Name` |
+| Exact (Identifiers.Value) | Creates a potential match | `( Exact on Identifiers.Value )` |
+| Exact (Identifiers.Value) | Creates a potential match | `( Exact on Identifiers.Value )` |
+| Exact (Sales Area Assignments.Sales Organization and Customer Account Group); Fuzzy (Name) | Creates a potential match | `( Exact on Sales Area Assignments.Sales Organization and Customer Account Group ) and Fuzzy on Name` |
+| Exact (Identifiers.Value) | Creates a potential match | `( Exact on Identifiers.Value )` |
 
 ## Supplier entity type match rules
 
-This table identifies the match rules used to master data for the Supplier entity type. Use these match rules to create a record for the vendor / procurement master, parallel to Organization. Carries the same class of legal identity (DUNS, LEI, GLN, VAT) plus vendor commercial data (SAP vendor number, AVL status, payment terms), now enriched with DBA/tradestyle names, phone, email, website, and legal entity type/status.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Supplier entity type. Use these match rules to create a record for a vendor / procurement master record, parallel to Organization (customer). Carries legal identity (DUNS, LEI, name, hierarchy) plus SAP vendor commercial data. Dual-role legal entities get both an Organization and a Supplier record, reconciled by LEI, DUNS, GLN, or source BP identifiers - same pattern as CPG / B2B.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (Lei) | Automatically merges records | `( Exact on Lei )` |
-| Exact (DunsNumber) | Automatically merges records | `( Exact on DunsNumber )` |
-| Exact (Gln) | Automatically merges records | `( Exact on Gln )` |
-| Exact (VatRegistrationNumber and CountryOfRegistration) | Automatically merges records | `( Exact on VatRegistrationNumber and CountryOfRegistration )` |
-| Exact (TaxNumber and CountryOfRegistration) | Automatically merges records | `( Exact on TaxNumber and CountryOfRegistration )` |
-| Exact (SapVendorNumber) | Automatically merges records | `( Exact on SapVendorNumber )` |
-| Exact (InternalVendorRef) | Automatically merges records | `( Exact on InternalVendorRef )` |
-| Exact (CountryOfRegistration); Fuzzy (LegalName) | Creates a potential match | `( Exact on CountryOfRegistration ) and Fuzzy on LegalName` |
-| Exact (TaxNumber); Fuzzy (Name) | Creates a potential match | `( Exact on TaxNumber ) and Fuzzy on Name` |
-| Exact (PreferredPurchasingOrg); Fuzzy (Name) | Creates a potential match | `( Exact on PreferredPurchasingOrg ) and Fuzzy on Name` |
+| Exact (DUNS Number) | Automatically merges records | `( Exact on DUNS Number )` |
+| Exact (Address1, Zip5, and Tax ID); Exact or Null (Phone); Exact or All Null (Identifier); Fuzzy (Name) | Creates a potential match | `( Exact on Address1 and Zip5 and Tax ID ) and Exact or Null on Phone and Exact or All Null on Identifier and Fuzzy on Name` |
+| Exact (Name and Identifier) | Creates a potential match | `( Exact on Name and Identifier )` |
+| Exact (Tax ID); Fuzzy (Name) | Creates a potential match | `( Exact on Tax ID ) and Fuzzy on Name` |
+| Exact (Address1 and City or Zip); Fuzzy (Name) | Creates a potential match | `( Exact on Address1 and City or Zip ) and Fuzzy on Name` |
+| Exact (Address1 and City or PostalCode); Fuzzy (Name Metaphone) | Creates a potential match | `( Exact on Address1 and City or PostalCode ) and Fuzzy on Name Metaphone` |
+| Exact (Name, Address, and Phone) | Automatically merges records | `( Exact on Name and Address and Phone )` |
+| Exact (Address1 and PostalCode); Fuzzy (Name) | Creates a potential match | `( Exact on Address1 and PostalCode ) and Fuzzy on Name` |
+| Exact (Address1 and State); Fuzzy (Name) | Creates a potential match | `( Exact on Address1 and State ) and Fuzzy on Name` |
+| Exact (Country Of Registration); Fuzzy (Legal Name) | Creates a potential match | `( Exact on Country Of Registration ) and Fuzzy on Legal Name` |
+| Exact (Identifiers.Value) | Creates a potential match | `( Exact on Identifiers.Value )` |
+| Exact (Identifiers.Value) | Creates a potential match | `( Exact on Identifiers.Value )` |
+| Exact (Preferred Purchasing Organization); Fuzzy (Name) | Creates a potential match | `( Exact on Preferred Purchasing Organization ) and Fuzzy on Name` |
 
 ## Individual entity type match rules
 
-This table identifies the match rules used to master data for the Individual entity type. Use these match rules to create a record for the person record — customer contacts, account managers, plant operators — matched and governed separately from companies, with contact and production roles as nested sections.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Individual entity type. Use these match rules to create a record for a person party master record for customer contacts, account managers, production operators, and other plant personnel. Contact and production roles are nested sections. Matching and source priority are separate from Organization.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (SapPersonnelNumber) | Automatically merges records | `( Exact on SapPersonnelNumber )` |
-| Fuzzy (SapContactPersonNumber) | Creates a potential match | `( Fuzzy on SapContactPersonNumber )` |
-| Exact (EmailAddress); Fuzzy (FirstName or LastName) | Creates a potential match | `( Exact on EmailAddress ) and Fuzzy on FirstName or LastName` |
-| Exact (MobileNumber); Fuzzy (LastName) | Creates a potential match | `( Exact on MobileNumber ) and Fuzzy on LastName` |
+| Exact (FirstName, LastName, DOB, Address1, and City); Exact or Null (MiddleName, NamePrefix, and NameSuffix) | Automatically merges records | `( Exact on FirstName and LastName and DOB and Address1 and City ) and Exact or Null on MiddleName and NamePrefix and NameSuffix` |
+| Exact (FirstName, LastName, SSN, Address1, and City); Exact or Null (MiddleName, NamePrefix, and NameSuffix) | Automatically merges records | `( Exact on FirstName and LastName and SSN and Address1 and City ) and Exact or Null on MiddleName and NamePrefix and NameSuffix` |
+| Exact (Address1 and Zip5); Exact or Null (NameSuffix and Email); Fuzzy (FirstName and LastName) | Creates a potential match | `( Exact on Address1 and Zip5 ) and Exact or Null on NameSuffix and Email and Fuzzy on FirstName and LastName` |
+| Exact (Value and Type); Fuzzy (FirstName and LastName) | Creates a potential match | `( Exact on Value and Type ) and Fuzzy on FirstName and LastName` |
+| Exact (Email); Fuzzy (FirstName and LastName) | Creates a potential match | `( Exact on Email ) and Fuzzy on FirstName and LastName` |
+| Exact (Phone); Fuzzy (FirstName and LastName) | Creates a potential match | `( Exact on Phone ) and Fuzzy on FirstName and LastName` |
+| Exact (SSN); Exact or Null (DOB); Fuzzy (FirstName and LastName) | Creates a potential match | `( Exact on SSN ) and Exact or Null on DOB and Fuzzy on FirstName and LastName` |
+| Exact (EntityURI) | Creates a potential match | `( Exact on EntityURI )` |
+| Exact (Identifiers.Value) | Creates a potential match | `( Exact on Identifiers.Value )` |
+| Exact (Identifiers.Value) | Creates a potential match | `( Exact on Identifiers.Value )` |
 
 ## Material entity type match rules
 
-This table identifies the match rules used to master data for the Material entity type. Use these match rules to create a record for the commercial/ERP master for everything sellable or stockable — raw material, finished goods, spare parts, service item — now carrying unit-of-measure-specific identifiers and dimensions, SAP classification (class/characteristic/value), and manufacturer part number cross-references.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Material entity type. Use these match rules to create a record for a master record for all material and product types mastered across material or product master (ERP material master), GS1 GTIN registry, and ISA-95 MaterialDefinition. Carries the ERP material-type discriminator (material type) as the primary subtype signal, covering RawMaterial, SemiFinished, FinishedGoods, TradingGoods, SparePart, PackagingMaterial, and ServiceItem subtypes. Serves as the central MDM spine for supply-chain cross-referencing, procurement planning, and regulatory compliance across the industrial manufacturing enterprise.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (MaterialNumber) | Automatically merges records | `( Exact on MaterialNumber )` |
-| Exact (Gtin) | Automatically merges records | `( Exact on Gtin )` |
-| Exact (Ean) | Automatically merges records | `( Exact on Ean )` |
-| Exact (DigitalProductPassportId) | Automatically merges records | `( Exact on DigitalProductPassportId )` |
-| Exact (InternalMaterialRef) | Automatically merges records | `( Exact on InternalMaterialRef )` |
-| Exact (EclassCode and EclassVersion) | Automatically merges records | `( Exact on EclassCode and EclassVersion )` |
-| Exact (MaterialType and MaterialGroup); Fuzzy (MaterialDescription) | Creates a potential match | `( Exact on MaterialType and MaterialGroup ) and Fuzzy on MaterialDescription` |
+| Exact (ERP Material Number); Exact or Null (Base Unit Of Measure) | Creates a potential match | `( Exact on ERP Material Number ) and Exact or Null on Base Unit Of Measure` |
+| Exact (ERP Material Number) | Creates a potential match | `( Exact on ERP Material Number )` |
+| Exact (GTIN) | Automatically merges records | `( Exact on GTIN )` |
+| Exact (Internal Material Reference) | Creates a potential match | `( Exact on Internal Material Reference )` |
+| Exact (Material Type and Material Group); Fuzzy (Material Description) | Creates a potential match | `( Exact on Material Type and Material Group ) and Fuzzy on Material Description` |
+| Exact (EAN / UPC) | Automatically merges records | `( Exact on EAN / UPC )` |
+| Exact (Digital Product Passport ID) | Automatically merges records | `( Exact on Digital Product Passport ID )` |
+| Exact (ECl@ss Classification Code and ECl@ss Version) | Creates a potential match | `( Exact on ECl@ss Classification Code and ECl@ss Version )` |
 
 ## Part entity type match rules
 
-This table identifies the match rules used to master data for the Part entity type. Use these match rules to create a record for the engineering/PLM master for a component — part number, revision, design intent — before it is released for sale or production.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Part entity type. Use these match rules to create a record for a master record for an engineering part or component as defined in STEP AP242 (ISO 10303-242) ProductDefinition - distinct from the ERP Material in that it carries design-intent identity (part number, revision, configuration) rather than procurement or logistics attributes. Parts arrive from PLM systems (CATIA, NX, Creo, Teamcenter), ERP, and MES with overlapping identities and require deduplication on part number plus revision composite. Stable master IDs are referenced by BOMs, engineering change orders, and configuration items across the product structure domain.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (PartNumber and Revision) | Automatically merges records | `( Exact on PartNumber and Revision )` |
-| Exact (PlmSystemId) | Automatically merges records | `( Exact on PlmSystemId )` |
-| Exact (ManufacturerPartNumber and CageCode) | Automatically merges records | `( Exact on ManufacturerPartNumber and CageCode )` |
-| Exact (InternalPartRef) | Automatically merges records | `( Exact on InternalPartRef )` |
-| Exact (SapMaterialNumber) | Automatically merges records | `( Exact on SapMaterialNumber )` |
-| Exact (DrawingNumber) | Automatically merges records | `( Exact on DrawingNumber )` |
-| Exact (FindNumber and Revision) | Automatically merges records | `( Exact on FindNumber and Revision )` |
-| Exact (PartType); Fuzzy (PartName) | Creates a potential match | `( Exact on PartType ) and Fuzzy on PartName` |
+| Exact (Part Number and Revision) | Automatically merges records | `( Exact on Part Number and Revision )` |
+| Exact (PLM System ID) | Automatically merges records | `( Exact on PLM System ID )` |
+| Exact (Manufacturer Part Number and CAGE Code) | Automatically merges records | `( Exact on Manufacturer Part Number and CAGE Code )` |
+| Exact (Part Type); Fuzzy (Part Name) | Creates a potential match | `( Exact on Part Type ) and Fuzzy on Part Name` |
+| Exact (Internal Part Reference) | Automatically merges records | `( Exact on Internal Part Reference )` |
+| Exact (ERP Material Number) | Automatically merges records | `( Exact on ERP Material Number )` |
+| Exact (Drawing Number) | Creates a potential match | `( Exact on Drawing Number )` |
+| Exact (Find Number and Revision) | Creates a potential match | `( Exact on Find Number and Revision )` |
 
 ## Bill of Materials entity type match rules
 
-This table identifies the match rules used to master data for the Bill of Materials entity type. Use these match rules to create a record for the versioned structure that defines what a Part or Material is made of, now explicitly linked to the plant it's defined at.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Bill of Materials entity type. Use these match rules to create a record for a master record for a BOM header - the versioned, typed (EBOM, MBOM, or SBOM) bill of materials that defines the component structure of a Part or Material. Arrives from PLM and ERP with conflicting versions; deduplication is keyed on parent-part number, BOM type, and plant. BOM line items are modelled as a hierarchy relation (BOM Component Hierarchy), not as individual mastered entities. Aligned to source-system CS01/CS02 BOM header (STKO) and STEP AP242 ProductDefinition structures.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (BomNumber, Revision, and AlternativeBom) | Automatically merges records | `( Exact on BomNumber and Revision and AlternativeBom )` |
-| Exact (PlmBomId) | Automatically merges records | `( Exact on PlmBomId )` |
-| Exact (InternalBomRef) | Automatically merges records | `( Exact on InternalBomRef )` |
-| Exact (Plant and BomUsage); Fuzzy (ParentPartNumber) | Creates a potential match | `( Exact on Plant and BomUsage ) and Fuzzy on ParentPartNumber` |
+| Exact (BOM Number, Revision, and Alternative BOM) | Automatically merges records | `( Exact on BOM Number and Revision and Alternative BOM )` |
+| Exact (PLM BOM ID) | Automatically merges records | `( Exact on PLM BOM ID )` |
+| Exact (Internal BOM Reference) | Automatically merges records | `( Exact on Internal BOM Reference )` |
+| Exact (Parent Part Number, Plant, and BOM Usage) | Creates a potential match | `( Exact on Parent Part Number and Plant and BOM Usage )` |
 
 ## Configuration Item entity type match rules
 
-This table identifies the match rules used to master data for the Configuration Item entity type. Use these match rules to create a record for a named configuration baseline (a variant or option set) that determines which BOM version applies to a specific product or serial range.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Configuration Item entity type. Use these match rules to create a record for a canonical master record for a named, versioned configuration baseline - a variant, option set, or effectivity range - that governs which BOM variant applies to a specific product instance or serial number range. Anchors STEP AP242 ConfigurationItem and configuration control concepts; records arrive from PLM and ERP with overlapping identities and must be deduped before production orders and service records can reliably reference them. Provides a stable 360-degree view of applicable parts, BOM variants, and engineering change history.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (ConfigurationItemId and Revision) | Automatically merges records | `( Exact on ConfigurationItemId and Revision )` |
-| Exact (PlmSystemId) | Automatically merges records | `( Exact on PlmSystemId )` |
-| Exact (SapConfigurationCode) | Automatically merges records | `( Exact on SapConfigurationCode )` |
-| Exact (VariantCode and ParentPartNumber) | Automatically merges records | `( Exact on VariantCode and ParentPartNumber )` |
-| Exact (LotIdentifier and ParentPartNumber) | Automatically merges records | `( Exact on LotIdentifier and ParentPartNumber )` |
-| Exact (SerialNumberFrom and SerialNumberTo) | Automatically merges records | `( Exact on SerialNumberFrom and SerialNumberTo )` |
-| Exact (ParentPartNumber); Fuzzy (Name) | Creates a potential match | `( Exact on ParentPartNumber ) and Fuzzy on Name` |
+| Exact (Configuration Item ID and Revision) | Automatically merges records | `( Exact on Configuration Item ID and Revision )` |
+| Exact (PLM System ID) | Automatically merges records | `( Exact on PLM System ID )` |
+| Exact (ERP Configuration Code) | Automatically merges records | `( Exact on ERP Configuration Code )` |
+| Exact (Parent Part Number); Fuzzy (Name) | Creates a potential match | `( Exact on Parent Part Number ) and Fuzzy on Name` |
+| Exact (Internal Part Reference) | Automatically merges records | `( Exact on Internal Part Reference )` |
+| Exact (Variant Code and Parent Part Number) | Automatically merges records | `( Exact on Variant Code and Parent Part Number )` |
+| Exact (Lot Identifier and Parent Part Number) | Automatically merges records | `( Exact on Lot Identifier and Parent Part Number )` |
+| Exact (Serial Number From and Serial Number To) | Automatically merges records | `( Exact on Serial Number From and Serial Number To )` |
 
 ## Asset entity type match rules
 
-This table identifies the match rules used to master data for the Asset entity type. Use these match rules to create a record for the equipment/machinery master — covers production equipment, instruments, vehicles, and functional locations.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Asset entity type. Use these match rules to create a record for an asset / equipment master record. assetClass separates Equipment, FunctionalLocation, ProductionResourceTool, Instrument, Vehicle, and Facility. Functional Location tree uses AssetFunctionalHierarchy. Plant/storage addresses remain on Location.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (EquipmentNumber) | Automatically merges records | `( Exact on EquipmentNumber )` |
-| Exact (GlobalAssetId) | Automatically merges records | `( Exact on GlobalAssetId )` |
-| Exact (MimosaAssetId) | Automatically merges records | `( Exact on MimosaAssetId )` |
-| Exact (InternalAssetRef) | Automatically merges records | `( Exact on InternalAssetRef )` |
-| Exact (SerialNumber and ManufacturerName) | Automatically merges records | `( Exact on SerialNumber and ManufacturerName )` |
-| Exact (ModelNumber, SerialNumber, and PlantCode) | Automatically merges records | `( Exact on ModelNumber and SerialNumber and PlantCode )` |
-| Exact (PlantCode and AssetClass); Fuzzy (AssetDescription) | Creates a potential match | `( Exact on PlantCode and AssetClass ) and Fuzzy on AssetDescription` |
+| Exact (ERP Equipment Number) | Automatically merges records | `( Exact on ERP Equipment Number )` |
+| Exact (AAS Global Asset ID) | Automatically merges records | `( Exact on AAS Global Asset ID )` |
+| Exact (Serial Number and Manufacturer Name) | Automatically merges records | `( Exact on Serial Number and Manufacturer Name )` |
+| Exact (Plant Code and Asset Class); Fuzzy (Asset Description) | Creates a potential match | `( Exact on Plant Code and Asset Class ) and Fuzzy on Asset Description` |
+| Exact (MIMOSA Asset ID) | Automatically merges records | `( Exact on MIMOSA Asset ID )` |
+| Exact (Internal Asset Reference) | Automatically merges records | `( Exact on Internal Asset Reference )` |
+| Exact (Model Number, Serial Number, and Plant Code) | Automatically merges records | `( Exact on Model Number and Serial Number and Plant Code )` |
 
 ## Location entity type match rules
 
-This table identifies the match rules used to master data for the Location entity type. Use these match rules to create a record for the facility/address master — plants, warehouses, storage locations, and supplier/customer sites — rebuilt around a full postal verification and geocoding schema (CASS/DPV, LACSLink, census/CBSA/NECTA reference codes) shared by every address on Organization, Supplier, and Individual.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Location entity type. Use these match rules to create a record for a canonical verified address and named-location master shared by customer organizations, suppliers, individuals, plants, warehouses, and service sites. B2B postal parsing, verification, and geocoding are extended with ISA-95 hierarchy, plant, warehouse, and supplier-site capabilities.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (Gln) | Automatically merges records | `( Exact on Gln )` |
-| Exact (PlantCode and LocationType) | Automatically merges records | `( Exact on PlantCode and LocationType )` |
-| Exact (AddressLine1, City, StateProvince, Country, PostalCodeKey, and AddressLine2 or Gated On Verification Status = Verified/Partially Verified) | Automatically merges records | `( Exact on AddressLine1 and City and StateProvince and Country and PostalCodeKey and AddressLine2 or Gated On Verification Status = Verified/Partially Verified )` |
-| Exact (InternalLocationRef) | Automatically merges records | `( Exact on InternalLocationRef )` |
-| Exact (Country and LocationType); Fuzzy (City) | Creates a potential match | `( Exact on Country and LocationType ) and Fuzzy on City` |
+| Exact (Address1, City, State, Country, Zip5, and Verification Status); Exact or All Null (Address2 and Zip4) | Automatically merges records | `( Exact on Address1 and City and State and Country and Zip5 and Verification Status ) and Exact or All Null on Address2 and Zip4` |
+| Exact (Address1, City, State, Country, PostalCode, and Verification Status); Exact or All Null (Address2) | Automatically merges records | `( Exact on Address1 and City and State and Country and PostalCode and Verification Status ) and Exact or All Null on Address2` |
+| Exact (Identifiers.Value) | Creates a potential match | `( Exact on Identifiers.Value )` |
+| Exact (ERP Plant Code and Location Type) | Automatically merges records | `( Exact on ERP Plant Code and Location Type )` |
+| Exact (Country and Location Type); Fuzzy (City) | Creates a potential match | `( Exact on Country and Location Type ) and Fuzzy on City` |
+| Exact (Identifiers.Value) | Creates a potential match | `( Exact on Identifiers.Value )` |
 
 ## Material Lot entity type match rules
 
-This table identifies the match rules used to master data for the Material Lot entity type. Use these match rules to create a record for a uniquely identified batch of material produced or received together — with quality status, expiry, and certificate-of-analysis references.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Material Lot entity type. Use these match rules to create a record for a master record for a material lot or batch - a uniquely identified quantity of a material produced or received together under a single production or receipt event. Anchored to the batch or lot master (batch number) as the primary ERP authority and ISA-95 / IEC 62264 MaterialLot as the MES authority. Carries quality inspection status, expiry dates, Certificate of Analysis references, and parent-lot traceability chain to support FEFO inventory management, recall execution, and regulatory compliance.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (BatchNumber, PlantCode, and MaterialNumber) | Automatically merges records | `( Exact on BatchNumber and PlantCode and MaterialNumber )` |
-| Exact (MesLotId) | Automatically merges records | `( Exact on MesLotId )` |
-| Exact (InternalLotRef) | Automatically merges records | `( Exact on InternalLotRef )` |
-| Exact (InspectionLotNumber) | Automatically merges records | `( Exact on InspectionLotNumber )` |
-| Exact (MaterialNumber); Fuzzy (VendorLotNumber) | Creates a potential match | `( Exact on MaterialNumber ) and Fuzzy on VendorLotNumber` |
+| Exact (Batch Number, Plant Code, and Material Number) | Automatically merges records | `( Exact on Batch Number and Plant Code and Material Number )` |
+| Exact (MES Lot ID) | Automatically merges records | `( Exact on MES Lot ID )` |
+| Exact (Internal Lot Reference) | Automatically merges records | `( Exact on Internal Lot Reference )` |
+| Exact (Vendor Lot Number and Material Number) | Creates a potential match | `( Exact on Vendor Lot Number and Material Number )` |
+| Exact (Inspection Lot Number) | Automatically merges records | `( Exact on Inspection Lot Number )` |
+| Exact (Certificate Of Analysis Reference) | Automatically merges records | `( Exact on Certificate Of Analysis Reference )` |
 
 ## Serialized Unit entity type match rules
 
-This table identifies the match rules used to master data for the Serialized Unit entity type. Use these match rules to create a record for a single, individually serialized physical product — with installation history and warranty lifecycle.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Serialized Unit entity type. Use these match rules to create a record for a master record for a uniquely serialized physical product instance identified by serial number within a material lot, as defined by ISA-95 MaterialLot/SerializedLot and ERP Batch/Serial Number (SERNR) master data. Carries installation history, warranty lifecycle, and field-service traceability for discrete manufacturing domains such as automotive and aerospace. Distinct from MaterialLot in that it represents exactly one physical unit rather than a quantity-based batch. Anchors a 360-degree view of the unit's lifecycle from production through field service and decommissioning.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (SerialNumber and MaterialNumber) | Automatically merges records | `( Exact on SerialNumber and MaterialNumber )` |
-| Exact (DataMatrixCode) | Automatically merges records | `( Exact on DataMatrixCode )` |
-| Exact (InternalUnitRef) | Automatically merges records | `( Exact on InternalUnitRef )` |
-| Exact (ProductionOrderNumber and SerialNumber) | Automatically merges records | `( Exact on ProductionOrderNumber and SerialNumber )` |
-| Exact (ProductionPlant); Fuzzy (SerialNumber) | Creates a potential match | `( Exact on ProductionPlant ) and Fuzzy on SerialNumber` |
+| Exact (Serial Number and Material Number) | Automatically merges records | `( Exact on Serial Number and Material Number )` |
+| Exact (Data Matrix / 2D Barcode) | Automatically merges records | `( Exact on Data Matrix / 2D Barcode )` |
+| Exact (Internal Unit Reference) | Automatically merges records | `( Exact on Internal Unit Reference )` |
+| Exact (Serial Number and Production Plant) | Creates a potential match | `( Exact on Serial Number and Production Plant )` |
+| Exact (Production Order Number and Serial Number) | Automatically merges records | `( Exact on Production Order Number and Serial Number )` |
 
 ## Maintenance Plan entity type match rules
 
-This table identifies the match rules used to master data for the Maintenance Plan entity type. Use these match rules to create a record for the preventive or condition-based maintenance strategy governing one or more assets.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Maintenance Plan entity type. Use these match rules to create a record for a canonical master record for a preventive or condition-based maintenance plan governing one or more industrial assets. Anchored to the maintenance management system Maintenance Plan (MPLAN) and MIMOSA CCOM maintenance schedule concepts, this entity defines the maintenance strategy, cycle set, task list references, and counter-based triggers that drive work order generation. Maintenance plans arrive from CMMS, maintenance management system, and reliability systems and serve as the stable scheduling anchor for asset maintenance history in the 360 view.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (SapMaintenancePlanNumber) | Automatically merges records | `( Exact on SapMaintenancePlanNumber )` |
-| Exact (CmmsPlanId) | Automatically merges records | `( Exact on CmmsPlanId )` |
-| Exact (InternalMaintenancePlanRef) | Automatically merges records | `( Exact on InternalMaintenancePlanRef )` |
-| Exact (TaskListGroupCode, TaskListGroupCounter, and Plant) | Automatically merges records | `( Exact on TaskListGroupCode and TaskListGroupCounter and Plant )` |
-| Exact (CounterMeasurementPointId) | Automatically merges records | `( Exact on CounterMeasurementPointId )` |
-| Exact (Plant and PlanType); Fuzzy (PlanName) | Creates a potential match | `( Exact on Plant and PlanType ) and Fuzzy on PlanName` |
+| Exact (ERP Maintenance Plan Number) | Automatically merges records | `( Exact on ERP Maintenance Plan Number )` |
+| Exact (CMMS Plan ID) | Automatically merges records | `( Exact on CMMS Plan ID )` |
+| Exact (Internal Maintenance Plan Reference) | Automatically merges records | `( Exact on Internal Maintenance Plan Reference )` |
+| Exact (Plant and Plan Type); Fuzzy (Plan Name) | Creates a potential match | `( Exact on Plant and Plan Type ) and Fuzzy on Plan Name` |
+| Exact (Task List Group Code, Task List Group Counter, and Plant) | Automatically merges records | `( Exact on Task List Group Code and Task List Group Counter and Plant )` |
+| Exact (Counter / Measurement Point ID) | Automatically merges records | `( Exact on Counter / Measurement Point ID )` |
 
 ## Engineering Change Request entity type match rules
 
-This table identifies the match rules used to master data for the Engineering Change Request entity type. Use these match rules to create a record for the governed change-control record (ECR/ECO) that tracks approval and impact whenever a Part or BOM changes.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Engineering Change Request entity type. Use these match rules to create a record for a master record for an engineering change request or order (ECR/ECO) - a governed record with multi-stage approval workflow, version control, and BOM/Part impact traceability. Anchored to STEP AP242 ChangeRequest semantics and ERP Engineering Change Management (ECM) engineering change number identifier. Arrives from PLM, ERP, and quality systems; requires deduplication and a stable ID referenced by affected Parts and BOMs.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (EcoNumber) | Automatically merges records | `( Exact on EcoNumber )` |
-| Exact (PlmChangeRequestId) | Automatically merges records | `( Exact on PlmChangeRequestId )` |
-| Exact (InternalECRRef) | Automatically merges records | `( Exact on InternalECRRef )` |
-| Exact (SerialNumberRangeStart and SerialNumberRangeEnd) | Automatically merges records | `( Exact on SerialNumberRangeStart and SerialNumberRangeEnd )` |
-| Exact (ChangeType); Fuzzy (Title) | Creates a potential match | `( Exact on ChangeType ) and Fuzzy on Title` |
+| Exact (ECO Number) | Automatically merges records | `( Exact on ECO Number )` |
+| Exact (PLM Change Request ID) | Automatically merges records | `( Exact on PLM Change Request ID )` |
+| Exact (Internal ECR Reference) | Automatically merges records | `( Exact on Internal ECR Reference )` |
+| Exact (Change Type); Fuzzy (Title) | Creates a potential match | `( Exact on Change Type ) and Fuzzy on Title` |
+| Exact (Serial Number Range Start and Serial Number Range End) | Automatically merges records | `( Exact on Serial Number Range Start and Serial Number Range End )` |
 
 ## Purchasing Info Record entity type match rules
 
-This table identifies the match rules used to master data for the Purchasing Info Record entity type. Use these match rules to create a record for the negotiated commercial terms — price, lead time, terms — for a specific supplier, material (or material group), and plant combination, with pricing broken into its own condition records (base price, freight, duty).
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Purchasing Info Record entity type. Use these match rules to create a record for a master record for a procurement system Info Record (PIR) - the governed link between a material and a supplier at a plant level, carrying negotiated price, lead time, and supply terms. Sourced primarily from an enterprise ERP platform via source feed feeds and procurement portals; requires deduplication on the supplier-material-plant composite key. Anchors a 360-degree view of supply terms, price history, and delivery performance for MRP and procurement operations.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (InfoRecordNumber) | Automatically merges records | `( Exact on InfoRecordNumber )` |
-| Exact (ProcurementPortalAgreementId) | Automatically merges records | `( Exact on ProcurementPortalAgreementId )` |
-| Exact (InternalPIRRef) | Automatically merges records | `( Exact on InternalPIRRef )` |
-| Exact (InfoRecordType and PaymentTerms); Fuzzy (PurchasingOrganization) | Creates a potential match | `( Exact on InfoRecordType and PaymentTerms ) and Fuzzy on PurchasingOrganization` |
+| Exact (Info Record Number) | Automatically merges records | `( Exact on Info Record Number )` |
+| Exact (Procurement Portal Agreement ID) | Automatically merges records | `( Exact on Procurement Portal Agreement ID )` |
+| Exact (Internal PIR Reference) | Automatically merges records | `( Exact on Internal PIR Reference )` |
+| Exact (Purchasing Organization, Info Record Type, and Payment Terms) | Creates a potential match | `( Exact on Purchasing Organization and Info Record Type and Payment Terms )` |
 
 ## Source List entity type match rules
 
-This table identifies the match rules used to master data for the Source List entity type. Use these match rules to create a record for the time-bounded determination of which supplier is a valid, current source for a material or material group at a specific plant — distinct from Supplier Qualification (which is about approval) and the PIR (which is about negotiated terms).
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Source List entity type. Use these match rules to create a record for a time-bounded source-of-supply determination for a material or material group at a plant. Distinct from supplier qualification and negotiated PIR terms.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (SourceListId) | Automatically merges records | `( Exact on SourceListId )` |
-| Exact (MaterialRef, PlantRef, SupplierRef, and PurchasingOrganization) | Automatically merges records | `( Exact on MaterialRef and PlantRef and SupplierRef and PurchasingOrganization )` |
+| Exact (Source List ID) | Automatically merges records | `( Exact on Source List ID )` |
+| Exact (Material Number, Plant Code, ERP Vendor Number, and Valid From) | Creates a potential match | `( Exact on Material Number and Plant Code and ERP Vendor Number and Valid From )` |
 
 ## Bank Account entity type match rules
 
-This table identifies the match rules used to master data for the Bank Account entity type. Use these match rules to create a record for the payment-routing master — IBAN, BIC, bank key, account holder — for an Organization, Supplier, or Individual, modeled as its own record since one party can hold several accounts in different currencies.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Bank Account entity type. Use these match rules to create a record for a payment-routing master for Organization, Supplier, or Individual holders; modeled as an entity for verification, reuse, and audit.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (Iban) | Automatically merges records | `( Exact on Iban )` |
-| Exact (BankKey, BankAccountNumber, and BankCountry) | Automatically merges records | `( Exact on BankKey and BankAccountNumber and BankCountry )` |
+| Exact (IBAN) | Automatically merges records | `( Exact on IBAN )` |
+| Exact (Bank Key, Bank Account Number, and Bank Country) | Automatically merges records | `( Exact on Bank Key and Bank Account Number and Bank Country )` |
 
 ## Supplier Qualification entity type match rules
 
-This table identifies the match rules used to master data for the Supplier Qualification entity type. Use these match rules to create a record for the audit/certification outcome that determines whether a supplier is approved to sell a specific material or category.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Supplier Qualification entity type. Use these match rules to create a record for a master record for a supplier qualification record - the governed outcome of an audit, certification, or approval process that determines a supplier's status on the Approved Vendor List (AVL) for specific materials or commodity categories. Qualification records arrive from quality management systems (quality management system, ETQ, Pilgrim), third-party auditors, and ERP; they carry stable IDs referenced by procurement decisions and anchor a 360-degree view of audit history, certification status, and non-conformance findings. Each record is scoped to a specific supplier (or supplier site) and a qualified material, material group, or commodity category - not a blanket approval.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (QualificationId) | Automatically merges records | `( Exact on QualificationId )` |
-| Exact (CertificationBodyCertNumber) | Automatically merges records | `( Exact on CertificationBodyCertNumber )` |
-| Exact (InternalQualRef) | Automatically merges records | `( Exact on InternalQualRef )` |
-| Exact (AuditReportId) | Automatically merges records | `( Exact on AuditReportId )` |
-| Exact (QualificationScope and AuditType); Fuzzy (CertificationStandard) | Creates a potential match | `( Exact on QualificationScope and AuditType ) and Fuzzy on CertificationStandard` |
+| Exact (Qualification Record ID) | Automatically merges records | `( Exact on Qualification Record ID )` |
+| Exact (Certification Body Certificate Number) | Automatically merges records | `( Exact on Certification Body Certificate Number )` |
+| Exact (Internal Qualification Reference) | Automatically merges records | `( Exact on Internal Qualification Reference )` |
+| Exact (Certification Standard, Qualification Scope, and Audit Type) | Creates a potential match | `( Exact on Certification Standard and Qualification Scope and Audit Type )` |
+| Exact (Audit Report ID) | Automatically merges records | `( Exact on Audit Report ID )` |
 
 ## Trade Compliance Screening entity type match rules
 
-This table identifies the match rules used to master data for the Trade Compliance Screening entity type. Use these match rules to create a record for the golden-record disposition of a denied-party/sanctions screening or export-control classification check on a counterparty or a controlled part/material — run before procurement, sales, or technology transfer.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Trade Compliance Screening entity type. Use these match rules to create a record for a master record for denied-party and sanctions screening of trading counterparties - and for export-control disposition of controlled parts/materials - before procurement, sales, or technology transfer. Captures screening status, sanctions-list match evidence, and disposition decisions from OFAC SDN, EU Consolidated List, UN sanctions, BIS Entity List, and commercial screening engines. Holds the current denied-party or export-control disposition; operational history stays on interactions.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (ScreeningId) | Automatically merges records | `( Exact on ScreeningId )` |
-| Exact (ExternalCaseId) | Automatically merges records | `( Exact on ExternalCaseId )` |
-| Exact (InternalScreeningRef) | Automatically merges records | `( Exact on InternalScreeningRef )` |
-| Exact (ScreeningStatus and ScreenedOn); Fuzzy (ScreeningType) | Creates a potential match | `( Exact on ScreeningStatus and ScreenedOn ) and Fuzzy on ScreeningType` |
+| Exact (Screening ID) | Automatically merges records | `( Exact on Screening ID )` |
+| Exact (External Screening Case ID) | Automatically merges records | `( Exact on External Screening Case ID )` |
+| Exact (Internal Screening Reference) | Automatically merges records | `( Exact on Internal Screening Reference )` |
+| Exact (Screening Type, Denied-Party / Sanctions Screening Status, and Screened On) | Creates a potential match | `( Exact on Screening Type and Denied-Party / Sanctions Screening Status and Screened On )` |
 
 ## Compliance Obligation entity type match rules
 
-This table identifies the match rules used to master data for the Compliance Obligation entity type. Use these match rules to create a record for the specific rule a document creates — a substance threshold, a marking requirement — and the materials/assets it applies.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Compliance Obligation entity type. Use these match rules to create a record for a deontic primitive representing a specific obligation, permission, or prohibition imposed by a RegulatoryDocument on a material, product, or asset in industrial manufacturing. Captures substance restriction thresholds (REACH SVHC, RoHS), mandatory data fields (EU Digital Product Passport / ESPR), marking requirements (CE, ATEX), and annual reporting declarations. Part 2 of the deontic triple: RegulatoryDocument → ComplianceObligation → governed Material/Asset.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (InternalObligationId) | Automatically merges records | `( Exact on InternalObligationId )` |
-| Exact (RegulatoryScheme and ObligationType); Fuzzy (OfficialObligationRef) | Creates a potential match | `( Exact on RegulatoryScheme and ObligationType ) and Fuzzy on OfficialObligationRef` |
-| Exact (RegulatoryScheme and ApplicableJurisdiction); Fuzzy (ObligationName) | Creates a potential match | `( Exact on RegulatoryScheme and ApplicableJurisdiction ) and Fuzzy on ObligationName` |
+| Exact (Internal Obligation ID) | Automatically merges records | `( Exact on Internal Obligation ID )` |
+| Exact (Official Obligation Reference, Regulatory Scheme, and Obligation Type) | Creates a potential match | `( Exact on Official Obligation Reference and Regulatory Scheme and Obligation Type )` |
+| Exact (Regulatory Scheme and Applicable Jurisdiction); Fuzzy (Obligation Name) | Creates a potential match | `( Exact on Regulatory Scheme and Applicable Jurisdiction ) and Fuzzy on Obligation Name` |
 
 ## Regulatory Document entity type match rules
 
-This table identifies the match rules used to master data for the Regulatory Document entity type. Use these match rules to create a record for the specific regulation, directive, or standard that imposes requirements on materials or assets.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Regulatory Document entity type. Use these match rules to create a record for a canonical master record for a regulation, directive, or standard that imposes compliance obligations on materials, products, or assets in industrial manufacturing - e.g. EU REACH Regulation (EC 1907/2006), RoHS Directive (2011/65/EU), ATEX Directive (2014/34/EU), EU Machinery Regulation (EU 2023/1230), or Battery Regulation (EU 2023/1542). Anchored to the official journal or registry reference of the issuing authority. Forms part 1 of the deontic triple: RegulatoryDocument → ComplianceObligation → RegulatoryAuthority.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (RegulationId and Jurisdiction) | Automatically merges records | `( Exact on RegulationId and Jurisdiction )` |
-| Exact (InternalRegRef) | Automatically merges records | `( Exact on InternalRegRef )` |
-| Exact (Jurisdiction); Fuzzy (EuOJReference) | Creates a potential match | `( Exact on Jurisdiction ) and Fuzzy on EuOJReference` |
-| Exact (Jurisdiction and DocumentType); Fuzzy (ShortTitle) | Creates a potential match | `( Exact on Jurisdiction and DocumentType ) and Fuzzy on ShortTitle` |
+| Exact (Regulation ID and Jurisdiction) | Automatically merges records | `( Exact on Regulation ID and Jurisdiction )` |
+| Exact (EU Official Journal Reference and Jurisdiction) | Creates a potential match | `( Exact on EU Official Journal Reference and Jurisdiction )` |
+| Exact (Internal Regulation Reference) | Automatically merges records | `( Exact on Internal Regulation Reference )` |
+| Exact (Jurisdiction and Document Type); Fuzzy (Short Title) | Creates a potential match | `( Exact on Jurisdiction and Document Type ) and Fuzzy on Short Title` |
+| Exact (National / CFR Reference and Jurisdiction) | Automatically merges records | `( Exact on National / CFR Reference and Jurisdiction )` |
+| Exact (ECHA Substance List Reference) | Automatically merges records | `( Exact on ECHA Substance List Reference )` |
 
 ## Regulatory Authority entity type match rules
 
-This table identifies the match rules used to master data for the Regulatory Authority entity type. Use these match rules to create a record for the regulator or issuing body — e.g. ECHA, EPA — mastered once as a stable reference.
+This table identifies the Industrial Manufacturing velocity pack match rules used to master data for the Regulatory Authority entity type. Use these match rules to create a record for a canonical master record for the issuing body or regulator that publishes and enforces RegulatoryDocuments in the industrial manufacturing domain - e.g. European Chemicals Agency (ECHA), European Commission, national notified bodies, OSHA, EPA. Mastered as a stable reference entity so that ComplianceObligations and RegulatoryDocuments can reliably cite the authoritative source of each regulatory constraint. Anchored to the domain_regulatory_compliance identifier strategy: primary=official regulation reference (EU OJ number, CFR citation); fallbacks=[ECHA substance ID, national regulation ID]; internal=internalRegRef.
 
 | Label | Description | Match queries |
 | --- | --- | --- |
-| Exact (OfficialAuthorityId) | Automatically merges records | `( Exact on OfficialAuthorityId )` |
-| Exact (Lei) | Automatically merges records | `( Exact on Lei )` |
-| Exact (NotifiedBodyNumber) | Automatically merges records | `( Exact on NotifiedBodyNumber )` |
-| Exact (InternalRegRef) | Automatically merges records | `( Exact on InternalRegRef )` |
-| Exact (JurisdictionScope and AuthorityType); Fuzzy (AuthorityName) | Creates a potential match | `( Exact on JurisdictionScope and AuthorityType ) and Fuzzy on AuthorityName` |
+| Exact (Official Authority ID) | Automatically merges records | `( Exact on Official Authority ID )` |
+| Exact (Legal Entity Identifier) | Automatically merges records | `( Exact on Legal Entity Identifier )` |
+| Exact (Notified Body Number) | Automatically merges records | `( Exact on Notified Body Number )` |
+| Exact (Jurisdiction Scope and Authority Type); Fuzzy (Authority Name) | Creates a potential match | `( Exact on Jurisdiction Scope and Authority Type ) and Fuzzy on Authority Name` |
+| Exact (Internal Regulatory Reference) | Automatically merges records | `( Exact on Internal Regulatory Reference )` |
+
+
+
+---
+
+# Reference data for the Industrial Manufacturing velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Industrial Manufacturing > Configurations for the Industrial Manufacturing velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-industrial-manufacturing/configurations-for-the-industrial-manufacturing-velocity-pack/reference-data-for-the-industrial-manufacturing-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** preconfigured lookup types for industrial manufacturing velocity pack, standardize reference data values in reltio, reltio reference data management overview, rdm lookup types for industrial manufacturing industry, configure lookup types in reltio console, reference data, lookup types, rdm
+
+
+Learn about the reference data (lookups) predefined for the Industrial Manufacturing velocity pack.
+
+Reference data is static data typically found in transactional system fields, such as a b c indicators, a t e x categories, or a v l status. Different data systems may each use their own values for these static data fields. The Industrial Manufacturing velocity pack comes with these preconfigured lookup types that standardize various values from external systems into a single value you can reference in Reltio.
+
+For general information on lookup types, see [Lookups and canonical values](https://docs.reltio.com/en/applications/rdm/rdm-at-a-glance/rdm-operation/lookups-and-canonical-values?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). For a list of these, see the section below.
+
+## Lookup types (the Industrial Manufacturing velocity pack)
+
+The Industrial Manufacturing velocity pack comes with these preconfigured reference data lookup types:
+
+- 
+
+  ABCIndicators
+- 
+
+  ATEXCategories
+- 
+
+  AVLStatus
+- 
+
+  ActiveInactiveStatuses
+- 
+
+  AddressTypes
+- 
+
+  AlertSeverities
+- 
+
+  ApprovalStatuses
+- 
+
+  AssetCategories
+- 
+
+  AssetClass
+- 
+
+  AssetConditionCodes
+- 
+
+  AssetConditionStatus
+- 
+
+  AssetCriticalityRatings
+- 
+
+  AssetIdentifierSchemes
+- 
+
+  AssetLifecycleStages
+- 
+
+  AssetMeasurementTypes
+- 
+
+  AssetStatus
+- 
+
+  BOMIdentifierSchemes
+- 
+
+  BOMStatus
+- 
+
+  BOMTypes
+- 
+
+  BOMUsages
+- 
+
+  CEMarkingStatus
+- 
+
+  CertificationCodes
+- 
+
+  CertificationStatus
+- 
+
+  ChangeApprovalEventTypes
+- 
+
+  ChangeApprovalOutcomes
+- 
+
+  ChangeApprovalStatus
+- 
+
+  ChangeIdentifierSchemes
+- 
+
+  ChangePriorities
+- 
+
+  ChangeReasonCategories
+- 
+
+  ChannelTypes
+- 
+
+  ClassifiedInformationLevels
+- 
+
+  CommunicationChannels
+- 
+
+  CommunicationFrequencies
+- 
+
+  CommunicationTypes
+- 
+
+  CompanyTypes
+- 
+
+  ComplianceAssessmentTypes
+- 
+
+  ComplianceObligationTypes
+- 
+
+  ConfigurationClass
+- 
+
+  ConfigurationIdentifierSchemes
+- 
+
+  ConfigurationStatus
+- 
+
+  ContactBusinessFunctions
+- 
+
+  ContactDepartments
+- 
+
+  ContactStatus
+- 
+
+  Countries
+- 
+
+  CreditControlAreaCodes
+- 
+
+  Currencies
+- 
+
+  CustomerAccountGroupCodes
+- 
+
+  CustomerClassifications
+- 
+
+  CustomerRecordStatus
+- 
+
+  EclassCodes
+- 
+
+  EffectivityTypes
+- 
+
+  EmailTypes
+- 
+
+  EmploymentTypes
+- 
+
+  EngineeringChangeCategories
+- 
+
+  EngineeringChangeTypes
+- 
+
+  EntityStatus
+- 
+
+  Ethnicities
+- 
+
+  ExportControlRegimes
+- 
+
+  FailureModes
+- 
+
+  FieldServiceOutcomes
+- 
+
+  GDPRConsentStatus
+- 
+
+  GPCBricks
+- 
+
+  Genders
+- 
+
+  GeographicRegions
+- 
+
+  GoodsMovementTypes
+- 
+
+  HazardousGoodsClass
+- 
+
+  ISA95HierarchyLevels
+- 
+
+  IdentifierTypes
+- 
+
+  IndividualRoles
+- 
+
+  IndividualStatuses
+- 
+
+  IndustryClassificationTypes
+- 
+
+  IndustrySectors
+- 
+
+  InspectionEventTypes
+- 
+
+  InspectionTypes
+- 
+
+  InsuranceTypes
+- 
+
+  InteractionChannels
+- 
+
+  InternationalCommercialTradeTerms
+- 
+
+  JurisdictionScopes
+- 
+
+  LanguageCodes
+- 
+
+  Languages
+- 
+
+  LegalEntityTypes
+- 
+
+  LegalStatuses
+- 
+
+  LocationTypes
+- 
+
+  LotIdentifierSchemes
+- 
+
+  LotOriginTypes
+- 
+
+  LotSizingProcedures
+- 
+
+  LotStatus
+- 
+
+  MRPTypes
+- 
+
+  MaintenanceCauseCodes
+- 
+
+  MaintenanceCycleUnits
+- 
+
+  MaintenanceOrderEventTypes
+- 
+
+  MaintenanceOutcomes
+- 
+
+  MaintenancePlanStatus
+- 
+
+  MaintenancePlanTypes
+- 
+
+  MaintenanceStrategies
+- 
+
+  MaintenanceTypes
+- 
+
+  ManufacturingCapabilityCodes
+- 
+
+  MaritalStatuses
+- 
+
+  MaterialComplianceStatus
+- 
+
+  MaterialGroups
+- 
+
+  MaterialIdentifierSchemes
+- 
+
+  MaterialStatus
+- 
+
+  MaterialTypeCodes
+- 
+
+  NAICSs
+- 
+
+  NameSuffixes
+- 
+
+  ObligationEnforcementStatus
+- 
+
+  OrderStatus
+- 
+
+  OrganizationStatuses
+- 
+
+  OwnershipStatuses
+- 
+
+  PIRIdentifierSchemes
+- 
+
+  PIRStatus
+- 
+
+  PartIdentifierSchemes
+- 
+
+  PartReleaseStatus
+- 
+
+  PartTypes
+- 
+
+  PaymentMethods
+- 
+
+  PaymentTerms
+- 
+
+  PersonnelClass
+- 
+
+  PhoneTypes
+- 
+
+  PolicyConsentTypes
+- 
+
+  ProcurementTypes
+- 
+
+  ProductCategoryScopes
+- 
+
+  ProductionOrderEventTypes
+- 
+
+  ProficiencyLevels
+- 
+
+  PurchaseOrderEventTypes
+- 
+
+  PurchaseOrderOutcomes
+- 
+
+  PurchasingInfoRecordTypes
+- 
+
+  QualificationScopeTypes
+- 
+
+  QualityCertificationStandards
+- 
+
+  QualityInspectionStatus
+- 
+
+  QuotaArrangementUsages
+- 
+
+  REACHStatus
+- 
+
+  Races
+- 
+
+  RecordStatus
+- 
+
+  RegulatoryAuthorityIdSchemes
+- 
+
+  RegulatoryAuthorityTypes
+- 
+
+  RegulatoryDocumentStatus
+- 
+
+  RegulatoryDocumentTypes
+- 
+
+  RegulatoryDomains
+- 
+
+  RegulatoryIdentifierSchemes
+- 
+
+  RegulatoryJurisdictions
+- 
+
+  RegulatoryMarkingSchemes
+- 
+
+  RegulatorySchemes
+- 
+
+  Religions
+- 
+
+  ReportingFrequencies
+- 
+
+  SEXESATBIRTH
+- 
+
+  SalesInteractionOutcomes
+- 
+
+  SalesInteractionTypes
+- 
+
+  Salutations
+- 
+
+  SanctionsListAuthorities
+- 
+
+  SanctionsListNames
+- 
+
+  SanctionsScreeningStatus
+- 
+
+  SanctionsStandings
+- 
+
+  SchedulingIndicators
+- 
+
+  ScreeningMatchConfidences
+- 
+
+  SerializedUnitFieldEventTypes
+- 
+
+  SerializedUnitIdentifierSchemes
+- 
+
+  SerializedUnitStatus
+- 
+
+  ShiftPatterns
+- 
+
+  SourceSystemCodes
+- 
+
+  SourceSystemTypes
+- 
+
+  SpecialProcurementKeys
+- 
+
+  States
+- 
+
+  StockExchanges
+- 
+
+  StockTypes
+- 
+
+  StorageConditionCodes
+- 
+
+  StorageTypes
+- 
+
+  SupplierAuditEventTypes
+- 
+
+  SupplierAuditTypes
+- 
+
+  SupplierQualificationStatus
+- 
+
+  SupplierSiteTypes
+- 
+
+  SupplierTaxClassifications
+- 
+
+  SupplierTypes
+- 
+
+  TaskListTypes
+- 
+
+  TelephoneCountryCodes
+- 
+
+  ThresholdBasis
+- 
+
+  ThresholdUnits
+- 
+
+  TradeComplianceIdentifierSchemes
+- 
+
+  TradeComplianceScreeningTypes
+- 
+
+  UnitConditionCodes
+- 
+
+  UnitOfMeasures
+- 
+
+  UsageDecisionCodes
+- 
+
+  UsageDecisions
+- 
+
+  WarrantyStatus
+- 
+
+  WorkCenterTypes
+- 
+
+  WorkOrderPriorities
+- 
+
+  WorkOrderUrgencies
+- 
+
+  WorkerContractTypes
+- 
+
+  WorkerIdentifierSchemes
+- 
+
+  WorkerSkillCodes
+- 
+
+  WorkerStatus
 
 
 
@@ -91077,227 +91873,468 @@ For general information on validation functions, see [Define Data Validation Fun
 
 ## Organization entity type validation functions
 
-This table identifies the validation functions for the Organization entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Organization entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `legalName` | Legal name is required for Organization records. | `Legal name is required for Organization records.` |
-| `Name` | Organization Name is required. | `Organization Name is required.` |
-| `gln` | GS1 GLN must be exactly 13 numeric digits. | `GS1 GLN must be exactly 13 numeric digits.` |
-| `lei` | GLEIF LEI must be exactly 20 uppercase alphanumeric characters (ISO 17442). | `GLEIF LEI must be exactly 20 uppercase alphanumeric characters (ISO 17442).` |
-| `sapCustomerNumber` | ERP Customer Number is required. | `ERP Customer Number is required.` |
-| `dunsNumber / dunsDomesticUltimateNumber / dunsGlobalUltimateNumber` | DUNS number must be exactly 9 numeric digits. | `DUNS number must be exactly 9 numeric digits.` |
-| `vatRegistrationNumber` | VAT registration number contains invalid characters. | `VAT registration number contains invalid characters.` |
-| `countryOfRegistration` | Country of registration is required. | `Country of registration is required.` |
-| `creditLimit` | Credit limit must be non-negative. | `Credit limit must be non-negative.` |
-| `creditLimitCurrency / currency` | Must be a 3-letter ISO 4217 code. | `Must be a 3-letter ISO 4217 code.` |
-| `Name` | Suspiciously short name. | `Suspiciously short name.` |
-| `ValidationStatus` | Invalid Email Format. | `Invalid Email Format.` |
-| `ValidationStatus` | Invalid Phone Number. | `Invalid Phone Number.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `creditLimitCurrency` | ISO 4217 currency code must be 3 uppercase letters. | WARNING | `Must be a 3-letter ISO 4217 code` |
+| `currency` | ISO 4217 currency code must be 3 uppercase letters. | WARNING | `Must be a 3-letter ISO 4217 code` |
+| `DomesticUltimateDataProviderId` | DUNS number must be exactly 9 numeric digits. | WARNING | `DUNS number must be 9 numeric digits` |
+| `GlobalUltimateDataProviderId` | DUNS number must be exactly 9 numeric digits. | WARNING | `DUNS number must be 9 numeric digits` |
+| `DUNSNumber` | DUNS number must be exactly 9 numeric digits. | WARNING | `DUNS number must be 9 numeric digits` |
+| `ValidationStatus` | Email ValidationStatus must be VALID when present. | WARNING | `Invalid Email Format` |
+| `ValidationStatus` | Phone ValidationStatus must be VALID when present. | WARNING | `Invalid Phone Number` |
+| `TaxID` | VAT registration number should contain only uppercase letters, digits, dots, slashes, spaces, or dashes. | WARNING | `VAT Registration Number contains invalid characters` |
+| `countryOfRegistration` | Country of registration is required for Organization records. | WARNING | `Country of Registration is required` |
+| `legalName` | Legal name is required for Organization records. | ERROR | `Legal Name is required` |
+| `Name` | Organization Name is required. | ERROR | `Organization Name is required` |
+| `Identifiers` | Organization should carry at least one entry in the Identifiers nest (ERP customer, CRM, or internal reference). | ERROR | `ERP Customer Number is required` |
+| `creditLimit` | Customer credit limit cannot be negative. | WARNING | `Credit Limit must be non-negative` |
+| `Name` | Organization name is only 1-3 characters. | WARNING | `Suspiciously Short Name` |
 
 ## Supplier entity type validation functions
 
-This table identifies the validation functions for the Supplier entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Supplier entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `sapVendorNumber` | ERP Vendor Number is required. | `ERP Vendor Number is required.` |
-| `legalName` | Supplier Legal Name is required. | `Supplier Legal Name is required.` |
-| `Name` | Supplier Name is required. | `Supplier Name is required.` |
-| `gln` | GS1 GLN must be exactly 13 numeric digits. | `GS1 GLN must be exactly 13 numeric digits.` |
-| `lei` | GLEIF LEI must be exactly 20 uppercase alphanumeric characters (ISO 17442). | `GLEIF LEI must be exactly 20 uppercase alphanumeric characters (ISO 17442).` |
-| `dunsNumber / dunsDomesticUltimateNumber / dunsGlobalUltimateNumber` | DUNS number must be exactly 9 numeric digits. | `DUNS number must be exactly 9 numeric digits.` |
-| `avlStatus` | AVL Status is required. | `AVL Status is required.` |
-| `supplierType` | Supplier Type is required. | `Supplier Type is required.` |
-| `creditRiskScore` | Credit Risk Score must be between 0 and 100. | `Credit Risk Score must be between 0 and 100.` |
-| `paymentTermsNetDays` | Payment Terms Net Days must be non-negative. | `Payment Terms Net Days must be non-negative.` |
-| `baseCurrency / orderCurrency` | Must be a 3-letter ISO 4217 code. | `Must be a 3-letter ISO 4217 code.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `creditRiskScore` | Supplier credit risk score must be between 0 and 100. | WARNING | `Credit Risk Score must be between 0 and 100` |
+| `baseCurrency` | ISO 4217 currency code must be 3 uppercase letters. | WARNING | `Must be a 3-letter ISO 4217 code` |
+| `DomesticUltimateDataProviderId` | DUNS number must be exactly 9 numeric digits. | WARNING | `DUNS number must be 9 numeric digits` |
+| `GlobalUltimateDataProviderId` | DUNS number must be exactly 9 numeric digits. | WARNING | `DUNS number must be 9 numeric digits` |
+| `DUNSNumber` | DUNS number must be exactly 9 numeric digits. | WARNING | `DUNS number must be 9 numeric digits` |
+| `orderCurrency` | ISO 4217 currency code must be 3 uppercase letters. | WARNING | `Must be a 3-letter ISO 4217 code` |
+| `avlStatus` | AVL Status is required. | WARNING | `AVL Status is required` |
+| `Identifiers` | Supplier should carry at least one entry in the Identifiers nest (ERP vendor or internal reference). | ERROR | `ERP Vendor Number is required` |
+| `legalName` | Supplier Legal Name is required. | ERROR | `Supplier Legal Name is required` |
+| `Name` | Supplier Name is required. | ERROR | `Supplier Name is required` |
+| `supplierType` | Supplier Type is required. | WARNING | `Supplier Type is required` |
+| `paymentTermsNetDays` | Payment terms net days cannot be negative. | WARNING | `Payment Terms Net Days must be non-negative` |
 
 ## Individual entity type validation functions
 
-This table identifies the validation functions for the Individual entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Individual entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `FirstName` | First or last name is required for Individual records. | `First or last name is required for Individual records.` |
-| `FirstName` | Person names should not contain digits. | `Person names should not contain digits.` |
-| `emailAddress` | Email address must have a basic local-part@domain shape. | `Email address must have a basic local-part@domain shape.` |
-| `sapPersonnelNumber` | An Individual should carry either ERP personnel number, ERP contact person number, or email. | `An Individual should carry either ERP personnel number, ERP contact person number, or email.` |
-| `ValidationStatus` | Invalid Email Format. | `Invalid Email Format.` |
-| `ValidationStatus` | Invalid Phone Number. | `Invalid Phone Number.` |
-| `DoB` | Suspicious Date of Birth. | `Suspicious Date of Birth.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `FirstName` | First name should not contain digits. | WARNING | `First Name Contains Numbers` |
+| `emailAddress` | Email address must have a basic local-part@domain shape. | WARNING | `Email address must be valid` |
+| `ValidationStatus` | Email ValidationStatus must be VALID when present. | WARNING | `Invalid Email Format` |
+| `ValidationStatus` | Phone ValidationStatus must be VALID when present. | WARNING | `Invalid Phone Number` |
+| `LastName` | Last name should not contain digits. | WARNING | `Last Name Contains Numbers` |
+| `FirstName` | First name is required for Individual records. | ERROR | `First Name is required` |
+| `LastName` | Last name is required for Individual records. | ERROR | `Last Name is required` |
+| `Identifiers` | An Individual should carry a personnel number, contact number, email, or mobile. | WARNING | `Individual needs a stable source identifier` |
+| `DoB` | Date of birth before 1920 is suspicious. | WARNING | `Suspicious Date of Birth` |
+| `SSN` | Not a valid Social Security Number | ERROR | `Not a valid Social Security Number` |
 
 ## Material entity type validation functions
 
-This table identifies the validation functions for the Material entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Material entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `materialNumber` | Material number is the primary material source key. | `Material number is the primary material source key.` |
-| `gtin / ean` | GS1 GTIN must be 8, 12, 13, or 14 numeric digits. | `GS1 GTIN must be 8, 12, 13, or 14 numeric digits.` |
-| `gpcBrickCode` | GS1 GPC brick code must be exactly 8 numeric digits. | `GS1 GPC brick code must be exactly 8 numeric digits.` |
-| `customsTariffNumber` | Customs tariff / HS code should be 6–10 numeric digits. | `Customs tariff / HS code should be 6–10 numeric digits.` |
-| `eccn` | Materials requiring an export licence should carry an ECCN classification. | `Materials requiring an export licence should carry an ECCN classification.` |
-| `validTo` | Material valid-to date must be after valid-from date. | `Material valid-to date must be after valid-from date.` |
-| `totalShelfLife` | Total shelf life cannot be negative. | `Total shelf life cannot be negative.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `customsTariffNumber` | Customs tariff / HS code should be 6-10 numeric digits. | WARNING | `Customs Tariff Number must be 6-10 numeric digits` |
+| `ean` | GS1 GTIN must be 8, 12, 13, or 14 numeric digits. | ERROR | `GTIN must be 8, 12, 13, or 14 numeric digits (GS1)` |
+| `gpcBrickCode` | GS1 GPC brick code must be exactly 8 numeric digits. | WARNING | `GPC Brick Code must be 8 numeric digits` |
+| `gtin` | GS1 GTIN must be 8, 12, 13, or 14 numeric digits. | ERROR | `GTIN must be 8, 12, 13, or 14 numeric digits (GS1)` |
+| `eccn` | Materials requiring an export licence should carry an ECCN classification. | WARNING | `ECCN is required when Export License Required is true` |
+| `validTo` | Material valid-to date must be on or after valid-from date. | WARNING | `Valid To must be on or after Valid From` |
+| `alternativeUnitsOfMeasure` | Alternative unit-of-measure rows require a positive conversion numerator and denominator. | WARNING | `Alternative UoM conversion must be positive` |
+| `baseUnitOfMeasure` | Base Unit of Measure is required. | ERROR | `Base Unit of Measure is required` |
+| `materialDescription` | Material Description is required. | ERROR | `Material Description is required` |
+| `materialNumber` | Material number is the primary material source key. | ERROR | `Material Number is required` |
+| `materialType` | Material Type is required. | ERROR | `Material Type is required` |
+| `totalShelfLife` | Total shelf life cannot be negative. | WARNING | `Total Shelf Life must be non-negative` |
 
 ## Part entity type validation functions
 
-This table identifies the validation functions for the Part entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Part entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `partNumber` | Part number is required for Part records. | `Part number is required for Part records.` |
-| `eccn` | Parts requiring an export licence should carry an ECCN (or EAR99) classification. | `Parts requiring an export licence should carry an ECCN (or EAR99) classification.` |
-| `eccn` | ITAR-controlled parts should carry a USML category. | `ITAR-controlled parts should carry a USML category.` |
-| `weight` | Part weight cannot be negative. | `Part weight cannot be negative.` |
-| `obsolescenceDate` | Part obsolescence date must be after effectivity date. | `Part obsolescence date must be after effectivity date.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `eccn` | Parts requiring an export licence should carry an ECCN (or EAR99) classification. | WARNING | `ECCN is required when Export License Required is true` |
+| `itarControlledFlag` | ITAR-controlled parts should carry a USML category. | WARNING | `USML Category is required when ITAR Controlled Flag is true` |
+| `partName` | Part Name is required. | ERROR | `Part Name is required` |
+| `partNumber` | Part number is required for Part records. | ERROR | `Part Number is required` |
+| `releaseStatus` | Part Release Status is required. | WARNING | `Part Release Status is required` |
+| `revision` | Part Revision is required. | ERROR | `Part Revision is required` |
+| `partType` | Part Type is required. | WARNING | `Part Type is required` |
+| `weight` | Part weight cannot be negative. | WARNING | `Weight must be non-negative` |
+| `obsolescenceDate` | Part obsolescence date must be on or after effectivity date. | WARNING | `Obsolescence Date must be on or after Effectivity Date` |
 
 ## Bill of Materials entity type validation functions
 
-This table identifies the validation functions for the Bill of Materials entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Bill of Materials entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `bomNumber` | BOM number is required for Bill of Materials records. | `BOM number is required for Bill of Materials records.` |
-| `validTo` | BOM valid-to date must be after valid-from date. | `BOM valid-to date must be after valid-from date.` |
-| `componentCount` | BOM component count cannot be negative. | `BOM component count cannot be negative.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `validTo` | BOM valid-to date must be on or after valid-from date. | WARNING | `Valid To must be on or after Valid From` |
+| `bomNumber` | BOM number is required for Bill of Materials records. | ERROR | `BOM Number is required` |
+| `parentPartNumber` | Parent Part Number is required. | ERROR | `Parent Part Number is required` |
+| `plant` | BOM Plant is required. | ERROR | `BOM Plant is required` |
+| `revision` | BOM Revision is required. | ERROR | `BOM Revision is required` |
+| `bomStatus` | BOM Status is required. | WARNING | `BOM Status is required` |
+| `bomType` | BOM Type is required. | WARNING | `BOM Type is required` |
+| `componentCount` | BOM component count cannot be negative. | WARNING | `Component Count must be non-negative` |
 
 ## Configuration Item entity type validation functions
 
-This table identifies the validation functions for the Configuration Item entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Configuration Item entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `configurationItemId` | Configuration item ID is required. | `Configuration item ID is required.` |
-| `effectiveDateTo` | Configuration effective-to date must be after effective-from date. | `Configuration effective-to date must be after effective-from date.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveDateTo` | Configuration effective-to date must be on or after effective-from date. | WARNING | `Effective Date To must be on or after Effective Date From` |
+| `configurationItemId` | Configuration item ID is required. | ERROR | `Configuration Item ID is required` |
+| `configurationItemName` | Configuration Item Name is required. | ERROR | `Configuration Item Name is required` |
+| `revision` | Configuration Revision is required. | ERROR | `Configuration Revision is required` |
+| `configurationStatus` | Configuration Status is required. | WARNING | `Configuration Status is required` |
+| `effectivityType` | Effectivity Type is required. | WARNING | `Effectivity Type is required` |
 
 ## Asset entity type validation functions
 
-This table identifies the validation functions for the Asset entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Asset entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `equipmentNumber` | Asset should have equipment number, global asset ID, or serial number. | `Asset should have equipment number, global asset ID, or serial number.` |
-| `decommissionDate` | Asset decommission date must be after commission date. | `Asset decommission date must be after commission date.` |
-| `calibrationDueDate` | Calibration due date must be after last calibration date. | `Calibration due date must be after last calibration date.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `decommissionDate` | Asset decommission date must be on or after commission date. | WARNING | `Decommission Date must be on or after Commission Date` |
+| `calibrationDueDate` | Calibration due date must be on or after last calibration date. | WARNING | `Calibration Due Date must be on or after Last Calibration Date` |
+| `assetClass` | Asset Class is required. | ERROR | `Asset Class is required` |
+| `assetDescription` | Asset Description is required. | ERROR | `Asset Description is required` |
+| `equipmentNumber` | Asset should have equipment number, global asset ID, or serial number. | ERROR | `Asset needs a stable identifier` |
 
 ## Location entity type validation functions
 
-This table identifies the validation functions for the Location entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Location entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `Country` | Country is required for Location records. | `Country is required for Location records.` |
-| `gln` | GS1 GLN must be exactly 13 numeric digits. | `GS1 GLN must be exactly 13 numeric digits.` |
-| `PostalCode` | Postal code should contain letters, digits, spaces, or dashes. | `Postal code should contain letters, digits, spaces, or dashes.` |
-| `validTo` | Location valid-to date must be after valid-from date. | `Location valid-to date must be after valid-from date.` |
-| `VerificationStatus` | Unverified Address. | `Unverified Address.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `Value` | GS1 GLN must be exactly 13 numeric digits. | ERROR | `GLN must be 13 numeric digits (GS1)` |
+| `PostalCode` | Postal code should contain letters, digits, spaces, or dashes. | WARNING | `Postal Code contains invalid characters` |
+| `GeoLocation` | Latitude must be between -90 and 90. | WARNING | `Latitude must be between -90 and 90` |
+| `GeoLocation` | Longitude must be between -180 and 180. | WARNING | `Longitude must be between -180 and 180` |
+| `validTo` | Location valid-to date must be on or after valid-from date. | WARNING | `Valid To must be on or after Valid From` |
+| `Country` | Country is required for Location records. | ERROR | `Country is required` |
+| `VerificationStatus` | Address VerificationStatus should be VERIFIED. | WARNING | `Unverified Address` |
 
 ## Material Lot entity type validation functions
 
-This table identifies the validation functions for the Material Lot entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Material Lot entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `batchNumber` | Batch number is required for Material Lot records. | `Batch number is required for Material Lot records.` |
-| `expiryDate` | Lot expiry date must be after production date. | `Lot expiry date must be after production date.` |
-| `remainingShelfLifeDays` | Remaining shelf life days cannot be negative. | `Remaining shelf life days cannot be negative.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `expiryDate` | Lot expiry date must be on or after production date. | WARNING | `Expiry Date must be on or after Production Date` |
+| `batchNumber` | Batch number is required for Material Lot records. | ERROR | `Batch Number is required` |
+| `materialNumber` | Lot Material Number is required. | ERROR | `Lot Material Number is required` |
+| `lotOriginType` | Lot Origin Type is required. | WARNING | `Lot Origin Type is required` |
+| `plantCode` | Lot Plant Code is required. | ERROR | `Lot Plant Code is required` |
+| `qualityStatus` | Lot Quality Status is required. | WARNING | `Lot Quality Status is required` |
+| `lotStatus` | Lot Status is required. | WARNING | `Lot Status is required` |
+| `remainingShelfLifeDays` | Remaining shelf life days cannot be negative. | WARNING | `Remaining Shelf Life Days must be non-negative` |
 
 ## Serialized Unit entity type validation functions
 
-This table identifies the validation functions for the Serialized Unit entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Serialized Unit entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `serialNumber` | Serial number is required for Serialized Unit records. | `Serial number is required for Serialized Unit records.` |
-| `warrantyExpiryDate` | Warranty expiry date must be after warranty start date. | `Warranty expiry date must be after warranty start date.` |
-| `nextServiceDueDate` | Next service due date must be after last service date. | `Next service due date must be after last service date.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `serialNumber` | Serial number is required for Serialized Unit records. | ERROR | `Serial Number is required` |
+| `materialNumber` | Serialized Material Number is required. | ERROR | `Serialized Material Number is required` |
+| `unitStatus` | Unit Status is required. | WARNING | `Unit Status is required` |
+| `nextServiceDueDate` | Next service due date must be on or after last service date. | WARNING | `Next Service Due Date must be on or after Last Service Date` |
+| `warrantyExpiryDate` | Warranty expiry date must be on or after warranty start date. | WARNING | `Warranty Expiry Date must be on or after Warranty Start Date` |
 
 ## Maintenance Plan entity type validation functions
 
-This table identifies the validation functions for the Maintenance Plan entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Maintenance Plan entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `sapMaintenancePlanNumber` | ERP maintenance plan number is required. | `ERP maintenance plan number is required.` |
-| `nextDueDate` | Next due date must be after last call date. | `Next due date must be after last call date.` |
-| `cycleLength` | Maintenance cycle length must be positive. | `Maintenance cycle length must be positive.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `planName` | Maintenance Plan Name is required. | ERROR | `Maintenance Plan Name is required` |
+| `sapMaintenancePlanNumber` | ERP maintenance plan number is required. | ERROR | `ERP Maintenance Plan Number is required` |
+| `planStatus` | Maintenance Plan Status is required. | WARNING | `Maintenance Plan Status is required` |
+| `planType` | Maintenance Plan Type is required. | WARNING | `Maintenance Plan Type is required` |
+| `nextDueDate` | Next due date must be on or after last call date. | WARNING | `Next Due Date must be on or after Last Call Date` |
+| `cycleLength` | Maintenance cycle length must be positive. | WARNING | `Cycle Length must be greater than zero` |
 
 ## Engineering Change Request entity type validation functions
 
-This table identifies the validation functions for the Engineering Change Request entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Engineering Change Request entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `ecoNumber` | ECO number is required for Engineering Change Request records. | `ECO number is required for Engineering Change Request records.` |
-| `costImpactCurrency` | ISO 4217 currency code must be 3 uppercase letters. | `ISO 4217 currency code must be 3 uppercase letters.` |
-| `effectivityEndDate` | Effectivity end date must be after effectivity start date. | `Effectivity end date must be after effectivity start date.` |
-| `implementedDate` | Implemented date should be after approved date. | `Implemented date should be after approved date.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectivityEndDate` | Effectivity end date must be on or after effectivity start date. | WARNING | `Effectivity End Date must be on or after Effectivity Start Date` |
+| `implementedDate` | Implemented date should be on or after approved date. | WARNING | `Implemented Date should be on or after Approved Date` |
+| `costImpactCurrency` | ISO 4217 currency code must be 3 uppercase letters. | WARNING | `Must be a 3-letter ISO 4217 code` |
+| `changeApprovalStatus` | Approval Status is required. | WARNING | `Approval Status is required` |
+| `changeTitle` | Change Request Title is required. | ERROR | `Change Request Title is required` |
+| `changeType` | Change Type is required. | WARNING | `Change Type is required` |
+| `ecoNumber` | Change request number is required. | ERROR | `Change Request Number is required` |
 
 ## Purchasing Info Record entity type validation functions
 
-This table identifies the validation functions for the Purchasing Info Record entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Purchasing Info Record entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `infoRecordNumber` | Purchasing info record number is required. | `Purchasing info record number is required.` |
-| `currency` | ISO 4217 currency code must be 3 uppercase letters. | `ISO 4217 currency code must be 3 uppercase letters.` |
-| `netPrice` | Net price cannot be negative. | `Net price cannot be negative.` |
-| `priceValidTo` | Price valid-to date must be after price valid-from date. | `Price valid-to date must be after price valid-from date.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `currency` | ISO 4217 currency code must be 3 uppercase letters. | WARNING | `Must be a 3-letter ISO 4217 code` |
+| `currency` | Info Record Currency is required. | ERROR | `Info Record Currency is required` |
+| `infoRecordNumber` | Purchasing info record number is required. | ERROR | `Info Record Number is required` |
+| `recordStatus` | Info Record Status is required. | WARNING | `Info Record Status is required` |
+| `supplier` | A purchasing info record must name the supplying party. | ERROR | `Supplier is required` |
+| `infoRecordType` | Info Record Type is required. | ERROR | `Info Record Type is required` |
+| `materialGroup` | A purchasing info record must identify either a material or a material group. | ERROR | `Provide Material or Material Group` |
+| `pricingConditions` | Each pricing-condition row with a condition type needs an amount. | WARNING | `Pricing condition amount is required` |
+| `purchasingOrganization` | Purchasing Organization is required. | ERROR | `Purchasing Organization is required` |
+| `netPrice` | Net price cannot be negative. | WARNING | `Net Price must be non-negative` |
+| `priceValidTo` | Price valid-to date must be on or after price valid-from. | WARNING | `Price Valid To must be on or after Price Valid From` |
+
+## Source List entity type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Source List entity type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `sourceListId` | Source List ID is required. | ERROR | `Source List ID is required` |
+| `plantCode` | Source List Plant is required. | ERROR | `Source List Plant is required` |
+| `validFrom` | Source List Valid From is required. | ERROR | `Source List Valid From is required` |
+| `validTo` | Source List Valid To is required. | ERROR | `Source List Valid To is required` |
+| `sapVendorNumber` | Source List Vendor Number is required. | ERROR | `Source List Vendor Number is required` |
+| `validTo` | Source-list validity end must not precede its start. | ERROR | `Valid To must be on or after Valid From` |
+
+## Bank Account entity type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Bank Account entity type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `accountCurrency` | ISO 4217 currency code must be 3 uppercase letters. | WARNING | `Must be a 3-letter ISO 4217 code` |
+| `bic` | SWIFT BIC must be 8 or 11 characters (ISO 9362). | WARNING | `BIC must be 8 or 11 characters (ISO 9362)` |
+| `iban` | IBAN must be 15 to 34 characters (ISO 13616). | ERROR | `IBAN must match ISO 13616 format (15 to 34 characters)` |
+| `accountHolderName` | Account Holder Name is required. | ERROR | `Account Holder Name is required` |
+| `iban` | A bank account should carry IBAN or domestic bank key and account identifiers. | WARNING | `Provide IBAN or bank key and account number` |
 
 ## Supplier Qualification entity type validation functions
 
-This table identifies the validation functions for the Supplier Qualification entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Supplier Qualification entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `qualificationId` | Qualification ID is required for Supplier Qualification records. | `Qualification ID is required for Supplier Qualification records.` |
-| `auditScore` | Audit score must be between 0 and 100. | `Audit score must be between 0 and 100.` |
-| `certificationExpiryDate` | Certification expiry date must be after qualification effective date. | `Certification expiry date must be after qualification effective date.` |
-| `nextAuditDueDate` | Next audit due date must be after audit date. | `Next audit due date must be after audit date.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `auditScore` | Audit score must be between 0 and 100. | WARNING | `Audit Score must be between 0 and 100` |
+| `certificationExpiryDate` | Certification expiry date must be on or after qualification effective date. | WARNING | `Certification Expiry Date must be on or after Qualification Effective Date` |
+| `certificationStandard` | Certification Standard is required. | WARNING | `Certification Standard is required` |
+| `qualificationId` | Qualification ID is required for Supplier Qualification records. | ERROR | `Qualification ID is required` |
+| `qualificationStatus` | Qualification Status is required. | ERROR | `Qualification Status is required` |
+| `nextAuditDueDate` | Next audit due date must be on or after audit date. | WARNING | `Next Audit Due Date must be on or after Audit Date` |
 
 ## Trade Compliance Screening entity type validation functions
 
-This table identifies the validation functions for the Trade Compliance Screening entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Trade Compliance Screening entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `screeningId` | Screening ID is required for Trade Compliance Screening records. | `Screening ID is required for Trade Compliance Screening records.` |
-| `screeningStatus` | Denied-party / sanctions screening status is required. | `Denied-party / sanctions screening status is required.` |
-| `screenedOn` | Screened-on date is required for a completed screening disposition. | `Screened-on date is required for a completed screening disposition.` |
-| `matchScore` | Match score must be between 0 and 100. | `Match score must be between 0 and 100.` |
-| `transactionHoldFlag` | Confirmed sanctions matches should raise a transaction hold until dispositioned. | `Confirmed sanctions matches should raise a transaction hold until dispositioned.` |
-| `nextScreenDueDate` | Next screen due date must be on or after the screened-on date. | `Next screen due date must be on or after the screened-on date.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `transactionHoldFlag` | Confirmed sanctions matches should raise a transaction hold until dispositioned. | WARNING | `Set Transaction Hold Flag when Screening Status is CONFIRMED_MATCH or BLOCKED` |
+| `matchScore` | Match score must be between 0 and 100. | WARNING | `Match Score must be between 0 and 100` |
+| `screenedOn` | Screened-on date is required for a completed screening disposition. | ERROR | `Screened On date is required` |
+| `screeningId` | Screening ID is required for Trade Compliance Screening records. | ERROR | `Screening ID is required` |
+| `screeningStatus` | Denied-party / sanctions screening status is required. | ERROR | `Screening Status is required` |
+| `screeningType` | Screening Type is required. | ERROR | `Screening Type is required` |
+| `nextScreenDueDate` | Next screen due date must be on or after the screened-on date. | WARNING | `Next Screen Due Date must be on or after Screened On` |
 
 ## Compliance Obligation entity type validation functions
 
-This table identifies the validation functions for the Compliance Obligation entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Compliance Obligation entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `thresholdValue` | Threshold value cannot be negative. | `Threshold value cannot be negative.` |
-| `transitionDeadline` | Transition deadline must be after effective date. | `Transition deadline must be after effective date.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `enforcementStatus` | Enforcement Status is required. | WARNING | `Enforcement Status is required` |
+| `internalObligationId` | Internal Obligation ID is required. | ERROR | `Internal Obligation ID is required` |
+| `obligationName` | Obligation Name is required. | ERROR | `Obligation Name is required` |
+| `obligationType` | Obligation Type is required. | WARNING | `Obligation Type is required` |
+| `regulatoryScheme` | Regulatory Scheme is required. | WARNING | `Regulatory Scheme is required` |
+| `thresholdValue` | Threshold value cannot be negative. | WARNING | `Threshold Value must be non-negative` |
+| `transitionDeadline` | Transition deadline must be on or after effective date. | WARNING | `Transition Deadline must be on or after Effective Date` |
 
 ## Regulatory Document entity type validation functions
 
-This table identifies the validation functions for the Regulatory Document entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Regulatory Document entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `regulationId` | Regulation ID is required for Regulatory Document records. | `Regulation ID is required for Regulatory Document records.` |
-| `transitionDate` | Transition date must be after effective date. | `Transition date must be after effective date.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveDate` | Document Effective Date is required. | ERROR | `Document Effective Date is required` |
+| `jurisdiction` | Document Jurisdiction is required. | WARNING | `Document Jurisdiction is required` |
+| `status` | Document Status is required. | WARNING | `Document Status is required` |
+| `documentType` | Document Type is required. | WARNING | `Document Type is required` |
+| `regulationId` | Regulation ID is required for Regulatory Document records. | ERROR | `Regulation ID is required` |
+| `shortTitle` | Regulation Short Title is required. | ERROR | `Regulation Short Title is required` |
+| `transitionDate` | Transition date must be on or after effective date. | WARNING | `Transition Date must be on or after Effective Date` |
 
 ## Regulatory Authority entity type validation functions
 
-This table identifies the validation functions for the Regulatory Authority entity type.
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Regulatory Authority entity type.
 
-| Attribute to validate | Description | Validation warning message |
-| --- | --- | --- |
-| `officialAuthorityId` | Official authority ID is required for Regulatory Authority records. | `Official authority ID is required for Regulatory Authority records.` |
-| `lei` | GLEIF LEI must be exactly 20 uppercase alphanumeric characters (ISO 17442). | `GLEIF LEI must be exactly 20 uppercase alphanumeric characters (ISO 17442).` |
-| `contactEmail` | Authority contact email must have a valid email shape. | `Authority contact email must have a valid email shape.` |
-| `dissolutionDate` | Dissolution date must be after established date. | `Dissolution date must be after established date.` |
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `dissolutionDate` | Dissolution date must be on or after established date. | WARNING | `Dissolution Date must be on or after Established Date` |
+| `contactEmail` | Authority contact email must have a valid email shape. | WARNING | `Contact Email must be valid` |
+| `lei` | GLEIF LEI must be exactly 20 uppercase alphanumeric characters (ISO 17442). | ERROR | `LEI must be 20 uppercase alphanumeric characters` |
+| `authorityName` | Authority Name is required. | ERROR | `Authority Name is required` |
+| `recordStatus` | Authority Record Status is required. | WARNING | `Authority Record Status is required` |
+| `authorityType` | Authority Type is required. | WARNING | `Authority Type is required` |
+| `jurisdictionScope` | Jurisdiction Scope is required. | WARNING | `Jurisdiction Scope is required` |
+| `officialAuthorityId` | Official authority ID is required for Regulatory Authority records. | ERROR | `Official Authority ID is required` |
+
+## BOM Defined At Plant relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the BOM Defined At Plant relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `validTo` | validTo must be on or after validFrom. | WARNING | `validTo must be on or after validFrom` |
+
+## Bank Account Held By Individual relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Bank Account Held By Individual relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Bank Account Held By Organization relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Bank Account Held By Organization relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Bank Account Held By Supplier relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Bank Account Held By Supplier relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Individual Linked To Organization relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Individual Linked To Organization relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Info Record At Plant relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Info Record At Plant relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `validTo` | validTo must be on or after validFrom. | WARNING | `validTo must be on or after validFrom` |
+
+## Info Record With Supplier relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Info Record With Supplier relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Lot Stored At Location relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Lot Stored At Location relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Maintenance Plan Covers Asset relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Maintenance Plan Covers Asset relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Material Has Primary Supplier relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Material Has Primary Supplier relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `validTo` | validTo must be on or after validFrom. | WARNING | `validTo must be on or after validFrom` |
+
+## Material Stored At Location relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Material Stored At Location relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Obligation Applies To Asset relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Obligation Applies To Asset relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Obligation Applies To Material relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Obligation Applies To Material relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Organization Has Customer Contact relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Organization Has Customer Contact relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Qualification Covers Location relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Qualification Covers Location relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Qualification Covers Material relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Qualification Covers Material relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Supplier Assigned To Location relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Supplier Assigned To Location relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Supplier Has Contact relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Supplier Has Contact relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
+
+## Supplier Has Qualification relationship type validation functions
+
+This table identifies the Industrial Manufacturing velocity pack validation functions for the Supplier Has Qualification relationship type.
+
+| Attribute to validate | Description | Severity | Validation message |
+| --- | --- | --- | --- |
+| `effectiveTo` | effectiveTo must be on or after effectiveFrom. | WARNING | `effectiveTo must be on or after effectiveFrom` |
 
 
 
@@ -92212,160 +93249,7 @@ The Material entity type contains the enterprise material or SKU golden record, 
 
 This table identifies the properties for the Material entity type specified in the SAP Reltio's velocity pack for Mill Products & Mining configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
-**Material**
-- **URI:** configuration/entityTypes/Material
-- **Label:** Material
-- **Description:** Enterprise material / SKU golden record with ISA-95 MaterialDefinition semantics and optional specification overlays for metals, paper and packaging, wood and lumber, textiles, cable and wire, building materials, furniture, and plastics/film. Optional crosswalks support common ERP material-master views, including SAP mappings, without requiring a specific ERP. BOM, recipe, routing, variant configuration, and production planning remain in connected PLM or ERP systems. TradeItem is the GS1 channel face.
-- **Abstract:** false
-- **Data Label Pattern:** {MaterialNumber} - {ShortDescription}
-- **Secondary Label Pattern:** {MaterialType}
-
-
-| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Commenters** | Commenters | String | Commenters | LUD | true | false | false | false | false |  | configuration/entityTypes/Material/attributes/Commenters |
-| **MaterialNumber** | Material Number | String | Primary enterprise product or material identifier from an ERP, PLM, or other source system. It may map to an SAP material number when connected. | SRC_SYS [SAP,INTWH] | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/MaterialNumber |
-| **ExternalMaterialNumber** | External Material Number | String | Customer- or partner-facing material number when distinct from the internal MaterialNumber. | SRC_SYS [SAP,INTWH] | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/ExternalMaterialNumber |
-| **OldMaterialNumber** | Old Material Number | String | Legacy material number retained after renumbering or system migration. | SRC_SYS [SAP,INTWH] | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/OldMaterialNumber |
-| **InternalMaterialRef** | Internal Material Reference | String | Internal reference / alias used by engineering or mill systems when distinct from MaterialNumber. | SRC_SYS [INTWH,SAP] | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/InternalMaterialRef |
-| **MaterialType** | Material Type | String | Product category in the enterprise catalog (raw, semi-finished, finished, trading, etc.). Optional ERP crosswalk, such as an SAP material type. | ValueBasedPriority | false | false | false | false | true | rdm/lookupTypes/MaterialTypes | configuration/entityTypes/Material/attributes/MaterialType |
-| **ShortDescription** | Short Description | String | Short human-readable material label used across enterprise and operational systems. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/ShortDescription |
-| **LongDescription** | Long Description | String | Extended free-text description of the material for catalogs, quotes, and documents where the short description is not enough. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/LongDescription |
-| **MaterialCategory** | Material Category | String | Cross-industry ISA-95 category such as raw ore, pulp, fiber, semi-finished, finished mill, packaging, building material, scrap, or consumable. | ValueBasedPriority | false | false | false | false | true | rdm/lookupTypes/MaterialCategories | configuration/entityTypes/Material/attributes/MaterialCategory |
-| **MillProductSegment** | Mill Products Segment | String | Industry overlay controlling which optional MillIndustrySpecifications fields apply. | LUD | false | false | false | false | true | rdm/lookupTypes/MillProductSegments | configuration/entityTypes/Material/attributes/MillProductSegment |
-| **IndustrySector** | Industry Sector | String | Industry sector for reporting segmentation and field-selection defaults. Optional ERP classification crosswalk. | LUD | false | false | false | false | true | rdm/lookupTypes/IndustrySectors | configuration/entityTypes/Material/attributes/IndustrySector |
-| **BaseUnitOfMeasure** | Base Unit of Measure | String | Unit of measure in which stock is held and to which all alternative units are converted. Uses UN/CEFACT unit codes. | LUD | false | false | false | false | true | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/BaseUnitOfMeasure |
-| **MaterialGroup** | Material Group | String | Procurement and reporting category. Replace the seed values with the customer's ERP, procurement, or catalog taxonomy. | LUD | false | false | false | false | true | rdm/lookupTypes/MaterialGroups | configuration/entityTypes/Material/attributes/MaterialGroup |
-| **ProductHierarchy** | Product Hierarchy | String | Product hierarchy path / node for sales and planning rollups. Optional ERP or PLM crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/ProductHierarchy |
-| **Status** | Status | String | Lifecycle status of the material record: active, pending, blocked, or obsolete. | LUD | false | false | false | false | true | rdm/lookupTypes/MaterialStatuses | configuration/entityTypes/Material/attributes/Status |
-| **DeletionFlag** | Marked for Deletion | Boolean | Indicates that the source system has marked the material master for deletion or archival. | LUD | false | false | false | false | true |  | configuration/entityTypes/Material/attributes/DeletionFlag |
-| **MaterialValidFrom** | Material Valid From | Date | Date from which the material is valid for use in planning, sales, and procurement. | OldestValue | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MaterialValidFrom |
-| **MaterialDiscontinuationDate** | Material Discontinuation Date | Date | Date after which the material is withdrawn from use or sale. | MinValue | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MaterialDiscontinuationDate |
-| **GrossWeight** | Gross Weight | Number | Gross weight of one base unit of measure, including packaging. Expressed in the weight unit. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/GrossWeight |
-| **NetWeight** | Net Weight | Number | Net weight of one base unit of measure, excluding packaging. Expressed in the weight unit. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/NetWeight |
-| **WeightUnit** | Weight Unit | String | Unit of measure for gross and net weight. Uses UN/CEFACT unit codes. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/WeightUnit |
-| **Volume** | Volume | Number | Volume of one base unit of measure. Expressed in the volume unit. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/Volume |
-| **VolumeUnit** | Volume Unit | String | Unit of measure for volume. Uses UN/CEFACT unit codes. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/VolumeUnit |
-| **ValuationClass** | Inventory Valuation Category | String | Category used to determine inventory accounting treatment. Optional ERP accounting crosswalk. | LUD | false | false | false | false | true | rdm/lookupTypes/ValuationClasses | configuration/entityTypes/Material/attributes/ValuationClass |
-| **MRPType** | Planning Method Code | String | Method used for material requirements and replenishment planning. Optional ERP planning crosswalk. | LUD | false | false | false | false | true | rdm/lookupTypes/MRPTypes | configuration/entityTypes/Material/attributes/MRPType |
-| **LotSizeKey** | Lot Size Key | String | Rule that determines how order or production quantities are calculated for this material, such as lot for lot or fixed quantity. Optional ERP planning crosswalk. | LUD | false | false | false | false | false | rdm/lookupTypes/LotSizingRules | configuration/entityTypes/Material/attributes/LotSizeKey |
-| **ProcurementType** | Procurement Type | String | Indicates whether the material is produced internally, procured externally, or supports both. Optional ERP procurement crosswalk. | LUD | false | false | false | false | true | rdm/lookupTypes/ProcurementTypes | configuration/entityTypes/Material/attributes/ProcurementType |
-| **TotalShelfLifeDays** | Total Shelf Life (Days) | Number | Total number of days the material remains usable from production or receipt. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/TotalShelfLifeDays |
-| **MinimumRemainingShelfLifeDays** | Minimum Remaining Shelf Life (Days) | Number | Minimum number of days of shelf life that must remain when the material is received or shipped. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MinimumRemainingShelfLifeDays |
-| **CountryOfOrigin** | Country of Origin | String | Country where the material is produced or mined. ISO 3166 country code. | LUD | false | false | false | false | false | rdm/lookupTypes/Countries | configuration/entityTypes/Material/attributes/CountryOfOrigin |
-| **HazardousMaterialFlag** | Hazardous Material Flag | Boolean | Indicates that the material is classified as hazardous for storage, handling, or transport. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/HazardousMaterialFlag |
-| **BatchManagementRequired** | Batch Management Required | Boolean | Indicates that stock of this material must be tracked by batch or lot. | LUD | false | false | false | false | true |  | configuration/entityTypes/Material/attributes/BatchManagementRequired |
-| **GradeCode** | Grade Code | String | ASTM/EN/JIS/UNS or customer grade designation. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/GradeCode |
-| **GradeStandardBody** | Grade Standard Body | String | Standards organization that defines the grade designation in GradeCode, such as ASTM, EN, JIS, or UNS, or a customer or internal standard. | LUD | false | false | false | false | true | rdm/lookupTypes/GradeStandardBodies | configuration/entityTypes/Material/attributes/GradeStandardBody |
-| **Commodity** | Commodity | String | Primary commodity the material is made from or represents, such as iron ore, copper, coal, or steel. | LUD | false | false | false | false | true | rdm/lookupTypes/Commodities | configuration/entityTypes/Material/attributes/Commodity |
-| **ProductForm** | Product Form | String | Coil, plate, bar, billet, slab, tube, wire, concentrate, etc. | LUD | false | false | false | false | true | rdm/lookupTypes/ProductForms | configuration/entityTypes/Material/attributes/ProductForm |
-| **ThicknessMm** | Thickness (mm) | Number | Nominal thickness of the material in millimetres. Applies mainly to flat metal, board, and sheet products. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/ThicknessMm |
-| **WidthMm** | Width (mm) | Number | Nominal width of the material in millimetres. Applies mainly to coil, sheet, board, and fabric products. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/WidthMm |
-| **ChemistrySpec** | Chemistry Specification | String | Metals/mining chemistry or assay specification. Leave blank for other mill segments. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/ChemistrySpec |
-| **MillIndustrySpecifications** | Industry Specification Overlay | Nested | Thin cross-system identity and specification overlay. Populate only attributes relevant to the selected segment; detailed characteristic classes, formulas, BOMs, recipes, routings, and configuration remain in connected PLM or ERP systems. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Segment | Segment | String | Industry segment that selects which specification fields on this group apply, such as metals, paper, wood, textiles, cable and wire, building materials, furniture, or plastics. | LUD | false | false | false | false | false | rdm/lookupTypes/MillProductSegments | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/Segment |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ WoodSpeciesGroup | Wood Species Group | String | Species group of the timber or wood product, such as hardwood, softwood, bamboo, or engineered wood. Applies to the wood and lumber segment. | LUD | false | false | false | false | false | rdm/lookupTypes/WoodSpeciesGroups | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/WoodSpeciesGroup |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ ChainOfCustodyScheme | Chain-of-Custody Scheme | String | Chain-of-custody certification scheme that covers the material, such as FSC or PEFC. Applies to wood, paper, and packaging. | LUD | false | false | false | false | false | rdm/lookupTypes/ChainOfCustodySchemes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/ChainOfCustodyScheme |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ CertificationNumber | Certification Number | String | Certificate or licence number issued under the chain-of-custody scheme. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/CertificationNumber |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ PaperProductType | Paper / Packaging Product Type | String | Type of paper, board, or packaging product, such as market pulp, paper, paperboard, corrugated board, carton, tissue, or flexible packaging. | LUD | false | false | false | false | false | rdm/lookupTypes/PaperProductTypes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/PaperProductType |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ FiberType | Fiber Type | String | Fibre source of the paper, board, or textile, such as wood pulp, recycled pulp, cotton, wool, or synthetic. | LUD | false | false | false | false | false | rdm/lookupTypes/FiberTypes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/FiberType |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ BasisWeightGSM | Basis Weight (g/m²) | Number | Basis weight of paper or board in grams per square metre. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/BasisWeightGSM |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ CaliperMicron | Caliper (micron) | Number | Thickness of a single sheet of paper or board in microns. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/CaliperMicron |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ RecycledContentPercent | Recycled Content (%) | Number | Share of recycled fibre or material in the product, as a percentage. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/RecycledContentPercent |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ YarnCount | Yarn Count | String | Industry-formatted yarn count; detailed unit/conversion logic remains in PLM. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/YarnCount |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ TextileConstruction | Textile Construction | String | Construction method of the textile, such as woven, knitted, or nonwoven. | LUD | false | false | false | false | false | rdm/lookupTypes/TextileConstructions | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/TextileConstruction |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ ShadeCode | Shade / Color Code | String | Shade or colour code of the textile or finished product, as defined by the mill or customer. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/ShadeCode |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ FabricWeightGSM | Fabric Weight (g/m²) | Number | Weight of the fabric in grams per square metre. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/FabricWeightGSM |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ ConductorMaterial | Conductor Material | String | Material of the conductor in cable or wire, such as copper, aluminium, steel, or optical fibre. | LUD | false | false | false | false | false | rdm/lookupTypes/CableConductorMaterials | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/ConductorMaterial |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ ConductorAreaMm2 | Conductor Area (mm²) | Number | Cross-sectional area of the conductor in square millimetres. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/ConductorAreaMm2 |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ CoreCount | Core Count | Number | Number of cores or conductors in the cable. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/CoreCount |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ InsulationMaterial | Insulation Material | String | Material of the cable insulation, such as PVC, XLPE, or rubber. | LUD | false | false | false | false | false | rdm/lookupTypes/CableInsulationMaterials | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/InsulationMaterial |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ VoltageRating | Voltage Rating | String | Rated voltage of the cable or wire, as stated by the manufacturer. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/VoltageRating |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ BuildingMaterialType | Building Material Type | String | Type of building material, such as cement, concrete, aggregate, glass, gypsum board, brick or block, or insulation. | LUD | false | false | false | false | false | rdm/lookupTypes/BuildingMaterialTypes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/BuildingMaterialType |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ StrengthClass | Strength Class | String | Strength or performance class of the building material under the applicable standard. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/StrengthClass |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ FurnitureCategory | Furniture Category | String | Category of the furniture product, such as residential, office, institutional, outdoor, or component. | LUD | false | false | false | false | false | rdm/lookupTypes/FurnitureCategories | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/FurnitureCategory |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ StyleCode | Style Code | String | Style or model code of the furniture product. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/StyleCode |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ FinishCode | Finish Code | String | Surface finish or colour code of the furniture product. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/FinishCode |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ PolymerType | Polymer / Resin Type | String | Polymer or resin used in the plastic product, such as PE, PP, or PET. | LUD | false | false | false | false | false | rdm/lookupTypes/PolymerTypes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/PolymerType |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ FilmType | Film Type | String | Type of plastic film or sheet, such as blown, cast, biaxially oriented, laminate, or sheet. | LUD | false | false | false | false | false | rdm/lookupTypes/FilmTypes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/FilmType |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ GaugeMicron | Film Gauge (micron) | Number | Thickness of the film in microns. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/GaugeMicron |
-| **Identifiers** | Cross-System Identifiers | Nested | Identifiers for this material in other systems, such as ERP material numbers, GTINs, and supplier or buyer part numbers. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/Identifiers |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Type | Type | String | Scheme of the identifier, such as SAP material number, GTIN, supplier part number, or internal. | LUD | false | false | false | false | false | rdm/lookupTypes/MaterialIdentifierSchemes | configuration/entityTypes/Material/attributes/Identifiers/attributes/Type |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Value | Value | String | Value of the identifier in its scheme. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/Identifiers/attributes/Value |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Source | Source System | String | Source system that issued or holds the identifier. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/Identifiers/attributes/Source |
-| **SalesOrgAssignments** | Sales Organization Assignments | Nested | Sales-area assignments (sales org / channel / division). Optional ERP sales-view crosswalk - activate when an ERP is connected. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ SalesOrganizationCode | Sales Organization Code | String | Organizational unit that owns sales policy and pricing for this material assignment. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/SalesOrganizationCode |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ DistributionChannelCode | Distribution Channel | String | Channel through which the material is sold under this sales organization, such as direct, distributor, or trading house. | LUD | false | false | false | false | false | rdm/lookupTypes/DistributionChannels | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/DistributionChannelCode |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ DivisionCode | Product / Business Division | String | Product or business line for this sales assignment. | LUD | false | false | false | false | false | rdm/lookupTypes/Divisions | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/DivisionCode |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ DeliveringPlantCode | Fulfillment Site Code | String | Code of the default site that fulfills this material for the sales assignment. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/DeliveringPlantCode |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ SalesUnit | Sales Unit | String | Unit of measure in which the material is sold under this sales organization. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/SalesUnit |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ SalesStatus | Sales Status | String | Sales status of the material for this assignment, such as active or blocked. | LUD | false | false | false | false | true | rdm/lookupTypes/MaterialStatuses | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/SalesStatus |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ SalesDeletionFlag | Sales View Marked for Deletion | Boolean | Indicates that this material's sales assignment is marked for deletion in the source system. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/SalesDeletionFlag |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ ActiveFromDate | Active From | Date | Date from which the material can be sold under this assignment. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/ActiveFromDate |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ ActiveToDate | Active To | Date | Date until which the material can be sold under this assignment. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/ActiveToDate |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ MinimumDeliveryQuantity | Minimum Delivery Quantity | Number | Minimum deliverable quantity. Optional ERP sales crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/MinimumDeliveryQuantity |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ DeliveringPlant | Fulfillment Site Name | String | Display name of the default site responsible for fulfilling customer demand. Optional ERP crosswalk. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/DeliveringPlant |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ TaxClassification | Tax Classification | String | Material tax classification for sales. Optional ERP sales crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/TaxClassification |
-| **PurchasingOrgAssignments** | Procurement Organization Assignments | Nested | Procurement-organization view of the material (not the Supplier party). Optional ERP purchasing crosswalk. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ PurchasingOrganizationCode | Procurement Organization Code | String | Procurement organization responsible for this material assignment. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/PurchasingOrganizationCode |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ PurchasingGroup | Buyer Team Code | String | Buyer desk or team responsible for this material assignment. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/PurchasingGroup |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ PurchasingStatus | Purchasing Status | String | Purchasing status of the material for this assignment, such as active or blocked. | LUD | false | false | false | false | false | rdm/lookupTypes/MaterialStatuses | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/PurchasingStatus |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ OrderUnit | Order Unit | String | Unit of measure in which the material is ordered from suppliers under this purchasing organization. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/OrderUnit |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ MinimumOrderQuantity | Minimum Order Quantity | Number | Smallest quantity that can be ordered for this purchasing assignment. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/MinimumOrderQuantity |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ PlannedDeliveryTime | Planned Delivery Time (days) | Number | Supplier lead time in days for this procurement organization. Optional ERP procurement crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/PlannedDeliveryTime |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ SupplierMaterialNumber | Supplier Material Number | String | Vendor's material number for this purchasing view. Optional; prefer Supplier relation + identifiers for party-level keys. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/SupplierMaterialNumber |
-| **AlternativeUnitsOfMeasure** | Alternative Units of Measure | Nested | Alternative / packaging units with conversion to base UoM. Optional ERP unit-of-measure crosswalk. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ AlternativeUOM | Alternative UoM | String | Alternative unit of measure, such as a pack, pallet, or bundle, that converts to the base unit. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/AlternativeUOM |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ ConversionNumerator | Conversion Numerator | Number | Numerator of the conversion factor to the base unit of measure. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/ConversionNumerator |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ ConversionDenominator | Conversion Denominator | Number | Denominator of the conversion factor to the base unit of measure. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/ConversionDenominator |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ GTINUOM | UoM GTIN | String | GTIN associated with this alternative UoM when sold as a packaged trade unit. | SRC_SYS [GS1,SAP,MES,INTWH] | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/GTINUOM |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ GrossWeight | Gross Weight | Number | Gross weight at this packaging level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/GrossWeight |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ NetWeight | Net Weight | Number | Net weight at this packaging level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/NetWeight |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ WeightUOM | Weight UoM | String | Unit of measure for the weight at this packaging level. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/WeightUOM |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Volume | Volume | Number | Volume at this packaging level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/Volume |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ VolumeUOM | Volume UoM | String | Unit of measure for the volume at this packaging level. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/VolumeUOM |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ PackageLength | Length | Number | Length of the packaging at this level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/PackageLength |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Width | Width | Number | Width of the packaging at this level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/Width |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Height | Height | Number | Height of the packaging at this level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/Height |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ DimensionUOM | Dimension UoM | String | Unit of measure for length, width, and height at this packaging level. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/DimensionUOM |
-| **PlantControllingAssignments** | Site-Level Planning & Valuation | Nested | Lean site-level planning, procurement, and valuation settings. Optional ERP site-material crosswalk. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ PlantCode | ERP Site Code | String | Site identifier used by the connected ERP for this site-material assignment. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/PlantCode |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ MRPType | Planning Method Code | String | Material requirements or replenishment planning method used at this site. | LUD | false | false | false | false | false | rdm/lookupTypes/MRPTypes | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/MRPType |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ ProcurementType | Procurement Type | String | Indicates whether the material is made in house, bought externally, or both at this site. Optional ERP crosswalk. | LUD | false | false | false | false | false | rdm/lookupTypes/ProcurementTypes | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/ProcurementType |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ ValuationClass | Inventory Valuation Category | String | Inventory accounting category applied to this material at the site. | LUD | false | false | false | false | false | rdm/lookupTypes/ValuationClasses | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/ValuationClass |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ BatchManagementRequired | Batch Management Required | Boolean | Indicates that stock of this material must be tracked by batch at this site. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/BatchManagementRequired |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ PlantStatus | Site Material Status | String | Operational status of this material at the site. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/PlantStatus |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ MRPController | Material Planner ID | String | Planner responsible for this material at the site. Optional ERP planning crosswalk. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/MRPController |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ MRPGroup | Planning Parameter Group | String | Group selecting shared material-planning parameters. Optional ERP planning crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/MRPGroup |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ SpecialProcurementType | Special Procurement Type | String | Special procurement method such as stock transfer or subcontracting. Optional ERP planning and procurement crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/SpecialProcurementType |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ ReorderPoint | Reorder Point | Number | Quantity at which replenishment is triggered. Optional ERP planning crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/ReorderPoint |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ SafetyStock | Safety Stock | Number | Minimum inventory buffer. Optional ERP planning crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/SafetyStock |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ MaximumStockLevel | Maximum Stock Level | Number | Maximum planned inventory level. Optional ERP planning crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/MaximumStockLevel |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ PlannedDeliveryTime | Planned Delivery Time (days) | Number | Expected external procurement lead time in days. Optional ERP purchasing crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/PlannedDeliveryTime |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ InHouseProductionTime | In-House Production Time (days) | Number | Expected in-house production lead time in days. Optional ERP planning crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/InHouseProductionTime |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ StorageLocationCode | Storage Location Code | String | Default inventory storage location within the site. Optional ERP inventory crosswalk. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/StorageLocationCode |
-
-
-| Match Rules |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Rule Name** | Type | Scope | Description |  |  |  |  |  |  |  |  |
-| **BaseRule01** | suspect | ALL | BaseRule01: Exact(MaterialNumber) |  |  |  |  |  |  |  |  |
-| **BaseRule02** | suspect | ALL | BaseRule02: Fuzzy(ShortDescription); Exact(GradeCode); Exact(MaterialType) |  |  |  |  |  |  |  |  |
-
-
-| DVFs |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Function Name** | Attribute | Action | Validation Event | Message | Expression |  |  |  |  |  |  |
-| **InvalidMaterialNumberFormat** | MaterialNumber | WARNING | ALL | Material number must be 1-40 alphanumeric characters | exists(attributes.MaterialNumber.value) and not regexp(attributes.MaterialNumber.value, '^[A-Za-z0-9]{1,40}$') |  |  |  |  |  |  |
-| **MaterialDiscontinuationBeforeValidFrom** | MaterialDiscontinuationDate | WARNING | ALL | Discontinuation Date must be on or after Valid From | exists(attributes.MaterialDiscontinuationDate.value) and exists(attributes.MaterialValidFrom.value) and lt(attributes.MaterialDiscontinuationDate.value, attributes.MaterialValidFrom.value) |  |  |  |  |  |  |
-| **MissingBaseUnitOfMeasure** | BaseUnitOfMeasure | WARNING | ALL | Base Unit of Measure is required | missing(attributes.BaseUnitOfMeasure.value) |  |  |  |  |  |  |
-| **MissingMaterialMillProductSegment** | MillProductSegment | WARNING | ALL | Mill Products Segment should be populated on Material | missing(attributes.MillProductSegment.value) |  |  |  |  |  |  |
-| **MissingMaterialNumber** | MaterialNumber | WARNING | ALL | Material Number is required | missing(attributes.MaterialNumber.value) |  |  |  |  |  |  |
-| **MissingMaterialShortDescription** | ShortDescription | WARNING | ALL | Short description is required | missing(attributes.ShortDescription.value) |  |  |  |  |  |  |
-| **MissingMaterialType** | MaterialType | WARNING | ALL | Material Type is required | missing(attributes.MaterialType.value) |  |  |  |  |  |  |
-| **NegativeGrossWeight** | GrossWeight | WARNING | ALL | Gross Weight must be non-negative | exists(attributes.GrossWeight.value) and lt(attributes.GrossWeight.value, '0') |  |  |  |  |  |  |
-| **NegativeNetWeight** | NetWeight | WARNING | ALL | Net Weight must be non-negative | exists(attributes.NetWeight.value) and lt(attributes.NetWeight.value, '0') |  |  |  |  |  |  |
-| **NegativeTotalShelfLife** | TotalShelfLifeDays | WARNING | ALL | Total Shelf Life must be non-negative | exists(attributes.TotalShelfLifeDays.value) and lt(attributes.TotalShelfLifeDays.value, '0') |  |  |  |  |  |  |
+*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=903971404&single=true&widget=true&headers=false&chrome=false]*
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -92488,57 +93372,7 @@ The OreBodyDeposit entity type contains the geological ore body or deposit ident
 
 This table identifies the properties for the OreBodyDeposit entity type specified in the SAP Reltio's velocity pack for Mill Products & Mining configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
-**OreBodyDeposit**
-- **URI:** configuration/entityTypes/OreBodyDeposit
-- **Label:** Ore Body / Deposit
-- **Description:** Geological ore body or deposit identity - links tenement coverage to operational resource estimates. Geometry lives in external geology systems (OMF keys as attributes).
-- **Abstract:** false
-- **Data Label Pattern:** {DepositName}
-- **Secondary Label Pattern:** {PrimaryCommodity}[ - {DepositType}]
-
-
-| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Commenters** | Commenters | String | Commenters | LUD | true | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/Commenters |
-| **DepositName** | Deposit Name | String | Name by which the deposit or ore body is known. | LUD | false | false | false | true | false |  | configuration/entityTypes/OreBodyDeposit/attributes/DepositName |
-| **DepositCode** | Deposit Code | String | Internal code that identifies the deposit across systems. | SRC_SYS [GEO,CAD,INTWH] | false | false | false | true | false |  | configuration/entityTypes/OreBodyDeposit/attributes/DepositCode |
-| **PrimaryCommodity** | Primary Commodity | String | Main commodity the deposit is mined for. | LUD | false | false | false | false | true | rdm/lookupTypes/Commodities | configuration/entityTypes/OreBodyDeposit/attributes/PrimaryCommodity |
-| **SecondaryCommodities** | Secondary Commodities | Nested | Additional commodities present in the deposit beyond the PrimaryCommodity. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/OreBodyDeposit/attributes/SecondaryCommodities |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ CommodityCode | Commodity | String | Secondary commodity code from the Commodity lookup. | LUD | false | false | false | false | true | rdm/lookupTypes/Commodities | configuration/entityTypes/OreBodyDeposit/attributes/SecondaryCommodities/attributes/CommodityCode |
-| **ResourceClassification** | Latest Resource Classification | String | Latest resource or reserve classification: measured, indicated, inferred, proved, or probable. | ValueBasedPriority | false | false | false | false | true | rdm/lookupTypes/ResourceReserveClassifications | configuration/entityTypes/OreBodyDeposit/attributes/ResourceClassification |
-| **ReportingCode** | Reporting Code | String | Reporting standard used for the estimate, such as JORC, NI 43-101, SAMREC, or SK-1300. | LUD | false | false | false | false | true | rdm/lookupTypes/ReportingCodes | configuration/entityTypes/OreBodyDeposit/attributes/ReportingCode |
-| **ExternalGeologyKey** | External Geology System Key | String | Pointer to OMF / mine-planning system identity - not geometry. | SRC_SYS [GEO,CAD,INTWH] | false | false | false | true | false |  | configuration/entityTypes/OreBodyDeposit/attributes/ExternalGeologyKey |
-| **Status** | Status | String | Status of the deposit: exploration, active, care and maintenance, or closed. | ValueBasedPriority | false | false | false | false | true | rdm/lookupTypes/DepositStatuses | configuration/entityTypes/OreBodyDeposit/attributes/Status |
-| **DepositType** | Deposit Type | String | Kind of deposit or mining method, such as open pit, underground, placer, laterite, or porphyry. | ValueBasedPriority | false | false | false | false | true | rdm/lookupTypes/DepositTypes | configuration/entityTypes/OreBodyDeposit/attributes/DepositType |
-| **MineralizationStyle** | Mineralization Style | String | Description of the style of mineralization in the deposit. | LUD | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/MineralizationStyle |
-| **GeoLocation** | Centroid Geo Location | Nested | Deposit centroid only - block models stay in geology systems. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/OreBodyDeposit/attributes/GeoLocation |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Latitude | Latitude | String | Latitudinal coordinate of the deposit centroid (decimal degrees, WGS-84) | LUD | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/GeoLocation/attributes/Latitude |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Longitude | Longitude | String | Longitudinal coordinate of the deposit centroid (decimal degrees, WGS-84) | LUD | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/GeoLocation/attributes/Longitude |
-| **DiscoveryDate** | Discovery Date | Date | Date on which the deposit was discovered. | OldestValue | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/DiscoveryDate |
-| **LastEstimateDate** | Last Estimate Date | Date | Date of the most recent resource or reserve estimate. | MaxValue | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/LastEstimateDate |
-| **TonnageEstimate** | Tonnage Estimate | Number | Estimated tonnage of the deposit, expressed in the tonnage unit. | LUD | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/TonnageEstimate |
-| **TonnageUOM** | Tonnage UoM | String | Unit of measure for the tonnage estimate. Uses UN/CEFACT unit codes. | LUD | false | false | false | false | true | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/OreBodyDeposit/attributes/TonnageUOM |
-| **ContainedMetalEstimate** | Contained Metal Estimate | Number | Estimated amount of contained metal, expressed in the contained metal unit. | LUD | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/ContainedMetalEstimate |
-| **ContainedMetalUOM** | Contained Metal UoM | String | Unit of measure for the contained metal estimate. Uses UN/CEFACT unit codes. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/OreBodyDeposit/attributes/ContainedMetalUOM |
-| **Identifiers** | Identifiers | Nested | Identifiers for this record in other systems, such as registry numbers, ERP keys, and internal references. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/OreBodyDeposit/attributes/Identifiers |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Type | Type | String | Scheme of the identifier, such as a registry or ERP identifier scheme. | LUD | false | false | false | false | false | rdm/lookupTypes/IdentifierSchemes | configuration/entityTypes/OreBodyDeposit/attributes/Identifiers/attributes/Type |
-| &nbsp;&nbsp;&nbsp;&nbsp;↳ Value | Value | String | Value of the identifier in its scheme. | LUD | false | false | false | true | false |  | configuration/entityTypes/OreBodyDeposit/attributes/Identifiers/attributes/Value |
-
-
-| Match Rules |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Rule Name** | Type | Scope | Description |  |  |  |  |  |  |  |  |
-| **BaseRule01** | suspect | ALL | BaseRule01: Exact(DepositCode) |  |  |  |  |  |  |  |  |
-| **BaseRule02** | suspect | ALL | BaseRule02: Fuzzy(DepositName); Exact(PrimaryCommodity) |  |  |  |  |  |  |  |  |
-
-
-| DVFs |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Function Name** | Attribute | Action | Validation Event | Message | Expression |  |  |  |  |  |  |
-| **DepositLatitudeRange** | GeoLocation | ERROR | ALL | Deposit Latitude must be between -90 and 90 | inSameAttributeValue(exists(attributes.GeoLocation.value.Latitude.value) and (lt(attributes.GeoLocation.value.Latitude.value, -90) or gt(attributes.GeoLocation.value.Latitude.value, 90))) |  |  |  |  |  |  |
-| **DepositLongitudeRange** | GeoLocation | ERROR | ALL | Deposit Longitude must be between -180 and 180 | inSameAttributeValue(exists(attributes.GeoLocation.value.Longitude.value) and (lt(attributes.GeoLocation.value.Longitude.value, -180) or gt(attributes.GeoLocation.value.Longitude.value, 180))) |  |  |  |  |  |  |
-| **MissingDepositCode** | DepositCode | WARNING | ALL | Deposit Code is required | missing(attributes.DepositCode.value) |  |  |  |  |  |  |
-| **MissingDepositName** | DepositName | WARNING | ALL | Deposit Name is required | missing(attributes.DepositName.value) |  |  |  |  |  |  |
+*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=1724426037&single=true&widget=true&headers=false&chrome=false]*
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -94294,23 +95128,7 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured JV Agreement Has Partner relationship type that comes with SAP Reltio's velocity pack for Mill Products & Mining. Use this relationship type when you want to identify connections between Agreement and Organization entity types.
 
-**JVAgreementHasPartner**
-- **URI:** configuration/relationTypes/JVAgreementHasPartner
-- **Label:** Has Partner (JV Agreement)
-- **Description:** Attach only when Agreement.AgreementType=JV.
-- **Type:** 
-- **Direction:** directed
-- **Implicit:** false
-- **Start Object:** configuration/entityTypes/Agreement
-- **Start Label:** has partner
-- **End Object:** configuration/entityTypes/Organization
-- **End Label:** partner in JV
-
-
-| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **EquityPercentage** | Equity Percentage | Number |  | LUD | false | false | false | false | false |  | configuration/relationTypes/JVAgreementHasPartner/attributes/EquityPercentage |
-| **IsOperator** | Is Operator | Boolean |  | LUD | false | false | false | false | false |  | configuration/relationTypes/JVAgreementHasPartner/attributes/IsOperator |
+*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=1193476128&single=true&widget=true&headers=false&chrome=false]*
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -94715,17 +95533,7 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured Material Lot Supplied By relationship type that comes with SAP Reltio's velocity pack for Mill Products & Mining. Use this relationship type when you want to identify connections between MaterialLot and Supplier entity types.
 
-**MaterialLotSuppliedBySupplier**
-- **URI:** configuration/relationTypes/MaterialLotSuppliedBySupplier
-- **Label:** Material Lot Supplied by
-- **Description:** INPUT lots only - supplier of inbound feedstock/scrap.
-- **Type:** 
-- **Direction:** directed
-- **Implicit:** false
-- **Start Object:** configuration/entityTypes/MaterialLot
-- **Start Label:** supplied by
-- **End Object:** configuration/entityTypes/Supplier
-- **End Label:** supplies input lot
+*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=94996019&single=true&widget=true&headers=false&chrome=false]*
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -95810,32 +96618,7 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured Supplier Hierarchy relationship type that comes with SAP Reltio's velocity pack for Mill Products & Mining. Use this relationship type when you want to identify connections between two Supplier entity types.
 
-**SupplierHierarchy**
-- **URI:** configuration/relationTypes/SupplierHierarchy
-- **Label:** Supplier Hierarchy
-- **Description:** Parent-subsidiary ownership tree between Suppliers (vendor-only groups). Dual-capacity parties link to Organization through SupplierLinkedOrganization.
-- **Type:** 
-- **Direction:** directed
-- **Implicit:** false
-- **Start Object:** configuration/entityTypes/Supplier
-- **Start Label:** is parent to
-- **End Object:** configuration/entityTypes/Supplier
-- **End Label:** is subsidiary of
-
-
-| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **OwnershipPercentage** | Ownership Percentage | Number |  | LUD | false | false | false | false | false |  | configuration/relationTypes/SupplierHierarchy/attributes/OwnershipPercentage |
-| **VotingPercentage** | Voting Percentage | Number |  | LUD | false | false | false | false | false |  | configuration/relationTypes/SupplierHierarchy/attributes/VotingPercentage |
-| **StartDate** | Start Date | Date |  | LUD | false | false | false | false | false |  | configuration/relationTypes/SupplierHierarchy/attributes/StartDate |
-| **EndDate** | End Date | Date |  | LUD | false | false | false | false | false |  | configuration/relationTypes/SupplierHierarchy/attributes/EndDate |
-| **RelationshipType** | Relationship Type | String |  | LUD | false | false | false | false | false | rdm/lookupTypes/OrganizationHierarchyRelationTypes | configuration/relationTypes/SupplierHierarchy/attributes/RelationshipType |
-| **WhollyOwnedSubsidiary** | Wholly Owned Subsidiary | Boolean | Indicates whether or not a parent company is the sole shareholder of the subsidiary | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/WhollyOwnedSubsidiary |
-| **IndirectSubsidiary** | Partly Owned / Indirect Subsidiary | Boolean | Indicates whether or not the parent company partially owns but has a controlling influence over the subsidiary | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/IndirectSubsidiary |
-| **JointVenture** | Joint Venture | Boolean | Indicates whether or not the parent company's interest in the subsidiary is part of a joint venture with a third, partner organziation | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/JointVenture |
-| **InternalDivision** | Internal Division / Operating Unit / Branch | Boolean | An internal unit of a company, not incorporated or a separate legal entity. Usually tends to have many employees | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/InternalDivision |
-| **HoldingUnit** | Holding Unit | Boolean | A business whose voting stock is owned to influence its board, policies, and management | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/HoldingUnit |
-| **NonOperatingEntity** | Non-Operating Entity | Boolean | (Shells) - Legal non-operating entities (displayed at the bottom of its immediate parent's hierarchy) | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/NonOperatingEntity |
+*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=1852625363&single=true&widget=true&headers=false&chrome=false]*
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -95966,17 +96749,7 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured Tenement Granted By Authority relationship type that comes with SAP Reltio's velocity pack for Mill Products & Mining. Use this relationship type when you want to identify connections between Tenement and RegulatoryAuthority entity types.
 
-**TenementGrantedByAuthority**
-- **URI:** configuration/relationTypes/TenementGrantedByAuthority
-- **Label:** Tenement Granted by Authority
-- **Description:** Links a Tenement to the RegulatoryAuthority that granted or administers the mineral title (mines ministry, inspectorate, or cadastre body).
-- **Type:** 
-- **Direction:** directed
-- **Implicit:** false
-- **Start Object:** configuration/entityTypes/Tenement
-- **Start Label:** is granted by
-- **End Object:** configuration/entityTypes/RegulatoryAuthority
-- **End Label:** grants
+*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=1133688988&single=true&widget=true&headers=false&chrome=false]*
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -98559,6 +99332,12 @@ This table identifies the Mill Products & Mining velocity pack validation functi
 ---
 
 # Configurations for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/configurations-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** configurations included in oil & gas velocity pack, preconfigured data quality settings for oil & gas, cleansers match rules and survivorship overview, reltio velocity pack configuration overview, standardize and harmonize oil & gas data, configurations, data quality
 
 
@@ -98573,6 +99352,12 @@ Reltio designed velocity packs to give you a head start. Your industry-specific 
 ---
 
 # Entity types for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** entity types in oil & gas velocity pack, preconfigured entity types for oil & gas, manage entity types in reltio console, view entity type attributes for oil & gas, configure entity types in reltio data modeler, entity types, data modeler
 
 
@@ -98589,6 +99374,12 @@ For general information on these data model building blocks, see [Reltio entity 
 ---
 
 # Relationship types for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** relationship types in oil & gas velocity pack, preconfigured relationship types for oil & gas, connect entities with relationship types in reltio, view relationship type attributes for oil & gas, configure relationship types in reltio data modeler, relationship types, data modeler
 
 
@@ -98596,13 +99387,19 @@ Learn about the Oil & Gas velocity pack prebuilt relationship types.
 
 Relationship types contain metadata properties and attributes that define the connection between two specific entities. Like entity types, relationship types contain attributes. Relationship types have a start object and an end object, and a defined direction in which the relationship works: directed, bidirectional, and unidirectional. Think of these relationship types as nodes in a web of interconnected data that enable you to make best use of the entities in your data model.
 
-For general information on relationship types, see [Reltio relationship types](https://docs.reltio.com/en/reltio/what-reltio-does-at-a-glance/data-unification-and-mdm-at-a-glance/data-unification-and-mdm-in-detail/reltio-information-model/data-model/reltio-object-types/reltio-relationship-types?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). For details on the preconfigured entity types that come with the Oil & Gas velocity pack, see [Entity types for the Oil & Gas velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs#c-vp-oilgas-datamodel-entitytypes). For information on working with the preconfigured relationship types that come with the Oil & Gas velocity pack, see [Preconfigured User Interface for the Oil & Gas velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs#c-vp-oilgas-preconfigured-ui). For information on the preconfigured relationship types that come with the Oil & Gas velocity pack, see the following sections.
+For general information on relationship types, see [Reltio relationship types](https://docs.reltio.com/en/reltio/what-reltio-does-at-a-glance/data-unification-and-mdm-at-a-glance/data-unification-and-mdm-in-detail/reltio-information-model/data-model/reltio-object-types/reltio-relationship-types?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). For details on the preconfigured entity types that come with the Oil & Gas velocity pack, see [Entity types for the Oil & Gas velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). For information on working with the preconfigured relationship types that come with the Oil & Gas velocity pack, see [Preconfigured User Interface for the Oil & Gas velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/preconfigured-user-interface-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). For information on the preconfigured relationship types that come with the Oil & Gas velocity pack, see the following sections.
 
 
 
 ---
 
 # Preconfigured User Interface for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/preconfigured-user-interface-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** preconfigured user interface for oil & gas velocity pack, reltio hub data modeler and ui modeler overview, customize your reltio user experience, get started with the reltio hub, view profiles and dashboards in reltio, hub, data modeler, ui modeler
 
 
@@ -98635,6 +99432,12 @@ View, edit, and extend lookup types referenced by your preconfigured data model.
 ---
 
 # Data model for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** data model for oil & gas velocity pack, entity and relationship types in oil & gas, explore the oil & gas data model in reltio, view the oil & gas entity relationship diagram, configure the oil & gas data model in reltio, data model, entity types, relationship types
 
 
@@ -98644,13 +99447,19 @@ The data model for the Oil & Gas velocity pack provides a predefined set of enti
 
 Reltio designed velocity packs to give you a head start. Your industry-specific pack comes fully configured with the components and rules you will need to realize value in as few as 90 days. If you need to modify it in any way, Reltio Support can help. We do recommend you discuss your configuration changes with Reltio Professional Services or a Reltio partner to ensure they align to the Reltio Way Delivery Methodology.
 
-For details on the preconfigured entity types in the data model for the Oil & Gas velocity pack, see [Entity types for the Oil & Gas velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs#c-vp-oilgas-datamodel-entitytypes).
+For details on the preconfigured entity types in the data model for the Oil & Gas velocity pack, see [Entity types for the Oil & Gas velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 
 
 ---
 
 # Velocity pack for Oil & Gas
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** overview of the oil & gas velocity pack, what's included in the oil & gas velocity pack, reltio velocity pack for the oil & gas industry, jump start oil & gas master data management, get started with the oil & gas velocity pack, velocity pack, oil & gas, master data management
 
 
@@ -98665,6 +99474,12 @@ The velocity pack for Oil & Gas is the Reltio Context Intelligence Platform velo
 ---
 
 # Completion entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/completion-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** completion entity type in oil & gas, master completion data in reltio mdm, configure completion entity type in reltio console, completion match rules and survivorship configuration, oil & gas velocity pack completion attributes, model completion entity type attributes in reltio, ppdm attributes on the completion entity, completion, ppdm, osdu, entity types, survivorship
 
 
@@ -98830,6 +99645,12 @@ This table identifies the properties for the Completion entity type specified in
 ---
 
 # Facility entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/facility-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** facility entity type in oil & gas, master facility data in reltio mdm, configure facility entity type in reltio console, facility match rules and survivorship configuration, oil & gas velocity pack facility attributes, model facility entity type attributes in reltio, osdu attributes on the facility entity, facility, osdu, entity types, survivorship
 
 
@@ -98958,6 +99779,12 @@ This table identifies the properties for the Facility entity type specified in t
 ---
 
 # Facility Group entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/facility-group-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** facility group entity type in oil & gas, master facility group data in reltio mdm, configure facility group entity type in reltio console, facility group match rules and survivorship configuration, oil & gas velocity pack facility group attributes, model facility group entity type attributes in reltio, facility group, entity types, survivorship
 
 
@@ -99000,6 +99827,12 @@ This table identifies the properties for the Facility Group entity type specifie
 ---
 
 # Field entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/field-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** field entity type in oil & gas, master field data in reltio mdm, configure field entity type in reltio console, field match rules and survivorship configuration, oil & gas velocity pack field attributes, model field entity type attributes in reltio, osdu attributes on the field entity, field, osdu, ppdm, entity types, survivorship
 
 
@@ -99074,6 +99907,12 @@ This table identifies the properties for the Field entity type specified in the 
 ---
 
 # Generic Facility entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/generic-facility-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** generic facility entity type in oil & gas, master generic facility data in reltio mdm, configure generic facility entity type in reltio console, generic facility match rules and survivorship configuration, oil & gas velocity pack generic facility attributes, model generic facility entity type attributes in reltio, fpso attributes on the generic facility entity, generic facility, fpso, osdu, entity types, survivorship
 
 
@@ -99208,6 +100047,12 @@ This table identifies the properties for the Generic Facility entity type specif
 ---
 
 # Location entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/location-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** location entity type in oil & gas, master location data in reltio mdm, configure location entity type in reltio console, location match rules and survivorship configuration, oil & gas velocity pack location attributes, model location entity type attributes in reltio, location, entity types, survivorship
 
 
@@ -99332,6 +100177,12 @@ This table identifies the properties for the Location entity type specified in t
 ---
 
 # Management Plant entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/management-plant-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** management plant entity type in oil & gas, master management plant data in reltio mdm, configure management plant entity type in reltio console, management plant match rules and survivorship configuration, oil & gas velocity pack management plant attributes, model management plant entity type attributes in reltio, sap attributes on the management plant entity, management plant, sap, osdu, entity types, survivorship
 
 
@@ -99466,6 +100317,12 @@ This table identifies the properties for the Management Plant entity type specif
 ---
 
 # Organization entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/organization-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** organization entity type in oil & gas, master organization data in reltio mdm, configure organization entity type in reltio console, organization match rules and survivorship configuration, oil & gas velocity pack organization attributes, model organization entity type attributes in reltio, organization, entity types, survivorship
 
 
@@ -99800,6 +100657,12 @@ This table identifies the properties for the Organization entity type specified 
 ---
 
 # Organization Unit entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/organization-unit-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** organization unit entity type in oil & gas, master organization unit data in reltio mdm, configure organization unit entity type in reltio console, organization unit match rules and survivorship configuration, oil & gas velocity pack organization unit attributes, model organization unit entity type attributes in reltio, osdu attributes on the organization unit entity, organization unit, osdu, prodml, entity types, survivorship
 
 
@@ -99890,6 +100753,12 @@ This table identifies the properties for the Organization Unit entity type speci
 ---
 
 # Reporting Unit entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/reporting-unit-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** reporting unit entity type in oil & gas, master reporting unit data in reltio mdm, configure reporting unit entity type in reltio console, reporting unit match rules and survivorship configuration, oil & gas velocity pack reporting unit attributes, model reporting unit entity type attributes in reltio, reporting unit, entity types, survivorship
 
 
@@ -99955,6 +100824,12 @@ This table identifies the properties for the Reporting Unit entity type specifie
 ---
 
 # Reservoir entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/reservoir-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** reservoir entity type in oil & gas, master reservoir data in reltio mdm, configure reservoir entity type in reltio console, reservoir match rules and survivorship configuration, oil & gas velocity pack reservoir attributes, model reservoir entity type attributes in reltio, osdu attributes on the reservoir entity, reservoir, osdu, ppdm, entity types, survivorship
 
 
@@ -100011,6 +100886,12 @@ This table identifies the properties for the Reservoir entity type specified in 
 ---
 
 # Well entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/well-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** well entity type in oil & gas, master well data in reltio mdm, configure well entity type in reltio console, well match rules and survivorship configuration, oil & gas velocity pack well attributes, model well entity type attributes in reltio, ppdm attributes on the well entity, well, ppdm, osdu, entity types, survivorship
 
 
@@ -100153,6 +101034,12 @@ This table identifies the properties for the Well entity type specified in the O
 ---
 
 # Wellbore entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/wellbore-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** wellbore entity type in oil & gas, master wellbore data in reltio mdm, configure wellbore entity type in reltio console, wellbore match rules and survivorship configuration, oil & gas velocity pack wellbore attributes, model wellbore entity type attributes in reltio, ppdm attributes on the wellbore entity, wellbore, ppdm, osdu, entity types, survivorship
 
 
@@ -100306,6 +101193,12 @@ This table identifies the properties for the Wellbore entity type specified in t
 ---
 
 # Wellbore Interval entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/wellbore-interval-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** wellbore interval entity type in oil & gas, master wellbore interval data in reltio mdm, configure wellbore interval entity type in reltio console, wellbore interval match rules and survivorship configuration, oil & gas velocity pack wellbore interval attributes, model wellbore interval entity type attributes in reltio, ppdm attributes on the wellbore interval entity, wellbore interval, ppdm, osdu, entity types, survivorship
 
 
@@ -100446,6 +101339,12 @@ This table identifies the properties for the Wellbore Interval entity type speci
 ---
 
 # Wellbore Segment entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/wellbore-segment-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** wellbore segment entity type in oil & gas, master wellbore segment data in reltio mdm, configure wellbore segment entity type in reltio console, wellbore segment match rules and survivorship configuration, oil & gas velocity pack wellbore segment attributes, model wellbore segment entity type attributes in reltio, ppdm attributes on the wellbore segment entity, wellbore segment, ppdm, entity types, survivorship
 
 
@@ -100587,6 +101486,12 @@ This table identifies the properties for the Wellbore Segment entity type specif
 ---
 
 # Wellhead Stream entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/wellhead-stream-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** wellhead stream entity type in oil & gas, master wellhead stream data in reltio mdm, configure wellhead stream entity type in reltio console, wellhead stream match rules and survivorship configuration, oil & gas velocity pack wellhead stream attributes, model wellhead stream entity type attributes in reltio, ppdm attributes on the wellhead stream entity, wellhead stream, ppdm, witsml, entity types, survivorship
 
 
@@ -100725,6 +101630,12 @@ This table identifies the properties for the Wellhead Stream entity type specifi
 ---
 
 # Well Pad entity type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Entity types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack/well-pad-entity-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** well pad entity type in oil & gas, master well pad data in reltio mdm, configure well pad entity type in reltio console, well pad match rules and survivorship configuration, oil & gas velocity pack well pad attributes, model well pad entity type attributes in reltio, osdu attributes on the well pad entity, well pad, osdu, entity types, survivorship
 
 
@@ -100866,6 +101777,12 @@ This table identifies the properties for the Well Pad entity type specified in t
 ---
 
 # Completion Interval relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/completion-interval-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** completion interval relationship type in oil & gas, oil & gas velocity pack relationship types, configure completion interval relationship in reltio console, model completion interval relationship type attributes in reltio, connect completion and wellbore interval in reltio, completion interval, relationship types, completion, wellbore interval
 
 
@@ -100894,6 +101811,12 @@ This table identifies the preconfigured Completion Interval relationship type th
 ---
 
 # Completion Wellhead Stream relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/completion-wellhead-stream-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** completion wellhead stream relationship type in oil & gas, oil & gas velocity pack relationship types, configure completion wellhead stream relationship in reltio console, model completion wellhead stream relationship type attributes in reltio, connect completion and wellhead stream in reltio, completion wellhead stream, relationship types, completion, wellhead stream
 
 
@@ -100922,6 +101845,12 @@ This table identifies the preconfigured Completion Wellhead Stream relationship 
 ---
 
 # D&B Hierarchy relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/db-hierarchy-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** d& b hierarchy relationship type in oil & gas, oil & gas velocity pack relationship types, configure d& b hierarchy relationship in reltio console, model d& b hierarchy relationship type attributes in reltio, connect two organization entities in reltio, d& b hierarchy, relationship types, organization
 
 
@@ -100950,6 +101879,12 @@ This table identifies the preconfigured D&B Hierarchy relationship type that com
 ---
 
 # Facility Group Membership relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/facility-group-membership-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** facility group membership relationship type in oil & gas, oil & gas velocity pack relationship types, configure facility group membership relationship in reltio console, model facility group membership relationship type attributes in reltio, connect facility and facility group in reltio, facility group membership, relationship types, facility, facility group
 
 
@@ -100978,6 +101913,12 @@ This table identifies the preconfigured Facility Group Membership relationship t
 ---
 
 # Facility Hierarchy relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/facility-hierarchy-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** facility hierarchy relationship type in oil & gas, oil & gas velocity pack relationship types, configure facility hierarchy relationship in reltio console, model facility hierarchy relationship type attributes in reltio, connect two facility entities in reltio, facility hierarchy, relationship types, facility
 
 
@@ -101012,6 +101953,12 @@ This table identifies the preconfigured Facility Hierarchy relationship type tha
 ---
 
 # Facility Organization relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/facility-organization-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** facility organization relationship type in oil & gas, oil & gas velocity pack relationship types, configure facility organization relationship in reltio console, model facility organization relationship type attributes in reltio, connect facility and organization in reltio, facility organization, relationship types, facility, organization
 
 
@@ -101055,6 +102002,12 @@ This table identifies the preconfigured Facility Organization relationship type 
 ---
 
 # Field Facility relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/field-facility-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** field facility relationship type in oil & gas, oil & gas velocity pack relationship types, configure field facility relationship in reltio console, model field facility relationship type attributes in reltio, connect field and facility in reltio, field facility, relationship types, field, facility
 
 
@@ -101083,6 +102036,12 @@ This table identifies the preconfigured Field Facility relationship type that co
 ---
 
 # Field Reservoir relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/field-reservoir-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** field reservoir relationship type in oil & gas, oil & gas velocity pack relationship types, configure field reservoir relationship in reltio console, model field reservoir relationship type attributes in reltio, connect field and reservoir in reltio, field reservoir, relationship types, field, reservoir
 
 
@@ -101111,6 +102070,12 @@ This table identifies the preconfigured Field Reservoir relationship type that c
 ---
 
 # Has Address (Organization) relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/has-address-organization-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** has address ( organization) relationship type in oil & gas, oil & gas velocity pack relationship types, configure has address ( organization) relationship in reltio console, model has address ( organization) relationship type attributes in reltio, connect organization and location in reltio, has address ( organization), relationship types, organization, location
 
 
@@ -101152,6 +102117,12 @@ This table identifies the preconfigured Has Address (Organization) relationship 
 ---
 
 # Organization Affiliation relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/organization-affiliation-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** organization affiliation relationship type in oil & gas, oil & gas velocity pack relationship types, configure organization affiliation relationship in reltio console, model organization affiliation relationship type attributes in reltio, connect two organization entities in reltio, organization affiliation, relationship types, organization
 
 
@@ -101187,6 +102158,12 @@ This table identifies the preconfigured Organization Affiliation relationship ty
 ---
 
 # Organization Hierarchy relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/organization-hierarchy-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** organization hierarchy relationship type in oil & gas, oil & gas velocity pack relationship types, configure organization hierarchy relationship in reltio console, model organization hierarchy relationship type attributes in reltio, connect two organization entities in reltio, organization hierarchy, relationship types, organization
 
 
@@ -101222,6 +102199,12 @@ This table identifies the preconfigured Organization Hierarchy relationship type
 ---
 
 # Facility Accountability relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/facility-accountability-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** facility accountability relationship type in oil & gas, oil & gas velocity pack relationship types, configure facility accountability relationship in reltio console, model facility accountability relationship type attributes in reltio, connect organization unit and facility in reltio, facility accountability, relationship types, organization unit, facility
 
 
@@ -101255,6 +102238,12 @@ This table identifies the preconfigured Facility Accountability relationship typ
 ---
 
 # Field Accountability relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/field-accountability-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** field accountability relationship type in oil & gas, oil & gas velocity pack relationship types, configure field accountability relationship in reltio console, model field accountability relationship type attributes in reltio, connect organization unit and field in reltio, field accountability, relationship types, organization unit, field
 
 
@@ -101283,6 +102272,12 @@ This table identifies the preconfigured Field Accountability relationship type t
 ---
 
 # Business Accountability Hierarchy relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/business-accountability-hierarchy-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** business accountability hierarchy relationship type in oil & gas, oil & gas velocity pack relationship types, configure business accountability hierarchy relationship in reltio console, model business accountability hierarchy relationship type attributes in reltio, connect two organization unit entities in reltio, business accountability hierarchy, relationship types, organization unit
 
 
@@ -101316,6 +102311,12 @@ This table identifies the preconfigured Business Accountability Hierarchy relati
 ---
 
 # Delivery Accountability Hierarchy relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/delivery-accountability-hierarchy-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** delivery accountability hierarchy relationship type in oil & gas, oil & gas velocity pack relationship types, configure delivery accountability hierarchy relationship in reltio console, model delivery accountability hierarchy relationship type attributes in reltio, connect two organization unit entities in reltio, delivery accountability hierarchy, relationship types, organization unit
 
 
@@ -101349,6 +102350,12 @@ This table identifies the preconfigured Delivery Accountability Hierarchy relati
 ---
 
 # Org Unit Legal Entity relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/org-unit-legal-entity-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** org unit legal entity relationship type in oil & gas, oil & gas velocity pack relationship types, configure org unit legal entity relationship in reltio console, model org unit legal entity relationship type attributes in reltio, connect organization unit and organization in reltio, org unit legal entity, relationship types, organization unit, organization
 
 
@@ -101377,6 +102384,12 @@ This table identifies the preconfigured Org Unit Legal Entity relationship type 
 ---
 
 # Reporting Unit Assignment relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/reporting-unit-assignment-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** reporting unit assignment relationship type in oil & gas, oil & gas velocity pack relationship types, configure reporting unit assignment relationship in reltio console, model reporting unit assignment relationship type attributes in reltio, connect organization unit and reporting unit in reltio, reporting unit assignment, relationship types, organization unit, reporting unit
 
 
@@ -101411,6 +102424,12 @@ This table identifies the preconfigured Reporting Unit Assignment relationship t
 ---
 
 # Reporting Unit Hierarchy relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/reporting-unit-hierarchy-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** reporting unit hierarchy relationship type in oil & gas, oil & gas velocity pack relationship types, configure reporting unit hierarchy relationship in reltio console, model reporting unit hierarchy relationship type attributes in reltio, connect two reporting unit entities in reltio, reporting unit hierarchy, relationship types, reporting unit
 
 
@@ -101439,6 +102458,12 @@ This table identifies the preconfigured Reporting Unit Hierarchy relationship ty
 ---
 
 # Reservoir Completion relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/reservoir-completion-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** reservoir completion relationship type in oil & gas, oil & gas velocity pack relationship types, configure reservoir completion relationship in reltio console, model reservoir completion relationship type attributes in reltio, connect reservoir and completion in reltio, reservoir completion, relationship types, reservoir, completion
 
 
@@ -101467,6 +102492,12 @@ This table identifies the preconfigured Reservoir Completion relationship type t
 ---
 
 # Well Wellbore relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/well-wellbore-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** well wellbore relationship type in oil & gas, oil & gas velocity pack relationship types, configure well wellbore relationship in reltio console, model well wellbore relationship type attributes in reltio, connect well and wellbore in reltio, well wellbore, relationship types, well, wellbore
 
 
@@ -101495,6 +102526,12 @@ This table identifies the preconfigured Well Wellbore relationship type that com
 ---
 
 # Well Wellhead Stream relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/well-wellhead-stream-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** well wellhead stream relationship type in oil & gas, oil & gas velocity pack relationship types, configure well wellhead stream relationship in reltio console, model well wellhead stream relationship type attributes in reltio, connect well and wellhead stream in reltio, well wellhead stream, relationship types, well, wellhead stream
 
 
@@ -101523,6 +102560,12 @@ This table identifies the preconfigured Well Wellhead Stream relationship type t
 ---
 
 # Wellbore Interval relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/wellbore-interval-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** wellbore interval relationship type in oil & gas, oil & gas velocity pack relationship types, configure wellbore interval relationship in reltio console, model wellbore interval relationship type attributes in reltio, connect wellbore and wellbore interval in reltio, wellbore interval, relationship types, wellbore
 
 
@@ -101551,6 +102594,12 @@ This table identifies the preconfigured Wellbore Interval relationship type that
 ---
 
 # Wellbore Segment relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/wellbore-segment-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** wellbore segment relationship type in oil & gas, oil & gas velocity pack relationship types, configure wellbore segment relationship in reltio console, model wellbore segment relationship type attributes in reltio, connect wellbore and wellbore segment in reltio, wellbore segment, relationship types, wellbore
 
 
@@ -101579,6 +102628,12 @@ This table identifies the preconfigured Wellbore Segment relationship type that 
 ---
 
 # Wellbore Completion relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/wellbore-completion-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** wellbore completion relationship type in oil & gas, oil & gas velocity pack relationship types, configure wellbore completion relationship in reltio console, model wellbore completion relationship type attributes in reltio, connect wellbore and completion in reltio, wellbore completion, relationship types, wellbore, completion
 
 
@@ -101607,6 +102662,12 @@ This table identifies the preconfigured Wellbore Completion relationship type th
 ---
 
 # Wellbore Sidetrack relationship type for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Data model for the Oil & Gas velocity pack > Relationship types for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/relationship-types-for-the-oil--gas-velocity-pack/wellbore-sidetrack-relationship-type-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** wellbore sidetrack relationship type in oil & gas, oil & gas velocity pack relationship types, configure wellbore sidetrack relationship in reltio console, model wellbore sidetrack relationship type attributes in reltio, connect two wellbore entities in reltio, wellbore sidetrack, relationship types, wellbore
 
 
@@ -101635,6 +102696,12 @@ This table identifies the preconfigured Wellbore Sidetrack relationship type tha
 ---
 
 # Match rules for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Configurations for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/configurations-for-the-oil--gas-velocity-pack/match-rules-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** how to configure match rules in reltio, predefined match rules for oil & gas velocity pack, automatic and suspect match rules in reltio, reduce duplicate records with match rules, exact and fuzzy matching in reltio mdm, match rules, fuzzy matching, exact matching, duplicate detection
 
 
@@ -101825,6 +102892,12 @@ This table identifies the Oil & Gas velocity pack match rules used to master dat
 ---
 
 # Reference data for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Configurations for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/configurations-for-the-oil--gas-velocity-pack/reference-data-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** preconfigured lookup types for oil & gas velocity pack, standardize reference data values in reltio, reltio reference data management overview, rdm lookup types for oil & gas industry, configure lookup types in reltio console, reference data, lookup types, rdm
 
 
@@ -101917,6 +102990,12 @@ The Oil & Gas velocity pack comes with these preconfigured reference data lookup
 ---
 
 # Survivorship groups for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Configurations for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/configurations-for-the-oil--gas-velocity-pack/survivorship-groups-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** how survivorship groups work in reltio, preconfigured survivorship groups for oil & gas velocity pack, define golden record rules in reltio, recency and source system survivorship strategies, configure survivorship rules in reltio console, survivorship, golden record, source priority
 
 
@@ -101924,7 +103003,7 @@ Learn what survivorship groups are preconfigured in entity types for the Oil & G
 
 The data model for the Oil & Gas velocity pack includes survivorship groups for some entity types which help you define the golden record of any object that your business considers important.
 
-For general information on survivorship, see [Survivorship groups](https://docs.reltio.com/en/objectives/resolve-potential-matches/potential-matching-at-a-glance/potential-matching-navigation/design-survivorship-rules/survivorship-groups?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). For details on the preconfigured entity types that come with the Oil & Gas velocity pack, see [Entity types for the Oil & Gas velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs#c-vp-oilgas-datamodel-entitytypes).
+For general information on survivorship, see [Survivorship groups](https://docs.reltio.com/en/objectives/resolve-potential-matches/potential-matching-at-a-glance/potential-matching-navigation/design-survivorship-rules/survivorship-groups?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). For details on the preconfigured entity types that come with the Oil & Gas velocity pack, see [Entity types for the Oil & Gas velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 ## Management Plant entity type survivorship groups
 
@@ -103406,6 +104485,12 @@ This table identifies the Oil & Gas velocity pack default survivorship group for
 ---
 
 # Validation functions for the Oil & Gas velocity pack
+
+> **Section:** Products > Reltio Multidomain Master Data Management (MDM) > Reltio Multidomain Master Data Management (MDM) at a glance > Reltio Multidomain Master Data Management (MDM) reference > Reltio Multidomain Master Data Management (MDM) velocity packs > Velocity pack for Oil & Gas > Configurations for the Oil & Gas velocity pack
+
+
+**Source:** https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/configurations-for-the-oil--gas-velocity-pack/validation-functions-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
 **Keywords:** how to configure validation functions in reltio, preconfigured validation functions for oil & gas velocity pack, improve data quality with validation rules, check data accuracy in reltio mdm, configure validation functions in reltio console, validation functions, data quality, validation rules
 
 
@@ -103413,7 +104498,7 @@ Learn what validation functions are preconfigured in entity types for the Oil & 
 
 The data model for the Oil & Gas velocity pack includes validation functions for some entity types. Use validation functions to ensure data accuracy and improve data quality by checking data ingested into the Reltio platform against a set of validation functions defined for an entity type and then report the correctness of the data.
 
-For general information on validation functions, see [Define Data Validation Functions](https://docs.reltio.com/en/objectives/cleanse-and-verify-data/data-cleansing-at-a-glance/data-cleansing-operation/define-data-validation-functions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). For details on the preconfigured entity types that come with the Oil & Gas velocity pack, see [Entity types for the Oil & Gas velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs#c-vp-oilgas-datamodel-entitytypes).
+For general information on validation functions, see [Define Data Validation Functions](https://docs.reltio.com/en/objectives/cleanse-and-verify-data/data-cleansing-at-a-glance/data-cleansing-operation/define-data-validation-functions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). For details on the preconfigured entity types that come with the Oil & Gas velocity pack, see [Entity types for the Oil & Gas velocity pack](https://docs.reltio.com/en/products/reltio-multidomain-master-data-management-mdm/reltio-multidomain-master-data-management-mdm-at-a-glance/reltio-multidomain-master-data-management-mdm-reference/reltio-multidomain-master-data-management-mdm-velocity-packs/velocity-pack-for-oil--gas/data-model-for-the-oil--gas-velocity-pack/entity-types-for-the-oil--gas-velocity-pack?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 ## Management Plant entity type validation functions
 
@@ -116713,6 +117798,84 @@ To get started, see [Add Unstructured search knowledge bases to a custom agent](
 
 ---
 
+# Unstructured augmentation Usage dashboard
+
+> **Section:** Products > Autonomous agents > Unstructured augmentation overview > Unstructured augmentation billing and credit usage
+
+
+**Source:** https://docs.reltio.com/en/products/autonomous-agents/unstructured-augmentation-overview/unstructured-augmentation-billing-and-credit-usage/unstructured-augmentation-usage-dashboard?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** unstructured augmentation usage dashboard, unstructured augmentation credit consumption, unstructured extraction usage, unstructured search usage, monitor unstructured augmentation credits by tenant
+
+
+Learn about the Unstructured augmentation Usage dashboard and how it shows credit consumption against your contract.
+
+The Usage dashboard in [Unstructured augmentation](https://docs.reltio.com/en/products/autonomous-agents/unstructured-augmentation-overview?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) shows how your organization consumes credits against its contract. It displays the active contract, the shared credit balance, daily consumption, and consumption by tenant.
+
+The following roles use the Usage dashboard:
+
+- 
+
+
+
+For role definitions, see [About roles](https://docs.reltio.com/en/roles/about-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+## Access and data refresh
+
+To open the Usage dashboard, select **Usage** in the left navigation of **Unstructured augmentation**.
+
+*Image: uds-usagedashboard.png* Only users who have the `ROLE_AFU_BILLING_VIEWER` role in the current tenant can access the dashboard. For other users, the **Usage** icon does not appear in the navigation. If they open the page directly, a message states that they are not authorized.
+
+The dashboard data refreshes once a day at 00:00 UTC and includes usage through the end of the previous day. A banner on the page displays this schedule.
+
+For customers who consume credits, the header of the dashboard shows the contract ID, the package, and the contract period. If a value is not available, the dashboard shows `—`.
+
+> **Note:** The SAP BDC view appears automatically for tenants that are set up as SAP BDC tenants. The header shows the **Customer ID**, which is your SAP customer number, and the **SAP model**, which is a label that shows that your organization is on the SAP BDC billing model.
+
+## Shared credit pool
+
+Unstructured augmentation credits come from a credit pool that is shared across all Reltio AI capabilities. The cards at the top of the dashboard show the state of this pool for your contract period.
+
+The following table describes the credit pool cards.
+
+| Card | Description |
+| --- | --- |
+| Total credits | The total number of credits allocated across Reltio AI capabilities. |
+| Total credits used | The total number of credits used across Reltio AI capabilities. |
+| Unstructured credits used | The total number of credits used by Unstructured extraction. |
+| Total credits remaining | The total number of credits remaining across Reltio AI capabilities. |
+
+If a figure is not available, the card shows "—" instead of 0, and the **Unstructured credits used** card displays **Not available yet**.
+
+> **Note:** For the SAP BDC tenants, the dashboard shows usage in Capacity Units instead of credits. It displays the **Pages processed** and **CU consumed** cards.
+
+For more information about how Unstructured augmentation consumes credits, see [Unstructured augmentation billing and credit usage](https://docs.reltio.com/en/products/autonomous-agents/unstructured-augmentation-overview/unstructured-augmentation-billing-and-credit-usage?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+## Daily credits and pages
+
+The **Credits used & pages extracted** chart shows the credits used and the pages extracted for each day of the selected month. Use the month list at the top right of the chart to change the month.
+
+## Usage by tenant
+
+The **Usage by tenant** table breaks down consumption by tenant for the selected month. Use the month list at the top right of the table to change the month. The following table describes the columns.
+
+| Column | Description |
+| --- | --- |
+| Tenant ID | The ID of the tenant. |
+| Tenant type | The purpose of the tenant, for example Test. |
+| Pages extracted | The number of pages extracted for the tenant. |
+| Credits used | The number of credits used by the tenant. |
+
+> **Note:** For the SAP BDC tenants, the **Usage by tenant** table shows the **CU consumed** and **Share %** column.
+
+
+
+To get started, see[View Unstructured augmentation usage and credit balance](https://docs.reltio.com/en/products/autonomous-agents/unstructured-augmentation-overview/unstructured-augmentation-billing-and-credit-usage/view-unstructured-augmentation-usage-and-credit-balance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+
+
+---
+
 # Unstructured augmentation workflow
 
 > **Section:** Products > Autonomous agents > Unstructured augmentation overview
@@ -116908,9 +118071,6 @@ This topic is intended for the following roles:
 - 
 
 
-- 
-
-
 
 For role definitions, see [About roles](https://docs.reltio.com/en/roles/about-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
@@ -117015,16 +118175,17 @@ The following table describes the permissions used across Unstructured augmentat
 
 The following table summarizes the customer-facing roles for Unstructured augmentation.
 
-| Role | Templates | Sources | Pipelines | Batch runs | Knowledge bases |
-| --- | --- | --- | --- | --- | --- |
-| `ROLE_ADMIN_AFU` | Full access | Full access | Full access | Full access | Full access |
-| `ROLE_AFU_DOCAI_ADMIN` | Full access | No access | Full access | Full access | Full access |
-| `ROLE_AFU_TEMPLATE_DESIGNER` | Full access | Read-only | No access | No access | Full access |
-| `ROLE_AFU_PIPELINE_MANAGER` | No access | Read-only | Full access | No access | Read-only |
-| `ROLE_AFU_PIPELINE_OPERATOR` | No access | Read-only | No access | Create, read, update, and execute | Create, read, update, and execute |
-| `ROLE_AFU_SOURCE_MANAGER` | No access | Full access | No access | No access | No access |
-| `ROLE_AFU_PIPELINE_VIEWER` | Read-only | No access | Read-only | Read-only | Read-only |
-| `ROLE_AFU_VIEWER` | Read-only | Read-only | Read-only | Read-only | Read-only |
+| Role | Templates | Sources | Pipelines | Batch runs | Knowledge bases | Usage board |
+| --- | --- | --- | --- | --- | --- | --- |
+| `ROLE_ADMIN_AFU` | Full access | Full access | Full access | Full access | Full access | No access |
+| `ROLE_AFU_DOCAI_ADMIN` | Full access | No access | Full access | Full access | Full access | No access |
+| `ROLE_AFU_TEMPLATE_DESIGNER` | Full access | Read-only | No access | No access | Full access | No access |
+| `ROLE_AFU_PIPELINE_MANAGER` | No access | Read-only | Full access | No access | Read-only | No access |
+| `ROLE_AFU_PIPELINE_OPERATOR` | No access | Read-only | No access | Create, read, update, and execute | Create, read, update, and execute | No access |
+| `ROLE_AFU_SOURCE_MANAGER` | No access | Full access | No access | No access | No access | No access |
+| `ROLE_AFU_PIPELINE_VIEWER` | Read-only | No access | Read-only | Read-only | Read-only | No access |
+| `ROLE_AFU_VIEWER` | Read-only | Read-only | Read-only | Read-only | Read-only | No access |
+| `ROLE_AFU_BILLING_VIEWER` | No access | No access | No access | No access | No access | Read-only |
 
 
 
@@ -117957,6 +119118,58 @@ To confirm that the document was processed successfully, perform the following s
 3. 
 
    Select an extracted entity to view its details in Reltio MDM.
+
+
+
+---
+
+# View Unstructured augmentation usage and credit balance
+
+> **Section:** Products > Autonomous agents > Unstructured augmentation overview > Unstructured augmentation billing and credit usage
+
+
+**Source:** https://docs.reltio.com/en/products/autonomous-agents/unstructured-augmentation-overview/unstructured-augmentation-billing-and-credit-usage/view-unstructured-augmentation-usage-and-credit-balance?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** view unstructured augmentation usage, unstructured augmentation credit balance, check remaining unstructured augmentation credits, unstructured extraction usage by tenant, unstructured search credit consumption
+
+
+Learn how to view Unstructured augmentation usage and credit balance.
+
+The [Usage dashboard](https://docs.reltio.com/en/products/autonomous-agents/unstructured-augmentation-overview/unstructured-augmentation-billing-and-credit-usage/unstructured-augmentation-usage-dashboard?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) in [Unstructured augmentation](https://docs.reltio.com/en/products/autonomous-agents/unstructured-augmentation-overview?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) shows how your organization consumes credits against its contract. You can check the shared credit balance across Reltio AI capabilities, and the daily and tenant-level consumption for Unstructured augmentation.
+
+The following roles can view Unstructured augmentation usage and credit balance:
+
+- 
+
+
+
+For role definitions, see [About roles](https://docs.reltio.com/en/roles/about-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+**Prerequisites**
+
+Before you begin, confirm the following requirement:
+
+- 
+
+  You must have the `ROLE_AFU_BILLING_VIEWER` role assigned.
+
+
+To view Unstructured augmentation usage and credit balance
+
+1. In the left navigation of Unstructured augmentation, select **Usage**.
+   *Image: uds-usagedashboard.png*
+   The **Usage dashboard** page opens. The header shows the contract ID, the package, and the contract period.
+2. Review the credit balance in the cards at the top of the dashboard.
+   The **Total credits**, **Total credits used**, and **Total credits remaining** cards show the shared credit pool across all Reltio AI products. The **Unstructured credits used** card shows the credits used by Unstructured extraction.
+3. In the **Credits used & pages extracted** chart, review the daily credits used and pages extracted.
+   To view a different month, select the month list at the top right of the chart, and then select a month.
+4. In the **Usage by tenant** table, review the credits used and pages extracted for each tenant.
+   To view a different month, select the month list at the top right of the table, and then select a month.
+   > **Note:** If your organization is an SAP BDC customer, the dashboard shows usage in Capacity Units instead of credits. The header displays the **Customer ID** and the **SAP model**. The cards show **Pages processed** and **CU consumed**. The chart is named **CU consumed & pages extracted**. The **Usage by tenant** table shows the **CU consumed** and **Share %** columns.
+
+**Result**
+
+The **Usage dashboard** shows the credit balance for your contract and the Unstructured extraction credit consumption for the selected month, by tenant. The data includes usage through the end of the previous day.
 
 
 
@@ -145251,7 +146464,7 @@ POST https://{environment}.reltio.com/reltio/api/{tenantId}/entities
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `returnObjects` | boolean | No | Whether the response contains created entities: true (default) or false. |
-| `options` | array(string) | No | A comma-separated list of options that control how the API processes the request and what it returns in the response:   - `ovOnly`: return only attribute values that have the `ov=true` flag. - `nonOvOnly`: return only attribute values that have the `ov=false` flag.    If a nested or reference attribute value has `ov=true` while its sub attributes have `ov=false`, then these sub attributes are not returned in the response. - `preserveHidden`: Whether to create a data change request (DCR) to delete hidden attributes if they are not specified in the request. -     `preserveURIs`: Whether to include in the respone URIs for an entity or attribute values specified in the request. -     `sendHidden`: Whether to return hidden attributes in the response: true or false (default). -     `partialOverride`: Whether nested attributes values are to be added or overwritten. If this parameter is set to `true`, nested attribute values are appended to existing values. If set to `false`, the values are overwritten. -     `skipOutdatedUpdates`: Controls whether Reltio skips outdated crosswalk updates. Disabled by default. When enabled, Reltio skips crosswalk updates whose explicit `updateDate` is older than the stored date or the date processed earlier in the same request. Other crosswalk updates apply as usual. If all data-provider crosswalks are outdated, Reltio skips the entire entity, including updates to referenced objects, and doesn't perform merge by crosswalks.     > **Note:** To enable this behavior for an individual request, specify `options=skipOutdatedUpdates`. To enable it by default at the tenant level, submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). |
+| `options` | array(string) | No | A comma-separated list of options that control how the API processes the request and what it returns in the response:   - `ovOnly`: return only attribute values that have the `ov=true` flag. - `nonOvOnly`: return only attribute values that have the `ov=false` flag.    If a nested or reference attribute value has `ov=true` while its sub attributes have `ov=false`, then these sub attributes are not returned in the response. - `preserveHidden`: Whether to create a data change request (DCR) to delete hidden attributes if they are not specified in the request. -     `preserveURIs`: Whether to include in the respone URIs for an entity or attribute values specified in the request. -     `sendHidden`: Whether to return hidden attributes in the response: true or false (default). -     `partialOverride`: Whether nested attributes values are to be added or overwritten. If this parameter is set to `true`, nested attribute values are appended to existing values. If set to `false`, the values are overwritten. -     `skipOutdatedUpdates`: Controls whether Reltio skips outdated crosswalk updates. Disabled by default. When enabled, Reltio skips crosswalk updates whose explicit `updateDate` is older than the stored date of that crosswalk or the date of the same crosswalk processed earlier in the same request. Other crosswalk updates apply as usual. If all data-provider crosswalks are outdated, Reltio skips the entire entity, including updates to referenced objects, and doesn't perform merge by crosswalks. To enable it for an individual request, specify `options=skipOutdatedUpdates`. To enable it by default at the tenant level, submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). |
 | `executeLCA` | boolean | No | Whether to trigger all Lifecycle Actions during this request: true (default) or false. For more information, see topic [LCA Framework](https://docs.reltio.com/en/developer-resources/about-developer-resources/developer-resources-at-a-glance/customize-data-tasks-with-lcas/lca-framework?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). **Note:** During dataload, for an asynchronous incremental match thread, the LCA is called regardless of the setting of this `executeLCA` parameter. |
 | `returnUriOnly` | Boolean | No | When set to `true`, the response includes only the URIs of the processed entities or relations, instead of the full object payloads. Use this option to reduce response size and improve performance in high-volume or bulk operations. |
 
@@ -145278,7 +146491,7 @@ The API endpoint returns a response in JSON format. The response contents depend
 
 | Data returned | Type | Description |
 | --- | --- | --- |
-| Created entities | array | Results for each entity in the request:  - `index` (required): An index of an entity object in the JSON array of entities that was created. - `object` (if the `returnObjects` query parameter in the request wasn't set to false): Complete details of the entity object created:.    > **Note:** By default, hidden attributes aren't returned unless you set the `options=ov` parameter to false in the request.    The API generates some properties, such as the URI, when it creates the entity object.   - uri   - type   - tags   - createdBy   - createdTime   - updatedBy   - updatedTime   - isFavorite   - analyticsAttributes   - label   - secondaryLabel   - crosswalks   - attributes - `successful`: Whether the request for this entity is successful:   - `true`: Successful   - `false`: Not successful. In this case, when the entity can't be created, the response contains details of the issue:  - `errors`:   - `warning`: if object is created but there were some problems.   - `status`: result of operation; possible values are `OK` or `failed`. - `skipped`: Returns `OUTDATED` if Reltio skips the entire entity because all its data-provider crosswalks are outdated. - `skippedCrosswalks`: An array of objects containing the identifier (`crosswalk`) and scope (`object`, `refEntity`, or `refRelation`) of each skipped crosswalk. Returned for both partial and complete skips. |
+| Created entities | array | Results for each entity in the request:  - `index` (required): An index of an entity object in the JSON array of entities that was created. - `object` (if the `returnObjects` query parameter in the request wasn't set to false): Complete details of the entity object created:.    > **Note:** By default, hidden attributes aren't returned unless you set the `options=ov` parameter to false in the request.    The API generates some properties, such as the URI, when it creates the entity object.   - uri   - type   - tags   - createdBy   - createdTime   - updatedBy   - updatedTime   - isFavorite   - analyticsAttributes   - label   - secondaryLabel   - crosswalks   - attributes - `successful`: Whether the request for this entity is successful:   - `true`: Successful   - `false`: Not successful. In this case, when the entity can't be created, the response contains details of the issue:  - `errors`:   - `warning`: if object is created but there were some problems.   - `status`: result of operation; possible values are `OK` or `failed`. - `skipped`: Returns `OUTDATED` if Reltio skips the entire entity because all its data-provider crosswalks are outdated. The response remains successful. - `skippedCrosswalks`: An array of objects containing the identifier (`crosswalk`) and scope (`object`, `refEntity`, or `refRelation`) of each skipped crosswalk. Returned for both partial and complete skips. |
 
 ## Examples
 
@@ -153167,7 +154380,7 @@ POST /services/reltio/api/{tenantId}/entities/
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `returnObjects` | boolean | No | Whether the response contains updated entities: true (default) or false. |
-| `options` | array(string) | No | A comma-separated list of options that control how the API processes the request and what it returns in the response:   - `ovOnly`: Return only attribute values that have `ov=true` flag. - `nonOvOnly`: Return only attribute values that have `ov=false` flag.    If a nested or reference attribute value has `ov=true` while its sub attributes have `ov=false`, then these sub attributes are not returned in the response. -     `partialOverride` Whether to overwrite an existing entity with the attributes specified in the update request: true or false (default). No other attributes are affected. - `preserveHidden`: Whether to create a data change request (DCR) to delete hidden attributes if they are not specified in the request. - `preserveURIs`: Include in the respone URIs for an entity or attribute values specified in the update request. - `sendHidden`: Whether to return hidden attributes in the response: true or false (default). - `updateAttributeUpdateDates`: Whether to overwrite the date in the crosswalks `singleAttributeUpdateDates` property for updated attributes when a match with an existing entity is found: true or false (default). -     `skipOutdatedUpdates`: Controls whether Reltio skips outdated crosswalk updates. Disabled by default. When enabled, Reltio skips crosswalk updates whose explicit `updateDate` is older than the stored date or the date processed earlier in the same request. Other crosswalk updates apply as usual. If all data-provider crosswalks are outdated, Reltio skips the entire entity, including updates to referenced objects, and doesn't perform merge by crosswalks.     > **Note:** To enable this behavior for an individual request, specify `options=skipOutdatedUpdates`. To enable it by default at the tenant level, submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).  For more information on the effect of update date parameters on a crosswalk's `updateDate` property, see topic [Attribute and Crosswalk Update Dates](https://docs.reltio.com/en/developer-resources/entity-management-apis/entity-management-apis-at-a-glance/entities-api/update-entities/attribute-and-crosswalk-update-dates?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). |
+| `options` | array(string) | No | A comma-separated list of options that control how the API processes the request and what it returns in the response:   - `ovOnly`: Return only attribute values that have `ov=true` flag. - `nonOvOnly`: Return only attribute values that have `ov=false` flag.    If a nested or reference attribute value has `ov=true` while its sub attributes have `ov=false`, then these sub attributes are not returned in the response. -     `partialOverride` Whether to overwrite an existing entity with the attributes specified in the update request: true or false (default). No other attributes are affected. - `preserveHidden`: Whether to create a data change request (DCR) to delete hidden attributes if they are not specified in the request. - `preserveURIs`: Include in the respone URIs for an entity or attribute values specified in the update request. - `sendHidden`: Whether to return hidden attributes in the response: true or false (default). - `updateAttributeUpdateDates`: Whether to overwrite the date in the crosswalks `singleAttributeUpdateDates` property for updated attributes when a match with an existing entity is found: true or false (default). -     `skipOutdatedUpdates`: Controls whether Reltio skips outdated crosswalk updates. Disabled by default. When enabled, Reltio skips crosswalk updates whose explicit `updateDate` is older than the stored date of that crosswalk or the date of the same crosswalk processed earlier in the same request. Other crosswalk updates apply as usual. If all data-provider crosswalks are outdated, Reltio skips the entire entity, including updates to referenced objects, and does not perform merge by crosswalks. Controls whether Reltio skips outdated crosswalk updates. Disabled by default. To enable it for an individual request, specify `options=skipOutdatedUpdates`. To enable it by default at the tenant level, submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).     > **Note:** To enable this behavior for an individual request, specify `options=skipOutdatedUpdates`. To enable it by default at the tenant level, submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).  For more information on the effect of update date parameters on a crosswalk's `updateDate` property, see topic [Attribute and Crosswalk Update Dates](https://docs.reltio.com/en/developer-resources/entity-management-apis/entity-management-apis-at-a-glance/entities-api/update-entities/attribute-and-crosswalk-update-dates?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). |
 | `executeLCA` | boolean | No | Whether to trigger the specified Lifecycle Actions during this request: true (default) or false. For more information, see topic [LCA Framework](https://docs.reltio.com/en/developer-resources/about-developer-resources/developer-resources-at-a-glance/customize-data-tasks-with-lcas/lca-framework?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)..**Note:** During dataload, for an asynchronous incremental match thread, the LCA is called regardless of the setting of this `executeLCA` |
 | `returnUriOnly` | Boolean | No | When set to `true`, the response includes only the URIs of the processed entities or relations, instead of the full object payloads. Use this option to reduce response size and improve performance in high-volume or bulk operations. |
 
@@ -153194,7 +154407,7 @@ The API endpoint returns a response in JSON format. The response contents depend
 
 | Data returned | Type | Description |
 | --- | --- | --- |
-| Created entities | array | Results for each entity in the request:  - `index` (required): An index of an entity object in the JSON array of entities that was updated. - `object` (if the `returnObjects` query parameter in the request wasn't set to false): Complete details of the entity object created:.    > **Note:** By default, hidden attributes aren't returned unless you set the `options=ov` parameter to false in the request.   - uri   - type   - tags   - createdBy   - createdTime   - updatedBy   - updatedTime   - isFavorite   - analyticsAttributes   - label   - secondaryLabel   - crosswalks   - attributes - `successful`: Whether the request for this entity is successful:   - `true`: Successful   - `false`: Not successful. In this case, when the entity can't be created, the response contains details of the issue:  - `errors`:   - `warning`: The object was created, but there were some problems.   - `status`: The result of operation; possible values are `OK` or `failed`. - `skipped`: Returns `OUTDATED` if Reltio skips the entire entity because all its data-provider crosswalks are outdated. - `skippedCrosswalks`: An array of objects containing the identifier (`crosswalk`) and scope (`object`, `refEntity`, or `refRelation`) of each skipped crosswalk. Returned for both partial and complete skips. |
+| Created entities | array | Results for each entity in the request:  - `index` (required): An index of an entity object in the JSON array of entities that was updated. - `object` (if the `returnObjects` query parameter in the request wasn't set to false): Complete details of the entity object created:.    > **Note:** By default, hidden attributes are not returned unless you set the `options=ov` parameter to false in the request.   - uri   - type   - tags   - createdBy   - createdTime   - updatedBy   - updatedTime   - isFavorite   - analyticsAttributes   - label   - secondaryLabel   - crosswalks   - attributes - `successful`: Whether the request for this entity is successful:   - `true`: Successful   - `false`: Not successful. In this case, when the entity cannot be created, the response contains details of the issue:  - `errors`:   - `warning`: The object was created, but there were some problems.   - `status`: The result of operation; possible values are `OK` or `failed`. - `skipped`: Returns `OUTDATED` if Reltio skips the entire entity because all its data-provider crosswalks are outdated. The response remains successful. - `skippedCrosswalks`: An array of objects containing the identifier (`crosswalk`) and scope (`object`, `refEntity`, or `refRelation`) of each skipped crosswalk. Returned for both partial and complete skips. |
 
 ## Examples
 
@@ -153308,9 +154521,7 @@ Manage the value in `updateDate` crosswalk attribute for partial overrides with 
 
 > **Note:** The `Entities API` considers the value of the **updateAttributeUpdateDatesOnActualChanges** option only if you don't include the `updateDate` attribute in the request.
 
-Use the `skipOutdatedUpdates` option to skip outdated crosswalk updates. Disabled by default. When enabled, Reltio skips crosswalk updates whose explicit `updateDate` is older than the stored date or the date processed earlier in the same request. Updates with the same date or without an explicit date aren't skipped by this option. Other crosswalk updates apply as usual. If all data-provider crosswalks are outdated, Reltio skips the entire entity, including updates to referenced objects, and doesn't perform merge by crosswalks.
-
-> **Note:** To enable this behavior for an individual request, specify `options=skipOutdatedUpdates`. To enable it by default at the tenant level, submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+Use the `skipOutdatedUpdates` option to skip outdated crosswalk updates. Disabled by default. When enabled, Reltio skips crosswalk updates whose explicit `updateDate` is older than the stored date or the date of the same crosswalk processed earlier in the same request. Updates with the same date as the stored date or without an explicit date are not skipped by this option. Other crosswalk updates apply as usual. If all data-provider crosswalks are outdated, Reltio skips the entire entity, including updates to referenced objects, and doesn't perform merge by crosswalks.To enable this behavior for an individual request, specify `options=skipOutdatedUpdates`. To enable it by default at the tenant level, submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 The following scenarios describe date handling for updates that aren't skipped. With `skipOutdatedUpdates` enabled, outdated crosswalk updates don't change the stored attribute or crosswalk update dates.
 
@@ -202554,7 +203765,7 @@ These parameters control how references, crosswalks, and lookup values behave ac
 | `Address cleanser process` | Defines which address cleanse process (for example, CASS or SERP) is used. | String | License-dependent |
 | `dataProtectionTaskTimeWaitThreshold` | Maximum number of days a data protection task waits before processing. | Integer | 7 |
 | `updateAttributeUpdateDatesOnActualChanges` | Updates attribute updatedDate only when the underlying value changes. | Boolean | true |
-| `skipOutdatedUpdates` | Controls whether Reltio skips outdated crosswalk updates during entity and relation create and update requests and data loads. When set to `true`, Reltio skips crosswalk updates whose explicit , Reltio skips crosswalk updates whose explicit `updateDate` is older than the stored date or the date processed earlier in the same request. Other crosswalk updates apply as usual. is older than the stored date or the date processed earlier in the same request. Other crosswalk updates apply as usual. **Note:** To enable this parameter, submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). | Boolean | false |
+| `skipOutdatedUpdates` | Controls whether Reltio skips outdated crosswalk updates during requests that create or update entities and relationships, and during data loads.. When set to `true`, Reltio skips crosswalk updates whose explicit `updateDate` is older than the stored date or the date of the same crosswalk processed earlier in the same request. Other crosswalk updates apply as usual. To enable this parameter, submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). | Boolean | false |
 | `alwaysFillStartEndObjectCrosswalks` | Ensures both start and end object crosswalks are always populated when creating relations. | Boolean | false |
 | `connectRelationsToDefaultCrosswalk` | Uses the tenant's default crosswalk as start/end crosswalk when relations are created using URIs. | Boolean | true |
 
@@ -203810,7 +205021,7 @@ You can manage these attribute values using partial update operations. The suppo
 - `UPDATE` – modifies the attributes of an existing custom attribute
 - `DELETE` – removes an existing custom attribute.
 
-Each operation targets an attribute by its name and updates its value accordingly. You can include multiple custom operations in a single request payload.
+Each operation targets an attribute by its name and updates its value accordingly. You can include multiple custom operations in a single request payload. For more information, see [Custom attributes for lookup types](https://docs.reltio.com/en/applications/rdm/rdm-at-a-glance/rdm-operation/custom-attributes-for-lookup-types?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 ## INSERT - Add a new custom attribute
 
@@ -205177,6 +206388,90 @@ This targeted UPDATE changes the entry's code from "`US` " to "`USA` " and its v
 
 ---
 
+# Canonical values in RDM lookups API responses
+
+> **Section:** Developer resources > Reference Data Management APIs > Reference Data Management APIs at a glance > RDM API
+
+
+**Source:** https://docs.reltio.com/en/developer-resources/reference-data-management-apis/reference-data-management-apis-at-a-glance/rdm-api/canonical-values-in-rdm-lookups-api-responses?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** canonical value in lookup API responses, RDM lookup root-level value field, lookup sourceMappings canonicalValue
+
+
+Learn about canonical values in RDM lookups API responses.
+
+In Reference Data Management (RDM), a lookup has a canonical code and can include source values in the `sourceMappings` array. The canonical value is the source value marked with `canonicalValue` set to `true`.
+
+Lookup API responses can include that canonical value in a top-level `value` field, at the same level as the canonical code. You can read the canonical value directly, without searching the `sourceMappings` array.
+
+By default, RDM does not return the top-level value field. To enable it for your RDM tenant, contact [Customer Support](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+## Example response
+
+When lookup responses include the top-level canonical value, that value appears at the same level as the canonical code. The following example shows the relevant fields of a lookup response:
+
+```
+
+{
+  "code": "002",
+  "value": "My Second Value",
+  "sourceMappings": [
+    {
+      "source": "Reltio",
+      "values": [
+        {
+          "code": "002",
+          "value": "My Second Value",
+          "canonicalValue": true
+        }
+      ]
+    }
+  ]
+}
+```
+
+In this example:
+
+- `code` contains the canonical code, `002`.
+- The top-level `value` contains the canonical value, `My Second Value`. You can read it without searching `sourceMappings`.
+- `sourceMappings` still contains `My Second Value`, with `canonicalValue` set to `true`.
+
+## Canonical value behavior
+
+When you create a lookup that has one source value, and you do not mark that source value as canonical, RDM marks that source value as canonical and returns that source value in the top-level `value` field.
+
+The `sourceMappings` structure stays the same. You still set the canonical value in `sourceMappings` when you create or update a lookup. When the canonical source value changes, the top-level `value` field in RDM lookups API responses contains the updated value.
+
+RDM does not save a value sent in the top-level `value` field of a create or update request. That field does not change the stored lookup data.
+
+If a lookup does not have a canonical source value, the top-level value field contains the canonical code. The top-level value field is not translated; translations stay in the localizations array.
+
+If an integration calls the RDM lookups API and rejects unknown fields in responses, update the integration to accept the top-level `value` field before it is enabled for your RDM tenant.
+
+## Supported endpoints
+
+The top-level value field appears in lookup objects returned by the endpoints in the following table. The field also appears in lookup objects within lists, cursor pages, and operation results.
+
+| Method | Endpoint |
+| --- | --- |
+| GET | `/lookups/{tenantId}` |
+| GET | `/lookups/{tenantId}/{type}` |
+| GET | `/lookups/{tenantId}/{type}/{code}` |
+| POST | `/lookups/{tenantId}/_byUris` |
+| POST | `/lookups/{tenantId}/_scan` |
+| POST | `/lookups/{tenantId}/_dbscan` |
+| POST | `/lookups/{tenantId}/{type}/_dbscan` |
+| POST | `/lookups/{tenantId}` |
+| POST | `/lookups/{tenantId}/{type}` |
+| POST | `/lookups/{tenantId}/_update` |
+| PUT | `/lookups/{tenantId}/{type}/{code}` |
+
+Request and response details for the endpoints in this table are documented in the [RDM Lookups API](https://docs.reltio.com/en/developer-resources/reference-data-management-apis/reference-data-management-apis-at-a-glance/rdm-api/rdm-lookups-api?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+
+
+---
+
 # RDM Task API
 
 > **Section:** Developer resources > Reference Data Management APIs > Reference Data Management APIs at a glance > RDM API
@@ -205822,6 +207117,8 @@ Authorization: Bearer {{token}}
 Learn about using the RDM Lookups API to create, update, and manage lookup codes, source mappings, and localized values.
 
 The RDM Lookups API allows you to create lookup types that are consistent across industries and applications. You can also list lookup codes by tenant and URIs, scan the database, update and delete Lookup codes, get lookup codes by applying search filters or facet search, and scan the database with filters. Only ROLE_ADMIN_TENANT_{{tenant}} or ROLE_ADMIN_CUSTOMER_{{Customer}} or ROLE_RDM_EDIT has access to these APIs.
+
+Lookup objects returned by the RDM Lookups API can include each lookup's canonical value in a top-level `value` field, alongside its code. For more information, see [Canonical values in RDM lookups API responses](https://docs.reltio.com/en/developer-resources/reference-data-management-apis/reference-data-management-apis-at-a-glance/rdm-api/canonical-values-in-rdm-lookups-api-responses?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
 
 > **Note:** In RDM, each lookup code must contain fewer than 500 characters. If a code exceeds this limit, it isn't displayed in the UI and may not process correctly.
 
@@ -213628,7 +214925,7 @@ POST {TenantURL}/relations
 | Headers | `Authorization` | Yes | Information about authentication access token in format "Bearer `<accessToken>` " (see details in [Authentication API](https://docs.reltio.com/en/developer-resources/system-administration-apis/system-administration-apis-at-a-glance/authentication-api?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)). |
 | Headers | `Content-Type` | Yes | Must be "`Content-Type: application/json` ". |
 | Query | `returnObjects` | No | Specifies if response must contain created objects. Default is `false`. |
-| Query | `options` | No | A comma-separated list of options that control how the API processes the request and what it returns in the response:   - `sendHidden` - disabled by default, a relation's JSON in response will contain hidden attributes if this option is enabled. - `partialOverride` - disabled by default. If there was a relation override when a match with an existing relation is found, only attributes that are provided in a request will be updated if this option is enabled, all other attributes won’t be affected. - `updateAttributeUpdateDates` - disabled by default. If there was a relation override when a match with an existing entity is found, "`singleAttributeUpdateDates` " property of crosswalks will be updated for changed and new attributes if this option is present. - `rejectRelationsToInactiveObjects` - disabled by default. When this option is used, a relationship isn’t created if the start, or end object of the relationship is inactive. -     `partialOverride`: Whether nested attributes values are to be added or overwritten. If this parameter is set to `true`, nested attribute values are appended to existing values. If set to `false`, the values are overwritten. -     `skipOutdatedUpdates`: Controls whether Reltio skips outdated crosswalk updates. Disabled by default. When enabled, Reltio skips crosswalk updates whose explicit `updateDate` is older than the stored date or the date processed earlier in the same request. Other crosswalk updates apply as usual. If all data-provider crosswalks are outdated, Reltio skips the entire relation, including updates to referenced objects, and retains the existing relation endpoints.     > **Note:** To enable this behavior for an individual request, specify `options=skipOutdatedUpdates`. To enable it by default at the tenant level, submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). |
+| Query | `options` | No | A comma-separated list of options that control how the API processes the request and what it returns in the response:   - `sendHidden` - disabled by default, a relation's JSON in response will contain hidden attributes if this option is enabled. - `partialOverride` - disabled by default. If there was a relation override when a match with an existing relation is found, only attributes that are provided in a request will be updated if this option is enabled, all other attributes won’t be affected. - `updateAttributeUpdateDates` - disabled by default. If there was a relation override when a match with an existing entity is found, "`singleAttributeUpdateDates` " property of crosswalks will be updated for changed and new attributes if this option is present. - `rejectRelationsToInactiveObjects` - disabled by default. When this option is used, a relationship isn’t created if the start, or end object of the relationship is inactive. -     `partialOverride`: Whether nested attributes values are to be added or overwritten. If this parameter is set to `true`, nested attribute values are appended to existing values. If set to `false`, the values are overwritten. -     `skipOutdatedUpdates`: Controls whether Reltio skips outdated crosswalk updates. Disabled by default. When enabled, Reltio skips crosswalk updates whose explicit `updateDate` is older than the stored date of that crosswalk or the date of the same crosswalk processed earlier in the same request. Other crosswalk updates apply as usual. If all data-provider crosswalks are outdated, Reltio skips the entire relation, including updates to referenced objects, and retains the existing relation endpoints. To enable it for an individual request, specify `options=skipOutdatedUpdates`. To enable it by default at the tenant level, submit a [support request](https://docs.reltio.com/en/reltio/whats-in-the-box-at-a-glance/technical-assistance-at-a-glance/technical-assistance-operations/get-help-in-support-portal?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). |
 | Query | `alwaysCreateDCR` | No | A new DCR is created with new relation changes.  See also:[About Data Change Request](https://docs.reltio.com/en/objectives/manage-workflow-tasks/workflow-management-at-a-glance/workflow-management-operation/about-data-change-request?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). |
 | Query |  | Yes | JSON Array with objects representing relations to be created. Each object must have a "type" property but won’t have "`URI` ", "`createdBy` ", "`createdTime` ", "label", "`updatedTime` " properties (they’ll be provided/generated by a Reltio API). A request for create relationship contains the "crosswalks" property. If in relation `startObject` or `endObject` is described by a crosswalk, it must contain the "`crosswalks` " section defining the referencing entity crosswalk. This section must contain "type", "value" properties and optionally "`sourceTable` ". |
 | Body |  | Yes | JSON Array with objects representing relations to be created. Each object must have a "type" property but won’t have "`URI` ", "`createdBy` ", "`createdTime` ", "label", "`updatedTime` " properties (they’ll be provided/generated by a Reltio API). A request for create relationship contains the "crosswalks" property. If in relation `startObject` or `endObject` is described by a crosswalk, it must contain the "`crosswalks` " section defining the referencing entity crosswalk. This section must contain "type", "value" properties and optionally "`sourceTable` ". |
@@ -213644,7 +214941,7 @@ Array with results for each element of a request. Each result will have the foll
 
 - `warning` - if an object is created but there were some problems.
 - `status` - result of an operation; possible values are "`OK` " or "`failed` "
-- `skipped`: Returns `OUTDATED` if Reltio skips the entire relation because all its data-provider crosswalks are outdated.
+- `skipped`: Returns `OUTDATED` if Reltio skips the entire relation because all its data-provider crosswalks are outdated. The response remains successful.
 - `skippedCrosswalks`: An array of objects containing the identifier (`crosswalk`) and scope (`object`, `refEntity`, or `refRelation`) of each skipped crosswalk. Returned for both partial and complete skips.
 
 **Example 1: Describe startObject and endObject by objectURI****Request: Add Relationship**
@@ -293727,6 +295024,94 @@ The Reltio Context Intelligence Platform is organized around three components: p
 
 ---
 
+# Custom attributes for lookup types
+
+> **Section:** Applications > RDM > RDM at a glance > RDM operation
+
+
+**Source:** https://docs.reltio.com/en/applications/rdm/rdm-at-a-glance/rdm-operation/custom-attributes-for-lookup-types?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** custom attributes in rdm, rdm lookup type attributes, define custom attribute rdm tenant configuration, rdm attribute required and hide flags, extend lookup definitions with metadata, insert update delete rdm attributes, canonical row attribute values, reference data management, lookup types, custom attributes
+
+
+Learn about custom attributes in RDM lookup types.
+
+Custom attributes store extra information about each canonical value in Reference Data Management (RDM). You add the attribute to the lookup type once. Each canonical value then holds its own information for that attribute.
+
+You can define any number of custom attributes on one lookup type. RDM does not set a limit.
+
+For a Country lookup type, that information can be the country's capital, population, continent, or currency. It is separate from the canonical value and its code.
+
+The following roles can define custom attributes on a lookup type and set their values on a canonical value in RDM:
+
+- [ROLE_RDM_EDIT](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/resource-specific-roles/role_rdm_edit-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+- [ROLE_ADMIN_TENANT](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/critical-high-privilege-roles/role_admin_tenant-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+
+## How custom attributes work
+
+A custom attribute belongs to a [lookup type](https://docs.reltio.com/en/applications/rdm/rdm-at-a-glance/rdm-operation/lookups-and-canonical-values?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs) and holds a separate value for each canonical row within that type. For example, a Country lookup type can define Population and Capital as custom attributes, with each country's canonical row holding its own value for each one.
+
+Before a custom attribute can be edited on a canonical value in the RDM UI, it must be defined for that lookup type. You define custom attributes at the tenant level, through the RDM tenant configuration API, or in the RDM UI when you edit the lookup type.To see which custom attributes are already defined for a lookup type, use the [RDM Service Configuration API](https://docs.reltio.com/en/developer-resources/reference-data-management-apis/reference-data-management-apis-at-a-glance/rdm-api/rdm-service-configuration-api?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). To add or update custom attributes for a lookup type, use the [Update Tenant Configuration API](https://docs.reltio.com/en/developer-resources/reference-data-management-apis/reference-data-management-apis-at-a-glance/rdm-api/update-tenant-configuration?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+You can also define the attribute name and data type in the UI when you edit the lookup type. For more information, see [Editing a Lookup Type](https://docs.reltio.com/en/objectives/manage-reference-data/manage-reference-data-at-a-glance/reference-data-management-operation/working-with-lookup-types/editing-a-lookup-type?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+> **Note:** You can define any number of custom attributes on one lookup type. RDM does not set a limit.
+
+If a lookup type has no custom attributes defined in the RDM tenant configuration, the Custom attributes section does not appear when you edit a canonical value in the RDM UI.
+
+Once an attribute is defined for a lookup type, its value can be set or changed in two ways:
+
+- In the RDM UI, by opening a canonical value and entering the value directly in the custom attributes section. For more information, see [Add custom attribute values to the canonical value](https://docs.reltio.com/en/applications/rdm/rdm-at-a-glance/rdm-operation/custom-attributes-for-lookup-types/add-custom-attribute-values-to-the-canonical-value?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+- Through the RDM API, using partial update operations (`INSERT`, `UPDATE`, `DELETE`) that insert, update, or delete one attribute value without replacing the entire lookup definition. For more information, see [Partial Updates for Custom Attributes](https://docs.reltio.com/en/developer-resources/reference-data-management-apis/reference-data-management-apis-at-a-glance/rdm-api/partial-update-in-rdm-lookups/partial-updates-for-custom-attributes?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+Each attribute definition includes a data type, such as string or integer, and two settings that control how the attribute behaves.
+
+| Setting | Description |
+| --- | --- |
+| Required | A value must be entered for the attribute on every canonical value. |
+| Hide | The attribute is not displayed, but RDM still stores its values. |
+
+You can see the custom attributes of a lookup value when you retrieve the entity with the [Get Entity API](https://docs.reltio.com/en/developer-resources/entity-management-apis/entity-management-apis-at-a-glance/entities-api/get-entity?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs). The full response includes the rest of the entity details. The example below shows only theBirthCountryattribute, so you can see that `lookupAttributes` lists the custom attributes for this lookup value.
+
+```
+"BirthCountry": [
+  {
+    "type": "configuration/entityTypes/Individual/attributes/BirthCountry",
+    "ov": true,
+    "value": "Japan",
+    "lookupCode": "Japan",
+    "lookupRawValue": "Japan",
+    "lookupAttributes": [
+      {
+        "name": "Population",
+        "value": "125000000"
+      },
+      {
+        "name": "Capital",
+        "value": "Tokyo"
+      },
+      {
+        "name": "Continent",
+        "value": "Asia"
+      }
+    ],
+    "uri": "entities/06btXxe/attributes/BirthCountry/5bMbdNCQ"
+  }
+]
+```
+
+## When to use custom attributes
+
+A lookup type is a list of canonical values. Country is a lookup type. France is one value in that list.
+
+A custom attribute stores an extra fact about one value. The capital of France is a fact about France. You store Paris on the France value. You do not create a separate list of capitals.
+
+Use a custom attribute when the fact belongs to one value in the list and should stay with that value.
+
+
+
+---
+
 # Localization in RDM
 
 > **Section:** Applications > RDM > RDM at a glance > RDM operation
@@ -294436,6 +295821,68 @@ For more information on roles and access permissions, see topic [System roles](h
 
 ---
 
+# Add custom attribute values to the canonical value
+
+> **Section:** Applications > RDM > RDM at a glance > RDM operation > Custom attributes for lookup types
+
+
+**Source:** https://docs.reltio.com/en/applications/rdm/rdm-at-a-glance/rdm-operation/custom-attributes-for-lookup-types/add-custom-attribute-values-to-the-canonical-value?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** add custom attribute values to lookup type, enter custom attribute values in rdm, update custom attribute values in rdm, add values to canonical value attributes, define custom attributes before adding values, use update tenant configuration for attributes, custom attributes, lookup types, canonical values, reference data management
+
+
+Learn how to add values for predefined custom attributes to a canonical value in Reference Data Management (RDM).
+
+Custom attributes store additional information on each canonical value in a lookup type.
+
+The following roles can add custom attribute values to a canonical value:
+
+- [ROLE_RDM_EDIT](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/resource-specific-roles/role_rdm_edit-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+- [ROLE_ADMIN_TENANT](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/critical-high-privilege-roles/role_admin_tenant-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+
+For role definitions, see [About roles](https://docs.reltio.com/en/roles/about-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+**Prerequisites**
+
+Before you begin, make sure that:
+
+- You have access to the Reference Data Management application.
+- You have permission to edit lookup types and canonical values.
+- The custom attributes that you want to set are defined for the lookup type using the [Update Tenant Configuration API](https://docs.reltio.com/en/developer-resources/reference-data-management-apis/reference-data-management-apis-at-a-glance/rdm-api/update-tenant-configuration?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+
+To add custom attribute values to a canonical value
+
+1. In Reference Data Management, select **Lookup Types**.
+   *Image: lookups.png*
+2. Select the lookup type that contains the canonical value you want to update. For example, select **Countries**. The **MAPPING** tab opens.
+   *Image: contries.png*
+3. Do one of the following:
+   - To add a new canonical value, select **+ CANONICAL VALUE ROW**.
+     *Image: edit-custom-attributes.png*
+   - To update an existing canonical value, in the **Canonical value** column, select the canonical value you want to update. For example, select **Afghanistan**.
+     *Image: afhganisthan.png*
+4. In the **Edit canonical value** dialog, scroll to the **Custom attributes** section.
+   The section displays the custom attributes defined for the lookup type in the RDM tenant configuration.
+   *Image: Custom_attributes.png*
+5. For each custom attribute, add or update the value.
+6. Select **DONE**.
+   *Image: save-custom-attributes.png*
+7. Select **SAVE** to save the changes to the canonical value.
+
+**Result**RDM saves the custom attribute values with the selected canonical value.
+
+**Verification steps**
+
+To confirm the custom attribute values were saved, perform the following steps:
+
+1. Reopen the canonical value.
+2. In the **Custom attributes** section, confirm that each value appears under the correct custom attribute.
+
+
+
+---
+
 # Speed up UI lookup retrieval with dependentLookupAttributes
 
 > **Section:** Applications > RDM > RDM at a glance > RDM operation
@@ -294526,6 +295973,57 @@ To add localized values to a lookup type
 **Verification steps**
 
 In RDM, add and save a translation for the canonical value on the **LOCALIZATION** tab in the language you want to verify. Change the browser language to the same language, open the relevant profile in MDM, and confirm that the translated value appears in the dropdown list.
+
+
+
+---
+
+# Show custom attribute values as columns
+
+> **Section:** Applications > RDM > RDM at a glance > RDM operation > Custom attributes for lookup types
+
+
+**Source:** https://docs.reltio.com/en/applications/rdm/rdm-at-a-glance/rdm-operation/custom-attributes-for-lookup-types/show-custom-attribute-values-as-columns?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs
+
+**Keywords:** show custom attributes as columns, custom attributes on values tab, display custom attribute columns, select columns for custom attributes, view canonical value custom attributes, how to show attribute columns, custom attribute values in columns, columns, lookups, rdm
+
+
+Learn how to show custom attribute values as columns.
+
+Show custom attribute values as columns on the **VALUES** tab of a lookup type. You can review the value for each canonical value without opening each value.
+
+The following roles can show custom attribute values as columns:
+
+- [ROLE_RDM_EDIT](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/resource-specific-roles/role_rdm_edit-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+- [ROLE_ADMIN_TENANT](https://docs.reltio.com/en/objectives/administer-system/system-administration-at-a-glance/access-management-at-a-glance/access-management-reference/authorization/system-roles/critical-high-privilege-roles/role_admin_tenant-access-permissions?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+
+For role definitions, see [About roles](https://docs.reltio.com/en/roles/about-roles?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+
+**Prerequisites**
+
+- You must have access to Reference Data Management.
+- You must define the custom attributes for the lookup type. For more information, see [Custom attributes for lookup types](https://docs.reltio.com/en/applications/rdm/rdm-at-a-glance/rdm-operation/custom-attributes-for-lookup-types?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs).
+- You must save the custom attribute values on the canonical values. For more information, see [Add custom attribute values to the canonical value](https://docs.reltio.com/en/applications/rdm/rdm-at-a-glance/rdm-operation/custom-attributes-for-lookup-types/add-custom-attribute-values-to-the-canonical-value?utm_source=ai-corpus&utm_medium=markdown&utm_campaign=reltio-ai-ready-docs)
+
+
+To show custom attribute values as columns
+
+1. In Reference Data Management, select **Lookup Types**.
+2. Select the lookup type that contains the custom attribute values you want to display as columns.
+3. Select the **VALUES** tab. The **Canonical Value** grid opens and lists the canonical values for the lookup type.
+   *Image: Column-values.png*
+4. Select the **Columns** icon.
+5. Select the custom attributes you want to display from the list defined for the lookup type. Each selected attribute appears as a column in the grid, showing its value for each canonical value.
+   *Image: display_columns.png*
+6. In the list defined for the lookup type, do one of the following:
+   - To show specific custom attributes, select the custom attributes you want to display.
+   - To show all the custom attributes defined for the lookup type, select **Select All**.
+
+**Result**Each selected custom attribute appears as a column on the **VALUES** tab. The column shows the saved value for each canonical value.
+
+**Verification steps**
+
+On the **Values** tab, select the Columns icon and confirm that each selected custom attribute appears as a column with its saved value
 
 
 
