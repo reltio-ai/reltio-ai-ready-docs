@@ -1,6 +1,6 @@
 # Reltio Documentation
 
-_Generated: 2026-12-23 02:42 UTC_
+_Generated: 2026-12-25 02:40 UTC_
 
 _Topics: 4464_
 
@@ -48090,7 +48090,103 @@ The Location entity type contains data about basic location information, such as
 
 This table identifies the properties for the Location entity type specified in the Reltio for B2B Data Domains configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
-*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vRKBbC7XUJedzvdkPmIFAjtqZOUXyEtDydCfGtzU3jt56dDNv2CtlmnL_FconOMqcYU09FWpN486afC/pubhtml?gid=483553121&single=true&widget=true&headers=false&chrome=false]*
+**Location**
+- **URI:** configuration/entityTypes/Location
+- **Label:** Location
+- **Description:** Location info, such as address details and geocode attributes
+- **Abstract:** false
+- **Data Label Pattern:** {AddressLine1}[, {AddressLine2}][, {City}][, {StateProvince}][, {PostalCode}][, {Country}]
+
+
+| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **AddressInput** | Address Input | Blob | Full address block consolidated into a single attribute | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AddressInput |
+| **AddressLine1** | Address Line 1 | String | First line of the location's postal address | SRC_SYS [ReltioCleanser,Reltio,Salesforce,ServiceNow,SAP] | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AddressLine1 |
+| **AddressLine2** | Address Line 2 | String | Second line of the location's postal address | OtherAttributeWinnerCrosswalk | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AddressLine2 |
+| **City** | City | String | Most common population center data element within a country (e.g., US city, Canadian municipality) | OtherAttributeWinnerCrosswalk | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/City |
+| **StateProvince** | State or Province | String | Most common geographic data element within a country (e.g., US state, Canadian province) | OtherAttributeWinnerCrosswalk | false | false |  | true | true | rdm/lookupTypes/States | configuration/entityTypes/Location/attributes/StateProvince |
+| **PostalCode** | PostalCode | Nested | Postal code for a particular delivery point (e.g., US Zip code, UK postcode) | OtherAttributeWinnerCrosswalk | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PostalCode |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ PostalCode | Postal Code | String | Postal code for a particular delivery point |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PostalCode/attributes/PostalCode |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Zip5 | Zip5 | String | 5-digit US ZIP code for a particular delivery point |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PostalCode/attributes/Zip5 |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Zip4 | Zip4 | String | 4-digit US ZIP+4 suffix for a particular delivery point |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PostalCode/attributes/Zip4 |
+| **Country** | Country | String | Country of the location's postal address | OtherAttributeWinnerCrosswalk | false | false |  | true | true | rdm/lookupTypes/Countries | configuration/entityTypes/Location/attributes/Country |
+| **AVC** | AVC | String | Address verification code of the location's postal address, as returned from the address verification/cleansing service | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AVC |
+| **VerificationStatus** | Verification Status | String | Verification status of the location's postal address, as returned from the address verification/cleansing service | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/VerificationStatus |
+| **VerificationStatusDetails** | Verification Status Details | Blob | Details for the returned verification status of the location's postal address, as provided by the address verification/cleansing service | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/VerificationStatusDetails |
+| **ISO3166-2** | ISO 3166-1 Alpha-2 | String | ISO-compliant, 2-character country code of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ISO3166-2 |
+| **ISO3166-3** | ISO 3166-1 Alpha-3 | String | ISO-compliant, 3-character country code of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ISO3166-3 |
+| **ISO3166-N** | ISO 3166-1 Numeric | String | ISO-compliant, numeric country code of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ISO3166-N |
+| **SuperAdministrativeArea** | Super Admin Area | String | The largest geographic data element within a country | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/SuperAdministrativeArea |
+| **Street** | Street | String | Name of the most common thoroughfare, street, or block data element of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Street |
+| **AdministrativeArea** | Administrative Area | String | Most common geographic data element within a country (e.g., US state, Canadian province) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AdministrativeArea |
+| **SubAdministrativeArea** | Sub-administrative Area | String | Smallest geographic data element within a country (e.g., US county) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/SubAdministrativeArea |
+| **Unit** | Unit | Nested | Details of the unit at the delivery point of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Unit |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ UnitName | Unit Name | String | Name that describes the type of unit at the delivery point of the location's postal address |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Unit/attributes/UnitName |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ UnitValue | Unit Value | String | Alphanumeric value assigned to the unit at the delivery point of the location's postal address |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Unit/attributes/UnitValue |
+| **Floor** | Floor | String | Alphanumeric value assigned to the floor at the delivery point of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Floor |
+| **Building** | Building | String | Descriptive name identifying an individual location or building at the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Building |
+| **SubBuilding** | Sub Building | String | Descriptive name identifying an individual sub-location or sub-building at the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/SubBuilding |
+| **POBox** | PO Box | String | Uniquely addressable post office (PO) box identifier for the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/POBox |
+| **Neighborhood** | Neighborhood | String | Unofficial identifier/description for the sub-area in which the location's postal address is situated | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Neighborhood |
+| **DoubleDependentLocality** | Double Dependent Locality | String | Smallest population center data element, dependent on both the contents of the Locality and DependentLocality fields (e.g., UK Village) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DoubleDependentLocality |
+| **DependentThoroughfare** | Dependent Thoroughfare | String | Dependent street or block data element within a country (e.g., UK Dependent Street) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DependentThoroughfare |
+| **Locality** | Locality | String | Most common population center data element within a country (e.g., US city, Canadian municipality) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Locality |
+| **Organization** | Organization | String | Business name associated with a particular delivery point | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Organization |
+| **Premise** | Premise | String | Type and number of the premise for the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Premise |
+| **County** | County | String | Name of the county as applicable for countries where county represents the smallest geographic data element | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/County |
+| **Unmatched** | Unmatched | String | Contains all input data that cannot be parsed, or is confidently determined to be not part of an address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/Unmatched |
+| **GeoLocation** | GeoLocation | Nested | Position of the real-world, geographic location of an object | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/GeoLocation |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Latitude | Latitude | String | Latitudinal coordinates of the real-world, geographic location of the location |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/GeoLocation/attributes/Latitude |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Longitude | Longitude | String | Longitudinal coordinates of the real-world, geographic location of the location |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/GeoLocation/attributes/Longitude |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ GeoAccuracy | GeoAccuracy | String | Codified value that describes the overall level of accuracy with which the latitude and longitude coordinate values for the location have been assigned |  | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/GeoLocation/attributes/GeoAccuracy |
+| **AutoZoneIndicator** | Automated Zone Indicator | String | Automated Zone Indicator specifies if carrier route sort rates apply to the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/AutoZoneIndicator |
+| **CarrierRoute** | Carrier Route | String | Carrier route code assigned to a mail delivery or collection route within a 5-digit ZIP Code | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CarrierRoute |
+| **CMRAIndicator** | CMRA Indicator | String | Indicates whether or not the location's address is associated with a Commercial Mail Receiving Agency (CMRA), more commonly referred to as a maildrop | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CMRAIndicator |
+| **CongressionalDistrict** | Congressional District | String | Congressional district (i.e., an electoral division in American politics) to which the address belongs | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CongressionalDistrict |
+| **DefaultFlag** | Default Flag | String | Indicates whether or not the address matched to a highrise default, rural route default, or street default record when compared to the USPS' ZIP+4 file | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DefaultFlag |
+| **DeliveryPointBarCode** | Delivery Point Bar Code | String | Delivery Point Barcode (DPBC) is a 3-digit code comprised of a 2-digit delivery point code and an appended check digit; when added to the end of a 5-digit ZIP Code and its corresponding, 4-digit ZIP+4, the DPBC completes the formation of an address' 12-digit POSTNET barcode | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DeliveryPointBarCode |
+| **DPVConfirmedIndicator** | DPV Confirmed Indicator | String | Indicates the state of deliverability at the delivery point of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DPVConfirmedIndicator |
+| **DPVFootnotes** | DPV Footnotes | String | Contains crucial details that are intended for use in conjuction with the DPVConfirmedIndicator field, in order to understand the input address’ validity and deliverability | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/DPVFootnotes |
+| **eLOTCode** | eLOT Code | String | Used with Enhanced Line of Travel (eLOT), a service that enables mailers to earn lower rates by sorting based on delivery sequence, the eLOT code indicates the first occurrence of delivery made to the add-on range within the carrier route | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/eLOTCode |
+| **eLOTNumber** | eLOT Number | String | Used with Enhanced Line of Travel (eLOT), a service that enables mailers to earn lower rates by sorting based on delivery sequence, the eLOT Number Indicates the approximate delivery order within the sequence number | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/eLOTNumber |
+| **EWSFlag** | EWS Flag | String | Indicates whether an address matched a record in the EWS (Early Warning System) file for newer addresses (resulting in a ZIP+4 no match) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/EWSFlag |
+| **FalsePositiveIndicator** | False Positive Indicator | String | Indicates whether a mailing list is being generated or created during validation, as creating a mailing list through DPV certification is disallowed by the USPS | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/FalsePositiveIndicator |
+| **FIPSCountyCode** | FIPS County Code | String | 3-digit FIPS (Federal Information Processing Standard) code which uniquely identifies counties | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/FIPSCountyCode |
+| **LACSLinkCode** | LACS Link Code | String | Code returned by LACSLink® after querying the LACSLink® database | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/LACSLinkCode |
+| **LACSLinkIndicator** | LACS Link Indicator | String | Indicator returned by LACSLink® after querying the LACSLink® database | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/LACSLinkIndicator |
+| **LACSStatus** | LACS Status | String | Indicates (with a value of 'L') that the input address matched an entry in the Locatable Address Conversion Service database, thereby confirming that the input address was converted from a rural-style address to a city-style address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/LACSStatus |
+| **NoStatIndicator** | No Stat Indicator | String | Indicates the address is not receiving delivery, and the address is not counted as a possible delivery | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/NoStatIndicator |
+| **PMBNumber** | PMB Number | String | Private Mail Box (or PMB) number to be appended to the PrimaryAddressLine field, if applicable (and which follows the PMB Type) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PMBNumber |
+| **PMBType** | PMB Type | String | Private Mail Box (or PMB) type to be appended to the PrimaryAddressLine field, if applicable (and which comes before the PMB Number) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PMBType |
+| **PrimaryAddressLine** | Primary Address Line | String | Primary delivery address line used in CASS certified address validation | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/PrimaryAddressLine |
+| **RecordType** | Record Type | String | Record type of an address that has been confirmed as a valid delivery address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/RecordType |
+| **ReturnCode** | Return Code | String | Codified value that provides addtional information about the data returned for the delivery point of the location's postal address | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ReturnCode |
+| **SecondaryAddressLine** | Secondary Address Line | String | Secondary delivery address line, if present, used in CASS certified address validation | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/SecondaryAddressLine |
+| **SUITELinkFootnote** | SUITE Link Footnote | String | Code returned after querying the SuiteLink® database that indicates whether or not the input address matched to a record in the SuiteLink® database | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/SUITELinkFootnote |
+| **VacantIndicator** | Vacant Indicator | String | Indicator that the delivery point of the location's postal address was active in the past, but is currently vacant, has most likely been unoccupied for over 90 days, and is not receiving deliveries | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/VacantIndicator |
+| **CensusIndicator** | Census Indicator | String | Returns the address level for which census data was returned (typically at the 'premise' level) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CensusIndicator |
+| **CensusCode** | Census Code | String | Codes published and used to represent Administrative Areas (Admin Level 1-4 in the U.S.) and all Zones with official government codes | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CensusCode |
+| **CensusClassCode** | Census Class Code | String | Alphanumeric code that defines the census classification of a place, as given by the FIPS 55-3 standard | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CensusClassCode |
+| **GNISFeatureID** | GNIS Feature ID | String | Geographic Names Information System (GNIS) Feature ID is a code that is used to represent all known places, features, and areas in the United States that are identified by a proper name | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/GNISFeatureID |
+| **BlockCode** | Block Code | String | A Block Code represents the smallest geographic unit used by the US Census Bureau | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/BlockCode |
+| **BlockGroupCode** | Block Group Code | String | A Block Group Code represents a collection of census blocks | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/BlockGroupCode |
+| **CBSACode** | CBSA Code | String | A 5-digit code representing a Core-Based Statistical Area (CBSA) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CBSACode |
+| **CBSAName** | CBSA Name | String | Name given to a Core-Based Statistical Area (CBSA) and complementary to a CBSA Code | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/CBSAName |
+| **MetroDivisionCode** | Metro Division Code | String | Code given to a county or group of contiguous counties that serve as a distinct employment region in a metropolitan statistical area and that have a population core of 2.5 million or more | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/MetroDivisionCode |
+| **MetroDivisionName** | Metro Division Name | String | Name given to a county or group of contiguous counties that serve as a distinct employment region in a metropolitan statistical area and that have a population core of 2.5 million or more | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/MetroDivisionName |
+| **NECTACode** | NECTA Code | String | A 5-digit New England City and Town Areas (NECTAs) code that refers to a geographic area defined using cities and towns in the six New England states | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/NECTACode |
+| **NECTAName** | NECTA Name | String | Name given to a New England City and Town Areas (NECTAs) geographic area, as defined using cities and towns in the six New England states; complements a NECTA Code | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/NECTAName |
+| **NECTADivisionCode** | NECTA Division Code | String | Code for a subdivided, smaller geographic area that, along with other nearby divisions, combines to form a highly populous New England City and Town Area (NECTA) | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/NECTADivisionCode |
+| **NECTADivisionName** | NECTA Division Name | String | Name given to a subdivided, smaller geographic area that, along with other nearby divisions, combines to form a highly populous New England City and Town Area (NECTA); complements a NECTA Division Code | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/NECTADivisionName |
+| **OldCensusCode** | Census Code (2010 Census Format) | String | Refers to a previous format of Census Code wherein the FIPS code value of an admin place is prefixed with the corresponding StateCode and separated by a dash | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/OldCensusCode |
+| **OldMSACode** | MSA Code (2010 Census Format) | String | A 4-digit value that represents an obsolete code for an MSA (metropolitan areas), as defined by the OMB in 1990, but which has since been replaced with CBSA codes | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/OldMSACode |
+| **OldMSAName** | MSA Name (2010 Census Format) | String | An obsolete name for an MSA (metropolitan areas), as defined by the OMB in 1990, but which has since been replaced with CBSA names | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/OldMSAName |
+| **TractCode** | Tract Code | String | A 6-digit code that represents census data as defined by geographic entities within counties | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/TractCode |
+| **ResultsString** | Results String | String | Codified value that provides information about the verification process and address of the returned result | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ResultsString |
+| **ParsedGarbage** | Other Parsed Data | String | Captures unallocated information that the CASS engine is able to parse out during the matching process | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/ParsedGarbage |
+| **TimeZone_UTC** | Time Zone UTC | String | UTC defines the Coordinated Universal Time; provided by the Time Zone Enhancement Dataset | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/TimeZone_UTC |
+| **TimeZone_DST** | Time Zone DST | String | DST defines the Daylight Saving Time; provided by the Time Zone Enhancement Dataset | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/TimeZone_DST |
+| **TimeZone_Name** | Time Zone Name | String | Time Zone Name; provided by the Time Zone Enhancement Dataset | LUD | false | false |  | true | true |  | configuration/entityTypes/Location/attributes/TimeZone_Name |
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -48735,7 +48831,30 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured Organization address relationship type that comes with the B2B Data Domains velocity pack. Use this relationship type when you want to identify connections between Organization and Location entity types.
 
-*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vRKBbC7XUJedzvdkPmIFAjtqZOUXyEtDydCfGtzU3jt56dDNv2CtlmnL_FconOMqcYU09FWpN486afC/pubhtml?gid=1479646428&single=true&widget=true&headers=false&chrome=false]*
+**Organization has address**
+- **URI:** configuration/relationTypes/OrganizationHasAddress
+- **Label:** Has Address
+- **Description:** Defines a relationship between an organization and a location
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/Organization
+- **Start Label:** has an address at
+- **End Object:** configuration/entityTypes/Location
+- **End Label:** is an address for
+
+
+| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **AddressType** | Address Type | String |  | Aggregation | false | false |  | true |  | rdm/lookupTypes/AddressTypes | configuration/relationTypes/OrganizationHasAddress/attributes/AddressType |
+| **Status** | Status | String |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Status |
+| **AddressRank** | Address Rank | Int |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/AddressRank |
+| **CareOf** | Care Of | String |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/CareOf |
+| **Primary** | Primary | Boolean |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Primary |
+| **Active** | Active | Boolean |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Active |
+| **Registered** | Registered | Boolean |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Registered |
+| **Business** | Business | Boolean |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Business |
+| **Residential** | Residential | Boolean |  | LUD | false | false |  | true |  |  | configuration/relationTypes/OrganizationHasAddress/attributes/Residential |
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -93249,7 +93368,160 @@ The Material entity type contains the enterprise material or SKU golden record, 
 
 This table identifies the properties for the Material entity type specified in the SAP Reltio's velocity pack for Mill Products & Mining configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
-*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=903971404&single=true&widget=true&headers=false&chrome=false]*
+**Material**
+- **URI:** configuration/entityTypes/Material
+- **Label:** Material
+- **Description:** Enterprise material / SKU golden record with ISA-95 MaterialDefinition semantics and optional specification overlays for metals, paper and packaging, wood and lumber, textiles, cable and wire, building materials, furniture, and plastics/film. Optional crosswalks support common ERP material-master views, including SAP mappings, without requiring a specific ERP. BOM, recipe, routing, variant configuration, and production planning remain in connected PLM or ERP systems. TradeItem is the GS1 channel face.
+- **Abstract:** false
+- **Data Label Pattern:** {MaterialNumber} - {ShortDescription}
+- **Secondary Label Pattern:** {MaterialType}
+
+
+| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Commenters** | Commenters | String | Commenters | LUD | true | false | false | false | false |  | configuration/entityTypes/Material/attributes/Commenters |
+| **MaterialNumber** | Material Number | String | Primary enterprise product or material identifier from an ERP, PLM, or other source system. It may map to an SAP material number when connected. | SRC_SYS [SAP,INTWH] | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/MaterialNumber |
+| **ExternalMaterialNumber** | External Material Number | String | Customer- or partner-facing material number when distinct from the internal MaterialNumber. | SRC_SYS [SAP,INTWH] | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/ExternalMaterialNumber |
+| **OldMaterialNumber** | Old Material Number | String | Legacy material number retained after renumbering or system migration. | SRC_SYS [SAP,INTWH] | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/OldMaterialNumber |
+| **InternalMaterialRef** | Internal Material Reference | String | Internal reference / alias used by engineering or mill systems when distinct from MaterialNumber. | SRC_SYS [INTWH,SAP] | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/InternalMaterialRef |
+| **MaterialType** | Material Type | String | Product category in the enterprise catalog (raw, semi-finished, finished, trading, etc.). Optional ERP crosswalk, such as an SAP material type. | ValueBasedPriority | false | false | false | false | true | rdm/lookupTypes/MaterialTypes | configuration/entityTypes/Material/attributes/MaterialType |
+| **ShortDescription** | Short Description | String | Short human-readable material label used across enterprise and operational systems. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/ShortDescription |
+| **LongDescription** | Long Description | String | Extended free-text description of the material for catalogs, quotes, and documents where the short description is not enough. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/LongDescription |
+| **MaterialCategory** | Material Category | String | Cross-industry ISA-95 category such as raw ore, pulp, fiber, semi-finished, finished mill, packaging, building material, scrap, or consumable. | ValueBasedPriority | false | false | false | false | true | rdm/lookupTypes/MaterialCategories | configuration/entityTypes/Material/attributes/MaterialCategory |
+| **MillProductSegment** | Mill Products Segment | String | Industry overlay controlling which optional MillIndustrySpecifications fields apply. | LUD | false | false | false | false | true | rdm/lookupTypes/MillProductSegments | configuration/entityTypes/Material/attributes/MillProductSegment |
+| **IndustrySector** | Industry Sector | String | Industry sector for reporting segmentation and field-selection defaults. Optional ERP classification crosswalk. | LUD | false | false | false | false | true | rdm/lookupTypes/IndustrySectors | configuration/entityTypes/Material/attributes/IndustrySector |
+| **BaseUnitOfMeasure** | Base Unit of Measure | String | Unit of measure in which stock is held and to which all alternative units are converted. Uses UN/CEFACT unit codes. | LUD | false | false | false | false | true | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/BaseUnitOfMeasure |
+| **MaterialGroup** | Material Group | String | Procurement and reporting category. Replace the seed values with the customer's ERP, procurement, or catalog taxonomy. | LUD | false | false | false | false | true | rdm/lookupTypes/MaterialGroups | configuration/entityTypes/Material/attributes/MaterialGroup |
+| **ProductHierarchy** | Product Hierarchy | String | Product hierarchy path / node for sales and planning rollups. Optional ERP or PLM crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/ProductHierarchy |
+| **Status** | Status | String | Lifecycle status of the material record: active, pending, blocked, or obsolete. | LUD | false | false | false | false | true | rdm/lookupTypes/MaterialStatuses | configuration/entityTypes/Material/attributes/Status |
+| **DeletionFlag** | Marked for Deletion | Boolean | Indicates that the source system has marked the material master for deletion or archival. | LUD | false | false | false | false | true |  | configuration/entityTypes/Material/attributes/DeletionFlag |
+| **MaterialValidFrom** | Material Valid From | Date | Date from which the material is valid for use in planning, sales, and procurement. | OldestValue | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MaterialValidFrom |
+| **MaterialDiscontinuationDate** | Material Discontinuation Date | Date | Date after which the material is withdrawn from use or sale. | MinValue | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MaterialDiscontinuationDate |
+| **GrossWeight** | Gross Weight | Number | Gross weight of one base unit of measure, including packaging. Expressed in the weight unit. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/GrossWeight |
+| **NetWeight** | Net Weight | Number | Net weight of one base unit of measure, excluding packaging. Expressed in the weight unit. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/NetWeight |
+| **WeightUnit** | Weight Unit | String | Unit of measure for gross and net weight. Uses UN/CEFACT unit codes. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/WeightUnit |
+| **Volume** | Volume | Number | Volume of one base unit of measure. Expressed in the volume unit. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/Volume |
+| **VolumeUnit** | Volume Unit | String | Unit of measure for volume. Uses UN/CEFACT unit codes. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/VolumeUnit |
+| **ValuationClass** | Inventory Valuation Category | String | Category used to determine inventory accounting treatment. Optional ERP accounting crosswalk. | LUD | false | false | false | false | true | rdm/lookupTypes/ValuationClasses | configuration/entityTypes/Material/attributes/ValuationClass |
+| **MRPType** | Planning Method Code | String | Method used for material requirements and replenishment planning. Optional ERP planning crosswalk. | LUD | false | false | false | false | true | rdm/lookupTypes/MRPTypes | configuration/entityTypes/Material/attributes/MRPType |
+| **LotSizeKey** | Lot Size Key | String | Rule that determines how order or production quantities are calculated for this material, such as lot for lot or fixed quantity. Optional ERP planning crosswalk. | LUD | false | false | false | false | false | rdm/lookupTypes/LotSizingRules | configuration/entityTypes/Material/attributes/LotSizeKey |
+| **ProcurementType** | Procurement Type | String | Indicates whether the material is produced internally, procured externally, or supports both. Optional ERP procurement crosswalk. | LUD | false | false | false | false | true | rdm/lookupTypes/ProcurementTypes | configuration/entityTypes/Material/attributes/ProcurementType |
+| **TotalShelfLifeDays** | Total Shelf Life (Days) | Number | Total number of days the material remains usable from production or receipt. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/TotalShelfLifeDays |
+| **MinimumRemainingShelfLifeDays** | Minimum Remaining Shelf Life (Days) | Number | Minimum number of days of shelf life that must remain when the material is received or shipped. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MinimumRemainingShelfLifeDays |
+| **CountryOfOrigin** | Country of Origin | String | Country where the material is produced or mined. ISO 3166 country code. | LUD | false | false | false | false | false | rdm/lookupTypes/Countries | configuration/entityTypes/Material/attributes/CountryOfOrigin |
+| **HazardousMaterialFlag** | Hazardous Material Flag | Boolean | Indicates that the material is classified as hazardous for storage, handling, or transport. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/HazardousMaterialFlag |
+| **BatchManagementRequired** | Batch Management Required | Boolean | Indicates that stock of this material must be tracked by batch or lot. | LUD | false | false | false | false | true |  | configuration/entityTypes/Material/attributes/BatchManagementRequired |
+| **GradeCode** | Grade Code | String | ASTM/EN/JIS/UNS or customer grade designation. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/GradeCode |
+| **GradeStandardBody** | Grade Standard Body | String | Standards organization that defines the grade designation in GradeCode, such as ASTM, EN, JIS, or UNS, or a customer or internal standard. | LUD | false | false | false | false | true | rdm/lookupTypes/GradeStandardBodies | configuration/entityTypes/Material/attributes/GradeStandardBody |
+| **Commodity** | Commodity | String | Primary commodity the material is made from or represents, such as iron ore, copper, coal, or steel. | LUD | false | false | false | false | true | rdm/lookupTypes/Commodities | configuration/entityTypes/Material/attributes/Commodity |
+| **ProductForm** | Product Form | String | Coil, plate, bar, billet, slab, tube, wire, concentrate, etc. | LUD | false | false | false | false | true | rdm/lookupTypes/ProductForms | configuration/entityTypes/Material/attributes/ProductForm |
+| **ThicknessMm** | Thickness (mm) | Number | Nominal thickness of the material in millimetres. Applies mainly to flat metal, board, and sheet products. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/ThicknessMm |
+| **WidthMm** | Width (mm) | Number | Nominal width of the material in millimetres. Applies mainly to coil, sheet, board, and fabric products. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/WidthMm |
+| **ChemistrySpec** | Chemistry Specification | String | Metals/mining chemistry or assay specification. Leave blank for other mill segments. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/ChemistrySpec |
+| **MillIndustrySpecifications** | Industry Specification Overlay | Nested | Thin cross-system identity and specification overlay. Populate only attributes relevant to the selected segment; detailed characteristic classes, formulas, BOMs, recipes, routings, and configuration remain in connected PLM or ERP systems. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Segment | Segment | String | Industry segment that selects which specification fields on this group apply, such as metals, paper, wood, textiles, cable and wire, building materials, furniture, or plastics. | LUD | false | false | false | false | false | rdm/lookupTypes/MillProductSegments | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/Segment |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ WoodSpeciesGroup | Wood Species Group | String | Species group of the timber or wood product, such as hardwood, softwood, bamboo, or engineered wood. Applies to the wood and lumber segment. | LUD | false | false | false | false | false | rdm/lookupTypes/WoodSpeciesGroups | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/WoodSpeciesGroup |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ ChainOfCustodyScheme | Chain-of-Custody Scheme | String | Chain-of-custody certification scheme that covers the material, such as FSC or PEFC. Applies to wood, paper, and packaging. | LUD | false | false | false | false | false | rdm/lookupTypes/ChainOfCustodySchemes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/ChainOfCustodyScheme |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ CertificationNumber | Certification Number | String | Certificate or licence number issued under the chain-of-custody scheme. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/CertificationNumber |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ PaperProductType | Paper / Packaging Product Type | String | Type of paper, board, or packaging product, such as market pulp, paper, paperboard, corrugated board, carton, tissue, or flexible packaging. | LUD | false | false | false | false | false | rdm/lookupTypes/PaperProductTypes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/PaperProductType |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ FiberType | Fiber Type | String | Fibre source of the paper, board, or textile, such as wood pulp, recycled pulp, cotton, wool, or synthetic. | LUD | false | false | false | false | false | rdm/lookupTypes/FiberTypes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/FiberType |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ BasisWeightGSM | Basis Weight (g/m²) | Number | Basis weight of paper or board in grams per square metre. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/BasisWeightGSM |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ CaliperMicron | Caliper (micron) | Number | Thickness of a single sheet of paper or board in microns. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/CaliperMicron |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ RecycledContentPercent | Recycled Content (%) | Number | Share of recycled fibre or material in the product, as a percentage. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/RecycledContentPercent |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ YarnCount | Yarn Count | String | Industry-formatted yarn count; detailed unit/conversion logic remains in PLM. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/YarnCount |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ TextileConstruction | Textile Construction | String | Construction method of the textile, such as woven, knitted, or nonwoven. | LUD | false | false | false | false | false | rdm/lookupTypes/TextileConstructions | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/TextileConstruction |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ ShadeCode | Shade / Color Code | String | Shade or colour code of the textile or finished product, as defined by the mill or customer. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/ShadeCode |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ FabricWeightGSM | Fabric Weight (g/m²) | Number | Weight of the fabric in grams per square metre. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/FabricWeightGSM |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ ConductorMaterial | Conductor Material | String | Material of the conductor in cable or wire, such as copper, aluminium, steel, or optical fibre. | LUD | false | false | false | false | false | rdm/lookupTypes/CableConductorMaterials | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/ConductorMaterial |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ ConductorAreaMm2 | Conductor Area (mm²) | Number | Cross-sectional area of the conductor in square millimetres. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/ConductorAreaMm2 |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ CoreCount | Core Count | Number | Number of cores or conductors in the cable. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/CoreCount |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ InsulationMaterial | Insulation Material | String | Material of the cable insulation, such as PVC, XLPE, or rubber. | LUD | false | false | false | false | false | rdm/lookupTypes/CableInsulationMaterials | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/InsulationMaterial |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ VoltageRating | Voltage Rating | String | Rated voltage of the cable or wire, as stated by the manufacturer. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/VoltageRating |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ BuildingMaterialType | Building Material Type | String | Type of building material, such as cement, concrete, aggregate, glass, gypsum board, brick or block, or insulation. | LUD | false | false | false | false | false | rdm/lookupTypes/BuildingMaterialTypes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/BuildingMaterialType |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ StrengthClass | Strength Class | String | Strength or performance class of the building material under the applicable standard. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/StrengthClass |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ FurnitureCategory | Furniture Category | String | Category of the furniture product, such as residential, office, institutional, outdoor, or component. | LUD | false | false | false | false | false | rdm/lookupTypes/FurnitureCategories | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/FurnitureCategory |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ StyleCode | Style Code | String | Style or model code of the furniture product. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/StyleCode |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ FinishCode | Finish Code | String | Surface finish or colour code of the furniture product. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/FinishCode |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ PolymerType | Polymer / Resin Type | String | Polymer or resin used in the plastic product, such as PE, PP, or PET. | LUD | false | false | false | false | false | rdm/lookupTypes/PolymerTypes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/PolymerType |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ FilmType | Film Type | String | Type of plastic film or sheet, such as blown, cast, biaxially oriented, laminate, or sheet. | LUD | false | false | false | false | false | rdm/lookupTypes/FilmTypes | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/FilmType |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ GaugeMicron | Film Gauge (micron) | Number | Thickness of the film in microns. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/MillIndustrySpecifications/attributes/GaugeMicron |
+| **Identifiers** | Cross-System Identifiers | Nested | Identifiers for this material in other systems, such as ERP material numbers, GTINs, and supplier or buyer part numbers. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/Identifiers |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Type | Type | String | Scheme of the identifier, such as SAP material number, GTIN, supplier part number, or internal. | LUD | false | false | false | false | false | rdm/lookupTypes/MaterialIdentifierSchemes | configuration/entityTypes/Material/attributes/Identifiers/attributes/Type |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Value | Value | String | Value of the identifier in its scheme. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/Identifiers/attributes/Value |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Source | Source System | String | Source system that issued or holds the identifier. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/Identifiers/attributes/Source |
+| **SalesOrgAssignments** | Sales Organization Assignments | Nested | Sales-area assignments (sales org / channel / division). Optional ERP sales-view crosswalk - activate when an ERP is connected. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ SalesOrganizationCode | Sales Organization Code | String | Organizational unit that owns sales policy and pricing for this material assignment. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/SalesOrganizationCode |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ DistributionChannelCode | Distribution Channel | String | Channel through which the material is sold under this sales organization, such as direct, distributor, or trading house. | LUD | false | false | false | false | false | rdm/lookupTypes/DistributionChannels | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/DistributionChannelCode |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ DivisionCode | Product / Business Division | String | Product or business line for this sales assignment. | LUD | false | false | false | false | false | rdm/lookupTypes/Divisions | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/DivisionCode |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ DeliveringPlantCode | Fulfillment Site Code | String | Code of the default site that fulfills this material for the sales assignment. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/DeliveringPlantCode |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ SalesUnit | Sales Unit | String | Unit of measure in which the material is sold under this sales organization. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/SalesUnit |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ SalesStatus | Sales Status | String | Sales status of the material for this assignment, such as active or blocked. | LUD | false | false | false | false | true | rdm/lookupTypes/MaterialStatuses | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/SalesStatus |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ SalesDeletionFlag | Sales View Marked for Deletion | Boolean | Indicates that this material's sales assignment is marked for deletion in the source system. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/SalesDeletionFlag |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ ActiveFromDate | Active From | Date | Date from which the material can be sold under this assignment. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/ActiveFromDate |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ ActiveToDate | Active To | Date | Date until which the material can be sold under this assignment. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/ActiveToDate |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ MinimumDeliveryQuantity | Minimum Delivery Quantity | Number | Minimum deliverable quantity. Optional ERP sales crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/MinimumDeliveryQuantity |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ DeliveringPlant | Fulfillment Site Name | String | Display name of the default site responsible for fulfilling customer demand. Optional ERP crosswalk. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/DeliveringPlant |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ TaxClassification | Tax Classification | String | Material tax classification for sales. Optional ERP sales crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/SalesOrgAssignments/attributes/TaxClassification |
+| **PurchasingOrgAssignments** | Procurement Organization Assignments | Nested | Procurement-organization view of the material (not the Supplier party). Optional ERP purchasing crosswalk. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ PurchasingOrganizationCode | Procurement Organization Code | String | Procurement organization responsible for this material assignment. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/PurchasingOrganizationCode |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ PurchasingGroup | Buyer Team Code | String | Buyer desk or team responsible for this material assignment. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/PurchasingGroup |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ PurchasingStatus | Purchasing Status | String | Purchasing status of the material for this assignment, such as active or blocked. | LUD | false | false | false | false | false | rdm/lookupTypes/MaterialStatuses | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/PurchasingStatus |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ OrderUnit | Order Unit | String | Unit of measure in which the material is ordered from suppliers under this purchasing organization. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/OrderUnit |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ MinimumOrderQuantity | Minimum Order Quantity | Number | Smallest quantity that can be ordered for this purchasing assignment. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/MinimumOrderQuantity |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ PlannedDeliveryTime | Planned Delivery Time (days) | Number | Supplier lead time in days for this procurement organization. Optional ERP procurement crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/PlannedDeliveryTime |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ SupplierMaterialNumber | Supplier Material Number | String | Vendor's material number for this purchasing view. Optional; prefer Supplier relation + identifiers for party-level keys. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/PurchasingOrgAssignments/attributes/SupplierMaterialNumber |
+| **AlternativeUnitsOfMeasure** | Alternative Units of Measure | Nested | Alternative / packaging units with conversion to base UoM. Optional ERP unit-of-measure crosswalk. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ AlternativeUOM | Alternative UoM | String | Alternative unit of measure, such as a pack, pallet, or bundle, that converts to the base unit. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/AlternativeUOM |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ ConversionNumerator | Conversion Numerator | Number | Numerator of the conversion factor to the base unit of measure. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/ConversionNumerator |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ ConversionDenominator | Conversion Denominator | Number | Denominator of the conversion factor to the base unit of measure. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/ConversionDenominator |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ GTINUOM | UoM GTIN | String | GTIN associated with this alternative UoM when sold as a packaged trade unit. | SRC_SYS [GS1,SAP,MES,INTWH] | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/GTINUOM |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ GrossWeight | Gross Weight | Number | Gross weight at this packaging level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/GrossWeight |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ NetWeight | Net Weight | Number | Net weight at this packaging level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/NetWeight |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ WeightUOM | Weight UoM | String | Unit of measure for the weight at this packaging level. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/WeightUOM |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Volume | Volume | Number | Volume at this packaging level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/Volume |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ VolumeUOM | Volume UoM | String | Unit of measure for the volume at this packaging level. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/VolumeUOM |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ PackageLength | Length | Number | Length of the packaging at this level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/PackageLength |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Width | Width | Number | Width of the packaging at this level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/Width |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Height | Height | Number | Height of the packaging at this level. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/Height |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ DimensionUOM | Dimension UoM | String | Unit of measure for length, width, and height at this packaging level. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/Material/attributes/AlternativeUnitsOfMeasure/attributes/DimensionUOM |
+| **PlantControllingAssignments** | Site-Level Planning & Valuation | Nested | Lean site-level planning, procurement, and valuation settings. Optional ERP site-material crosswalk. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ PlantCode | ERP Site Code | String | Site identifier used by the connected ERP for this site-material assignment. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/PlantCode |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ MRPType | Planning Method Code | String | Material requirements or replenishment planning method used at this site. | LUD | false | false | false | false | false | rdm/lookupTypes/MRPTypes | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/MRPType |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ ProcurementType | Procurement Type | String | Indicates whether the material is made in house, bought externally, or both at this site. Optional ERP crosswalk. | LUD | false | false | false | false | false | rdm/lookupTypes/ProcurementTypes | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/ProcurementType |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ ValuationClass | Inventory Valuation Category | String | Inventory accounting category applied to this material at the site. | LUD | false | false | false | false | false | rdm/lookupTypes/ValuationClasses | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/ValuationClass |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ BatchManagementRequired | Batch Management Required | Boolean | Indicates that stock of this material must be tracked by batch at this site. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/BatchManagementRequired |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ PlantStatus | Site Material Status | String | Operational status of this material at the site. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/PlantStatus |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ MRPController | Material Planner ID | String | Planner responsible for this material at the site. Optional ERP planning crosswalk. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/MRPController |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ MRPGroup | Planning Parameter Group | String | Group selecting shared material-planning parameters. Optional ERP planning crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/MRPGroup |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ SpecialProcurementType | Special Procurement Type | String | Special procurement method such as stock transfer or subcontracting. Optional ERP planning and procurement crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/SpecialProcurementType |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ ReorderPoint | Reorder Point | Number | Quantity at which replenishment is triggered. Optional ERP planning crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/ReorderPoint |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ SafetyStock | Safety Stock | Number | Minimum inventory buffer. Optional ERP planning crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/SafetyStock |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ MaximumStockLevel | Maximum Stock Level | Number | Maximum planned inventory level. Optional ERP planning crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/MaximumStockLevel |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ PlannedDeliveryTime | Planned Delivery Time (days) | Number | Expected external procurement lead time in days. Optional ERP purchasing crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/PlannedDeliveryTime |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ InHouseProductionTime | In-House Production Time (days) | Number | Expected in-house production lead time in days. Optional ERP planning crosswalk. | LUD | false | false | false | false | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/InHouseProductionTime |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ StorageLocationCode | Storage Location Code | String | Default inventory storage location within the site. Optional ERP inventory crosswalk. | LUD | false | false | false | true | false |  | configuration/entityTypes/Material/attributes/PlantControllingAssignments/attributes/StorageLocationCode |
+
+
+| Match Rules |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Rule Name** | Type | Scope | Description |  |  |  |  |  |  |  |  |
+| **BaseRule01** | suspect | ALL | BaseRule01: Exact(MaterialNumber) |  |  |  |  |  |  |  |  |
+| **BaseRule02** | suspect | ALL | BaseRule02: Fuzzy(ShortDescription); Exact(GradeCode); Exact(MaterialType) |  |  |  |  |  |  |  |  |
+
+
+| DVFs |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Function Name** | Attribute | Action | Validation Event | Message | Expression |  |  |  |  |  |  |
+| **InvalidMaterialNumberFormat** | MaterialNumber | WARNING | ALL | Material number must be 1-40 alphanumeric characters | exists(attributes.MaterialNumber.value) and not regexp(attributes.MaterialNumber.value, '^[A-Za-z0-9]{1,40}$') |  |  |  |  |  |  |
+| **MaterialDiscontinuationBeforeValidFrom** | MaterialDiscontinuationDate | WARNING | ALL | Discontinuation Date must be on or after Valid From | exists(attributes.MaterialDiscontinuationDate.value) and exists(attributes.MaterialValidFrom.value) and lt(attributes.MaterialDiscontinuationDate.value, attributes.MaterialValidFrom.value) |  |  |  |  |  |  |
+| **MissingBaseUnitOfMeasure** | BaseUnitOfMeasure | WARNING | ALL | Base Unit of Measure is required | missing(attributes.BaseUnitOfMeasure.value) |  |  |  |  |  |  |
+| **MissingMaterialMillProductSegment** | MillProductSegment | WARNING | ALL | Mill Products Segment should be populated on Material | missing(attributes.MillProductSegment.value) |  |  |  |  |  |  |
+| **MissingMaterialNumber** | MaterialNumber | WARNING | ALL | Material Number is required | missing(attributes.MaterialNumber.value) |  |  |  |  |  |  |
+| **MissingMaterialShortDescription** | ShortDescription | WARNING | ALL | Short description is required | missing(attributes.ShortDescription.value) |  |  |  |  |  |  |
+| **MissingMaterialType** | MaterialType | WARNING | ALL | Material Type is required | missing(attributes.MaterialType.value) |  |  |  |  |  |  |
+| **NegativeGrossWeight** | GrossWeight | WARNING | ALL | Gross Weight must be non-negative | exists(attributes.GrossWeight.value) and lt(attributes.GrossWeight.value, '0') |  |  |  |  |  |  |
+| **NegativeNetWeight** | NetWeight | WARNING | ALL | Net Weight must be non-negative | exists(attributes.NetWeight.value) and lt(attributes.NetWeight.value, '0') |  |  |  |  |  |  |
+| **NegativeTotalShelfLife** | TotalShelfLifeDays | WARNING | ALL | Total Shelf Life must be non-negative | exists(attributes.TotalShelfLifeDays.value) and lt(attributes.TotalShelfLifeDays.value, '0') |  |  |  |  |  |  |
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -93372,7 +93644,57 @@ The OreBodyDeposit entity type contains the geological ore body or deposit ident
 
 This table identifies the properties for the OreBodyDeposit entity type specified in the SAP Reltio's velocity pack for Mill Products & Mining configuration and lists the attributes preconfigured in the order they appear in the Data Modeler.
 
-*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=1724426037&single=true&widget=true&headers=false&chrome=false]*
+**OreBodyDeposit**
+- **URI:** configuration/entityTypes/OreBodyDeposit
+- **Label:** Ore Body / Deposit
+- **Description:** Geological ore body or deposit identity - links tenement coverage to operational resource estimates. Geometry lives in external geology systems (OMF keys as attributes).
+- **Abstract:** false
+- **Data Label Pattern:** {DepositName}
+- **Secondary Label Pattern:** {PrimaryCommodity}[ - {DepositType}]
+
+
+| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Commenters** | Commenters | String | Commenters | LUD | true | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/Commenters |
+| **DepositName** | Deposit Name | String | Name by which the deposit or ore body is known. | LUD | false | false | false | true | false |  | configuration/entityTypes/OreBodyDeposit/attributes/DepositName |
+| **DepositCode** | Deposit Code | String | Internal code that identifies the deposit across systems. | SRC_SYS [GEO,CAD,INTWH] | false | false | false | true | false |  | configuration/entityTypes/OreBodyDeposit/attributes/DepositCode |
+| **PrimaryCommodity** | Primary Commodity | String | Main commodity the deposit is mined for. | LUD | false | false | false | false | true | rdm/lookupTypes/Commodities | configuration/entityTypes/OreBodyDeposit/attributes/PrimaryCommodity |
+| **SecondaryCommodities** | Secondary Commodities | Nested | Additional commodities present in the deposit beyond the PrimaryCommodity. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/OreBodyDeposit/attributes/SecondaryCommodities |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ CommodityCode | Commodity | String | Secondary commodity code from the Commodity lookup. | LUD | false | false | false | false | true | rdm/lookupTypes/Commodities | configuration/entityTypes/OreBodyDeposit/attributes/SecondaryCommodities/attributes/CommodityCode |
+| **ResourceClassification** | Latest Resource Classification | String | Latest resource or reserve classification: measured, indicated, inferred, proved, or probable. | ValueBasedPriority | false | false | false | false | true | rdm/lookupTypes/ResourceReserveClassifications | configuration/entityTypes/OreBodyDeposit/attributes/ResourceClassification |
+| **ReportingCode** | Reporting Code | String | Reporting standard used for the estimate, such as JORC, NI 43-101, SAMREC, or SK-1300. | LUD | false | false | false | false | true | rdm/lookupTypes/ReportingCodes | configuration/entityTypes/OreBodyDeposit/attributes/ReportingCode |
+| **ExternalGeologyKey** | External Geology System Key | String | Pointer to OMF / mine-planning system identity - not geometry. | SRC_SYS [GEO,CAD,INTWH] | false | false | false | true | false |  | configuration/entityTypes/OreBodyDeposit/attributes/ExternalGeologyKey |
+| **Status** | Status | String | Status of the deposit: exploration, active, care and maintenance, or closed. | ValueBasedPriority | false | false | false | false | true | rdm/lookupTypes/DepositStatuses | configuration/entityTypes/OreBodyDeposit/attributes/Status |
+| **DepositType** | Deposit Type | String | Kind of deposit or mining method, such as open pit, underground, placer, laterite, or porphyry. | ValueBasedPriority | false | false | false | false | true | rdm/lookupTypes/DepositTypes | configuration/entityTypes/OreBodyDeposit/attributes/DepositType |
+| **MineralizationStyle** | Mineralization Style | String | Description of the style of mineralization in the deposit. | LUD | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/MineralizationStyle |
+| **GeoLocation** | Centroid Geo Location | Nested | Deposit centroid only - block models stay in geology systems. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/OreBodyDeposit/attributes/GeoLocation |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Latitude | Latitude | String | Latitudinal coordinate of the deposit centroid (decimal degrees, WGS-84) | LUD | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/GeoLocation/attributes/Latitude |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Longitude | Longitude | String | Longitudinal coordinate of the deposit centroid (decimal degrees, WGS-84) | LUD | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/GeoLocation/attributes/Longitude |
+| **DiscoveryDate** | Discovery Date | Date | Date on which the deposit was discovered. | OldestValue | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/DiscoveryDate |
+| **LastEstimateDate** | Last Estimate Date | Date | Date of the most recent resource or reserve estimate. | MaxValue | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/LastEstimateDate |
+| **TonnageEstimate** | Tonnage Estimate | Number | Estimated tonnage of the deposit, expressed in the tonnage unit. | LUD | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/TonnageEstimate |
+| **TonnageUOM** | Tonnage UoM | String | Unit of measure for the tonnage estimate. Uses UN/CEFACT unit codes. | LUD | false | false | false | false | true | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/OreBodyDeposit/attributes/TonnageUOM |
+| **ContainedMetalEstimate** | Contained Metal Estimate | Number | Estimated amount of contained metal, expressed in the contained metal unit. | LUD | false | false | false | false | false |  | configuration/entityTypes/OreBodyDeposit/attributes/ContainedMetalEstimate |
+| **ContainedMetalUOM** | Contained Metal UoM | String | Unit of measure for the contained metal estimate. Uses UN/CEFACT unit codes. | LUD | false | false | false | false | false | rdm/lookupTypes/UNECEUnitsOfMeasure | configuration/entityTypes/OreBodyDeposit/attributes/ContainedMetalUOM |
+| **Identifiers** | Identifiers | Nested | Identifiers for this record in other systems, such as registry numbers, ERP keys, and internal references. | Aggregation | false | false | false | true | true |  | configuration/entityTypes/OreBodyDeposit/attributes/Identifiers |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Type | Type | String | Scheme of the identifier, such as a registry or ERP identifier scheme. | LUD | false | false | false | false | false | rdm/lookupTypes/IdentifierSchemes | configuration/entityTypes/OreBodyDeposit/attributes/Identifiers/attributes/Type |
+| &nbsp;&nbsp;&nbsp;&nbsp;↳ Value | Value | String | Value of the identifier in its scheme. | LUD | false | false | false | true | false |  | configuration/entityTypes/OreBodyDeposit/attributes/Identifiers/attributes/Value |
+
+
+| Match Rules |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Rule Name** | Type | Scope | Description |  |  |  |  |  |  |  |  |
+| **BaseRule01** | suspect | ALL | BaseRule01: Exact(DepositCode) |  |  |  |  |  |  |  |  |
+| **BaseRule02** | suspect | ALL | BaseRule02: Fuzzy(DepositName); Exact(PrimaryCommodity) |  |  |  |  |  |  |  |  |
+
+
+| DVFs |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Function Name** | Attribute | Action | Validation Event | Message | Expression |  |  |  |  |  |  |
+| **DepositLatitudeRange** | GeoLocation | ERROR | ALL | Deposit Latitude must be between -90 and 90 | inSameAttributeValue(exists(attributes.GeoLocation.value.Latitude.value) and (lt(attributes.GeoLocation.value.Latitude.value, -90) or gt(attributes.GeoLocation.value.Latitude.value, 90))) |  |  |  |  |  |  |
+| **DepositLongitudeRange** | GeoLocation | ERROR | ALL | Deposit Longitude must be between -180 and 180 | inSameAttributeValue(exists(attributes.GeoLocation.value.Longitude.value) and (lt(attributes.GeoLocation.value.Longitude.value, -180) or gt(attributes.GeoLocation.value.Longitude.value, 180))) |  |  |  |  |  |  |
+| **MissingDepositCode** | DepositCode | WARNING | ALL | Deposit Code is required | missing(attributes.DepositCode.value) |  |  |  |  |  |  |
+| **MissingDepositName** | DepositName | WARNING | ALL | Deposit Name is required | missing(attributes.DepositName.value) |  |  |  |  |  |  |
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -95128,7 +95450,23 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured JV Agreement Has Partner relationship type that comes with SAP Reltio's velocity pack for Mill Products & Mining. Use this relationship type when you want to identify connections between Agreement and Organization entity types.
 
-*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=1193476128&single=true&widget=true&headers=false&chrome=false]*
+**JVAgreementHasPartner**
+- **URI:** configuration/relationTypes/JVAgreementHasPartner
+- **Label:** Has Partner (JV Agreement)
+- **Description:** Attach only when Agreement.AgreementType=JV.
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/Agreement
+- **Start Label:** has partner
+- **End Object:** configuration/entityTypes/Organization
+- **End Label:** partner in JV
+
+
+| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **EquityPercentage** | Equity Percentage | Number |  | LUD | false | false | false | false | false |  | configuration/relationTypes/JVAgreementHasPartner/attributes/EquityPercentage |
+| **IsOperator** | Is Operator | Boolean |  | LUD | false | false | false | false | false |  | configuration/relationTypes/JVAgreementHasPartner/attributes/IsOperator |
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -95533,7 +95871,17 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured Material Lot Supplied By relationship type that comes with SAP Reltio's velocity pack for Mill Products & Mining. Use this relationship type when you want to identify connections between MaterialLot and Supplier entity types.
 
-*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=94996019&single=true&widget=true&headers=false&chrome=false]*
+**MaterialLotSuppliedBySupplier**
+- **URI:** configuration/relationTypes/MaterialLotSuppliedBySupplier
+- **Label:** Material Lot Supplied by
+- **Description:** INPUT lots only - supplier of inbound feedstock/scrap.
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/MaterialLot
+- **Start Label:** supplied by
+- **End Object:** configuration/entityTypes/Supplier
+- **End Label:** supplies input lot
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -96618,7 +96966,32 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured Supplier Hierarchy relationship type that comes with SAP Reltio's velocity pack for Mill Products & Mining. Use this relationship type when you want to identify connections between two Supplier entity types.
 
-*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=1852625363&single=true&widget=true&headers=false&chrome=false]*
+**SupplierHierarchy**
+- **URI:** configuration/relationTypes/SupplierHierarchy
+- **Label:** Supplier Hierarchy
+- **Description:** Parent-subsidiary ownership tree between Suppliers (vendor-only groups). Dual-capacity parties link to Organization through SupplierLinkedOrganization.
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/Supplier
+- **Start Label:** is parent to
+- **End Object:** configuration/entityTypes/Supplier
+- **End Label:** is subsidiary of
+
+
+| Name | Label | Type | Description | Survivorship | Hidden | Important | System | Searchable | Faceted | Lookup Code | URI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **OwnershipPercentage** | Ownership Percentage | Number |  | LUD | false | false | false | false | false |  | configuration/relationTypes/SupplierHierarchy/attributes/OwnershipPercentage |
+| **VotingPercentage** | Voting Percentage | Number |  | LUD | false | false | false | false | false |  | configuration/relationTypes/SupplierHierarchy/attributes/VotingPercentage |
+| **StartDate** | Start Date | Date |  | LUD | false | false | false | false | false |  | configuration/relationTypes/SupplierHierarchy/attributes/StartDate |
+| **EndDate** | End Date | Date |  | LUD | false | false | false | false | false |  | configuration/relationTypes/SupplierHierarchy/attributes/EndDate |
+| **RelationshipType** | Relationship Type | String |  | LUD | false | false | false | false | false | rdm/lookupTypes/OrganizationHierarchyRelationTypes | configuration/relationTypes/SupplierHierarchy/attributes/RelationshipType |
+| **WhollyOwnedSubsidiary** | Wholly Owned Subsidiary | Boolean | Indicates whether or not a parent company is the sole shareholder of the subsidiary | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/WhollyOwnedSubsidiary |
+| **IndirectSubsidiary** | Partly Owned / Indirect Subsidiary | Boolean | Indicates whether or not the parent company partially owns but has a controlling influence over the subsidiary | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/IndirectSubsidiary |
+| **JointVenture** | Joint Venture | Boolean | Indicates whether or not the parent company's interest in the subsidiary is part of a joint venture with a third, partner organziation | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/JointVenture |
+| **InternalDivision** | Internal Division / Operating Unit / Branch | Boolean | An internal unit of a company, not incorporated or a separate legal entity. Usually tends to have many employees | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/InternalDivision |
+| **HoldingUnit** | Holding Unit | Boolean | A business whose voting stock is owned to influence its board, policies, and management | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/HoldingUnit |
+| **NonOperatingEntity** | Non-Operating Entity | Boolean | (Shells) - Legal non-operating entities (displayed at the bottom of its immediate parent's hierarchy) | LUD | false | false | false | true | false |  | configuration/relationTypes/SupplierHierarchy/attributes/NonOperatingEntity |
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
@@ -96749,7 +97122,17 @@ Relationship types contain metadata properties and attributes that define the co
 
 This table identifies the preconfigured Tenement Granted By Authority relationship type that comes with SAP Reltio's velocity pack for Mill Products & Mining. Use this relationship type when you want to identify connections between Tenement and RegulatoryAuthority entity types.
 
-*[Embedded content: https://docs.google.com/spreadsheets/d/e/2PACX-1vTrujQEODNpzJaXFVCCAxDonW5NSljWObeT_5jiKa6ELK6t8om-uVDPE1q-0FRgBqNaDKX6o4cYeRmV/pubhtml?gid=1133688988&single=true&widget=true&headers=false&chrome=false]*
+**TenementGrantedByAuthority**
+- **URI:** configuration/relationTypes/TenementGrantedByAuthority
+- **Label:** Tenement Granted by Authority
+- **Description:** Links a Tenement to the RegulatoryAuthority that granted or administers the mineral title (mines ministry, inspectorate, or cadastre body).
+- **Type:** 
+- **Direction:** directed
+- **Implicit:** false
+- **Start Object:** configuration/entityTypes/Tenement
+- **Start Label:** is granted by
+- **End Object:** configuration/entityTypes/RegulatoryAuthority
+- **End Label:** grants
 
 > **Note:** On the table above, the top level attributes are represented in bold.
 
